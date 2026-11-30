@@ -1,0 +1,22 @@
+# Tài liệu tham khảo bên ngoài: chỉ giữ ở máy, link ghi trong README
+references/*.pdf
+
+# Cấu hình cá nhân của Claude Code
+.claude/settings.local.json
+
+# Dữ liệu thô tải lại được (OSM, WorldPop, GADM)
+*.osm.pbf
+*.tif
+*.zip
+gadm41_*.json
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Hệ điều hành / Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

@@ -1,0 +1,3094 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-28T13:10:04Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/136495081",
+      "properties": {
+        "@id": "way/136495081",
+        "addr:housenumber": "23",
+        "addr:street": "Nguyễn Văn Đậu",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Đức Nhuận",
+        "old_name": "Trung tâm Y tế quận Phú Nhuận",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6868109,
+          10.8050679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/290403938",
+      "properties": {
+        "@id": "way/290403938",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8076874,
+          10.8779977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314222713",
+      "properties": {
+        "@id": "way/314222713",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế Phước Bình",
+        "name:en": "Trạm Y tế Phước Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7731278,
+          10.8158227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/432386630",
+      "properties": {
+        "@id": "way/432386630",
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "8",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "Trạm y tế phường 9 quận 8",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6701652,
+          10.745995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/456499254",
+      "properties": {
+        "@id": "way/456499254",
+        "addr:housenumber": "A14/1",
+        "addr:street": "Bà Hom",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Phú Lâm",
+        "old_name": "Trung tâm Y tế Quận 6",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6295576,
+          10.7542213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/471462340",
+      "properties": {
+        "@id": "way/471462340",
+        "addr:housenumber": "62/13",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường số 2",
+        "addr:subdistrict": "Phường Phú Thọ",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Phú Thọ",
+        "old_name": "trạm y tế phường 15",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6536929,
+          10.7718118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/489591412",
+      "properties": {
+        "@id": "way/489591412",
+        "amenity": "clinic",
+        "name": "Trạm y tế xã An Phú Tây",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6160066,
+          10.6829396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/494796874",
+      "properties": {
+        "@id": "way/494796874",
+        "addr:city": "Xã Vĩnh Lộc A",
+        "addr:district": "Bình Chánh",
+        "addr:province": "Hồ Chí Minh",
+        "addr:subdistrict": "Vĩnh Lộc A",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm y tế xã Vĩnh Lộc A",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5772559,
+          10.8126364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/504157834",
+      "properties": {
+        "@id": "way/504157834",
+        "addr:housenumber": "100",
+        "addr:street": "Tân Túc",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Tân Nhựt",
+        "old_name": "Trung tâm Y tế huyện Bình Chánh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5850549,
+          10.6914162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/516932899",
+      "properties": {
+        "@id": "way/516932899",
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "Bình Tân",
+        "addr:subdistrict": "Bình Trị Đông",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Trạm y tế phường Bình Trị Đông",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6219342,
+          10.7640348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/532651460",
+      "properties": {
+        "@id": "way/532651460",
+        "addr:housenumber": "1",
+        "addr:street": "Đường số 18",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Nhà Bè",
+        "old_name": "Trung tâm Y tế huyện Nhà Bè",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7354036,
+          10.6768565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/549509805",
+      "properties": {
+        "@id": "way/549509805",
+        "addr:city": "Hồ Chí Minh",
+        "addr:district": "12",
+        "addr:subdistrict": "Tân Hưng Thuận",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Hưng Thuận",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6241701,
+          10.8409152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/597712894",
+      "properties": {
+        "@id": "way/597712894",
+        "addr:city": "Hồ Chí Minh",
+        "addr:district": "Bình Chánh",
+        "addr:subdistrict": "Phong Phú",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm y tế xã Phong Phú",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6454803,
+          10.6914228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/606556313",
+      "properties": {
+        "@id": "way/606556313",
+        "addr:housenumber": "83/1",
+        "addr:street": "Hẻm 83 Vườn Lài",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Phú Thọ Hòa",
+        "old_name": "Trung tâm Y tế quận Tân Phú",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6335262,
+          10.7872611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/606556315",
+      "properties": {
+        "@id": "way/606556315",
+        "addr:housenumber": "1014/88/1",
+        "addr:street": "Hẻm 1014/88 Tân Kỳ Tân Quý",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Bình Hưng Hòa",
+        "old_name": "Trung tâm Y tế quận Bình Tân",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.597438,
+          10.7917416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/682199575",
+      "properties": {
+        "@id": "way/682199575",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 1",
+        "name:en": "Ward 1 Health Station",
+        "name:id": "Pos Kesehatan Kelurahan 1",
+        "name:zh": "第一坊卫生站",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6913028,
+          10.7547314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/682415580",
+      "properties": {
+        "@id": "way/682415580",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6965043,
+          10.7602008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/687727978",
+      "properties": {
+        "@id": "way/687727978",
+        "addr:district": "Quận 8",
+        "addr:province": "Hồ Chí Minh",
+        "addr:street": "Hẻm 2683 Phạm Thế Hiển",
+        "addr:subdistrict": "Phường 7",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6375316,
+          10.7257684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/693895939",
+      "properties": {
+        "@id": "way/693895939",
+        "addr:housenumber": "564",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Trương Gia Mô",
+        "addr:subdistrict": "Phường Cát Lái",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Cát Lái",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7699214,
+          10.7704575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/705136274",
+      "properties": {
+        "@id": "way/705136274",
+        "addr:city": "Phường Bình Hưng Hòa",
+        "addr:district": "Bình Tân",
+        "addr:housenumber": "716",
+        "addr:province": "Hồ Chí Minh",
+        "addr:street": "Tân Kỳ Tân Quý",
+        "addr:subdistrict": "Bình Hưng Hòa",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm Y Tế phường Bình Hưng Hòa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6047985,
+          10.7916713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/727014752",
+      "properties": {
+        "@id": "way/727014752",
+        "addr:housenumber": "403",
+        "addr:street": "Cách Mạng Tháng 8",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Hòa Hưng",
+        "old_name": "Trung tâm Y tế Quận 10",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.675494,
+          10.7808013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/738173028",
+      "properties": {
+        "@id": "way/738173028",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Long Bình Tân",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8518921,
+          10.8906567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/754264574",
+      "properties": {
+        "@id": "way/754264574",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế thị trấn cần Thạnh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9703056,
+          10.4117008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/794216599",
+      "properties": {
+        "@id": "way/794216599",
+        "addr:housenumber": "6",
+        "addr:street": "Trịnh Khắc Lập",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Cát Lái - Điểm Trạm",
+        "old_name": "Trung tâm Y tế Quận 2;Trung tâm Y tế thành phố Thủ Đức",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7573548,
+          10.7829806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/808321455",
+      "properties": {
+        "@id": "way/808321455",
+        "addr:housenumber": "2",
+        "addr:street": "Lê Quốc Hưng",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Xóm Chiếu",
+        "old_name": "Trung tâm Y tế Quận 4",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7025438,
+          10.7652977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/837884954",
+      "properties": {
+        "@id": "way/837884954",
+        "amenity": "clinic",
+        "name": "Trạm Y tế xã Long Hoà",
+        "name:en": "Long Hoa Commune Health Station",
+        "name:id": "Pos Kesehatan Komune Long Hoa",
+        "name:zh": "隆和卫生站",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.909522,
+          10.3850622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/900802285",
+      "properties": {
+        "@id": "way/900802285",
+        "addr:housenumber": "2",
+        "addr:street": "Đặng Tất",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Định",
+        "old_name": "Trung tâm Y tế Quận 1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6894508,
+          10.7931848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/906434467",
+      "properties": {
+        "@id": "way/906434467",
+        "addr:city": "Phường 13",
+        "addr:district": "Quận Bình Thạnh",
+        "addr:housenumber": "21",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Bình Lợi",
+        "addr:subdistrict": "Phường 13",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 13",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7062064,
+          10.8263905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907749120",
+      "properties": {
+        "@id": "way/907749120",
+        "addr:housenumber": "48A",
+        "addr:street": "Tăng Nhơn Phú",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tăng Nhơn Phú",
+        "old_name": "Trung tâm Y tế Quận 9;Trung tâm Y tế thành phố Thủ Đức",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7799848,
+          10.8333163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907749163",
+      "properties": {
+        "@id": "way/907749163",
+        "addr:housenumber": "495",
+        "addr:street": "Dương Thị Mười",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Thới Hiệp",
+        "old_name": "Trung tâm Y tế Quận 12",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6384885,
+          10.8748148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907749180",
+      "properties": {
+        "@id": "way/907749180",
+        "addr:housenumber": "72A",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường số 5",
+        "addr:subdistrict": "Phường Bình Thới",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Bình Thới",
+        "old_name": "Trung tâm Y tế Quận 11",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6478293,
+          10.7603615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/907923129",
+      "properties": {
+        "@id": "way/907923129",
+        "addr:housenumber": "18",
+        "addr:street": "Võ Văn Tần",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Xuân Hòa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6927491,
+          10.7804967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/972503625",
+      "properties": {
+        "@id": "way/972503625",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Tiến",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8474227,
+          10.9636752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/977812712",
+      "properties": {
+        "@id": "way/977812712",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Thống Nhất",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8352274,
+          10.9550349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/984291549",
+      "properties": {
+        "@id": "way/984291549",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Trảng Dài",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8566053,
+          10.9829796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/984555943",
+      "properties": {
+        "@id": "way/984555943",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Mai",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8507759,
+          10.95637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/984702425",
+      "properties": {
+        "@id": "way/984702425",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm y tế phường Trung Dũng",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8235663,
+          10.9523317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/986521858",
+      "properties": {
+        "@id": "way/986521858",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Long Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8703473,
+          10.9465021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/986884996",
+      "properties": {
+        "@id": "way/986884996",
+        "addr:housenumber": "3",
+        "addr:street": "Văn Công Khai",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Thủ Dầu Một",
+        "old_name": "Trung tâm Y tế thành phố Thủ Dầu Một",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6542342,
+          10.9781287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/993050397",
+      "properties": {
+        "@id": "way/993050397",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Hố Nai 3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.920561,
+          10.9655886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/997509884",
+      "properties": {
+        "@id": "way/997509884",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Phước Tân",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8988786,
+          10.8879469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/998734893",
+      "properties": {
+        "@id": "way/998734893",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Hạnh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7841389,
+          10.954195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1001375691",
+      "properties": {
+        "@id": "way/1001375691",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Bửu Long",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7902988,
+          10.9584438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1001375706",
+      "properties": {
+        "@id": "way/1001375706",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Hóa An",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8073783,
+          10.942835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1004634388",
+      "properties": {
+        "@id": "way/1004634388",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tam Hiệp",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8616756,
+          10.9556294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1004634393",
+      "properties": {
+        "@id": "way/1004634393",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Hiệp",
+        "opening_hours": "07:30-16:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8560436,
+          10.9615643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1004637115",
+      "properties": {
+        "@id": "way/1004637115",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Hiệp Hòa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8347452,
+          10.937167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1016639127",
+      "properties": {
+        "@id": "way/1016639127",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tam Phước",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9291381,
+          10.8544545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1020260343",
+      "properties": {
+        "@id": "way/1020260343",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tam Hoà",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8668882,
+          10.9459718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1020572582",
+      "properties": {
+        "@id": "way/1020572582",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm y tế phường Hố Nai",
+        "opening_hours": "Mo-Sa 07:00-17:00",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8737507,
+          10.9717743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1020572588",
+      "properties": {
+        "@id": "way/1020572588",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Biên",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8915497,
+          10.9699095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1020789459",
+      "properties": {
+        "@id": "way/1020789459",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Hoà",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9123061,
+          10.966585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1021404960",
+      "properties": {
+        "@id": "way/1021404960",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Trạm y tế xã Long Hưng",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8549518,
+          10.8755472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1021404961",
+      "properties": {
+        "@id": "way/1021404961",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Quang Vinh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8177796,
+          10.954623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1021433944",
+      "properties": {
+        "@id": "way/1021433944",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Bửu Hoà",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8195923,
+          10.9324945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1021433947",
+      "properties": {
+        "@id": "way/1021433947",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường An Hoà",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.863859,
+          10.8929511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1021433949",
+      "properties": {
+        "@id": "way/1021433949",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Bình Đa",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.86217,
+          10.9383293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1023277568",
+      "properties": {
+        "@id": "way/1023277568",
+        "addr:housenumber": "2",
+        "addr:street": "Nguyễn Văn Lịch",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Linh Xuân",
+        "old_name": "Trung tâm Y tế quận Thủ Đức;Trung tâm Y tế thành phố Thủ Đức",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7546852,
+          10.8543951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1033814255",
+      "properties": {
+        "@id": "way/1033814255",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Thanh Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8173867,
+          10.9468939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1044668058",
+      "properties": {
+        "@id": "way/1044668058",
+        "addr:housenumber": "99/6",
+        "addr:street": "Hẻm 99 Nơ Trang Long",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Bình Lợi Trung",
+        "old_name": "Trung tâm Y tế quận Bình Thạnh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6947361,
+          10.8109015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1044673702",
+      "properties": {
+        "@id": "way/1044673702",
+        "addr:housenumber": "662-664-666",
+        "addr:street": "Lê Đức Thọ",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường An Hội Đông",
+        "old_name": "Trung tâm Y tế quận Gò Vấp",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6720282,
+          10.8460074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1046149012",
+      "properties": {
+        "@id": "way/1046149012",
+        "addr:housenumber": "101",
+        "addr:street": "Nguyễn Thị Thập",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Mỹ",
+        "old_name": "Trung tâm Y tế Quận 7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7235913,
+          10.7374383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1047084820",
+      "properties": {
+        "@id": "way/1047084820",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Tân Vạn",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8282848,
+          10.9104779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1049517971",
+      "properties": {
+        "@id": "way/1049517971",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm y tế phường Tân Phong",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8357959,
+          10.9681097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1056371307",
+      "properties": {
+        "@id": "way/1056371307",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường An Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8529838,
+          10.9325358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1059182038",
+      "properties": {
+        "@id": "way/1059182038",
+        "amenity": "clinic",
+        "name": "Trạm y tế phường Hoà Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8095741,
+          10.9513212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1065081385",
+      "properties": {
+        "@id": "way/1065081385",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Thiện Tân",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8973945,
+          11.0242697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1065081409",
+      "properties": {
+        "@id": "way/1065081409",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Tân An",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9145824,
+          11.0401496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1065162183",
+      "properties": {
+        "@id": "way/1065162183",
+        "addr:district": "Huyện Vĩnh Cửu",
+        "addr:hamlet": "Ấp Bình Phước",
+        "addr:province": "Tỉnh Đồng Nai",
+        "addr:street": "Đường tỉnh 768",
+        "addr:subdistrict": "Xã Tân Bình",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Tân Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8078974,
+          10.9992892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1074817058",
+      "properties": {
+        "@id": "way/1074817058",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Bình Hoà",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7988443,
+          10.9814715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1085246192",
+      "properties": {
+        "@id": "way/1085246192",
+        "addr:housenumber": "75",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Bà Triệu",
+        "addr:subdistrict": "Xã Hóc Môn",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Hóc Môn",
+        "old_name": "Trung tâm Y tế huyện Hóc Môn",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5930587,
+          10.8816192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1086980045",
+      "properties": {
+        "@id": "way/1086980045",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Vũ Duy Chí",
+        "addr:subdistrict": "Xã Tân An Hội",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Tân An Hội",
+        "old_name": "Trung tâm Y tế huyện Củ Chi",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5021661,
+          10.9760869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1087651849",
+      "properties": {
+        "@id": "way/1087651849",
+        "addr:housenumber": "642A",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Nguyễn Trãi",
+        "addr:subdistrict": "Phường Chợ Lớn",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Chợ Lớn",
+        "old_name": "Bệnh viện Quận 5;Trung tâm Y tế Quận 5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.665782,
+          10.7541267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1098537795",
+      "properties": {
+        "@id": "way/1098537795",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế Xã Phú Hữu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7948014,
+          10.7465975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1103857430",
+      "properties": {
+        "@id": "way/1103857430",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Hiếu Liêm",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9684801,
+          11.11593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1115082328",
+      "properties": {
+        "@id": "way/1115082328",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế Phường Linh Trung",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7619449,
+          10.8646123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1115082344",
+      "properties": {
+        "@id": "way/1115082344",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Trạm Y Tế Phường Linh Chiểu",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7645435,
+          10.8547328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1144380320",
+      "properties": {
+        "@id": "way/1144380320",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế Phường Dĩ An",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7699734,
+          10.9056572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1197326547",
+      "properties": {
+        "@id": "way/1197326547",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm y tế Xã Nhị Thành",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4255072,
+          10.6052125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1210579559",
+      "properties": {
+        "@id": "way/1210579559",
+        "addr:city": "Phường 8",
+        "addr:district": "Quận 6",
+        "addr:housenumber": "958/24K",
+        "addr:province": "Hồ Chí Minh",
+        "addr:street": "Hẻm 958 Lò Gốm",
+        "addr:subdistrict": "Phường 8",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 8",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6401487,
+          10.7442701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1229638771",
+      "properties": {
+        "@id": "way/1229638771",
+        "addr:housenumber": "12",
+        "addr:street": "Tân Hải",
+        "amenity": "clinic",
+        "building": "yes",
+        "building:levels": "8",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Bình",
+        "old_name": "Trung tâm Y tế quận Tân Bình",
+        "phone": "(028) 38 125 207",
+        "website": "http://tramytephuongtanbinh.vn/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6401341,
+          10.8006643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1245344404",
+      "properties": {
+        "@id": "way/1245344404",
+        "addr:housenumber": "8",
+        "addr:street": "Nguyễn Thế Truyện",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm y tế phường Tân Sơn Nhì",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6318375,
+          10.795201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1265471306",
+      "properties": {
+        "@id": "way/1265471306",
+        "addr:housenumber": "268",
+        "addr:street": "Nguyễn Trãi",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường An Đông",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6759646,
+          10.7565453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1271884826",
+      "properties": {
+        "@id": "way/1271884826",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm Y tế phường Bình Trưng Đông",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7720079,
+          10.7896008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1285054902",
+      "properties": {
+        "@id": "way/1285054902",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Trạm y tế Lưu động Khu công nghiệp Tân Đông Hiệp B",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7819278,
+          10.9213822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1306624210",
+      "properties": {
+        "@id": "way/1306624210",
+        "addr:city": "Phường Cát Lái",
+        "addr:district": "Thủ Đức",
+        "addr:housenumber": "705/2",
+        "addr:province": "Hồ Chí Minh",
+        "addr:street": "Hẻm 705 Nguyễn Thị Định",
+        "addr:subdistrict": "Cát Lái",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Cát Lái",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7702595,
+          10.7746668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1308615193",
+      "properties": {
+        "@id": "way/1308615193",
+        "addr:city": "Phường 14",
+        "addr:district": "Gò Vấp",
+        "addr:housenumber": "397",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường Phan Huy Ích",
+        "addr:subdistrict": "Phường 14",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 14",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6382067,
+          10.8424301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1309226749",
+      "properties": {
+        "@id": "way/1309226749",
+        "addr:city": "Phường Tây Thạnh",
+        "addr:district": "Quận Tân Phú",
+        "addr:housenumber": "200/14",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Hẻm 200 Nguyễn Hữu Tiến",
+        "addr:subdistrict": "Phường Tây Thạnh",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tây Thạnh",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6238898,
+          10.8131991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1313270546",
+      "properties": {
+        "@id": "way/1313270546",
+        "addr:city": "Phường Tân Tạo A",
+        "addr:district": "Quận Bình Tân",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường Số 2",
+        "addr:subdistrict": "Phường Tân Tạo A",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Tạo A",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5918017,
+          10.7510348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1313916563",
+      "properties": {
+        "@id": "way/1313916563",
+        "addr:city": "Phường 5",
+        "addr:district": "Quận 8",
+        "addr:housenumber": "18",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường Số 1",
+        "addr:subdistrict": "Phường 5",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường 5",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6665149,
+          10.7369528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1314190872",
+      "properties": {
+        "@id": "way/1314190872",
+        "addr:city": "Phường Linh Đông",
+        "addr:district": "Thành phố Thủ Đức",
+        "addr:housenumber": "48",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường Lý Tế Xuyên",
+        "addr:subdistrict": "Phường Linh Đông",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Linh Đông",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7475289,
+          10.8554468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1314671841",
+      "properties": {
+        "@id": "way/1314671841",
+        "addr:city": "Xã Nhị Bình",
+        "addr:district": "Huyện Hóc Môn",
+        "addr:housenumber": "29",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Bùi Công Trừng",
+        "addr:subdistrict": "Xã Nhị Bình",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Nhị Bình",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6734558,
+          10.9113416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1314671873",
+      "properties": {
+        "@id": "way/1314671873",
+        "addr:city": "Xã Bà Điểm",
+        "addr:district": "Huyện Hóc Môn",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:subdistrict": "Xã Bà Điểm",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Bà Điểm",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5943997,
+          10.8349481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1321814687",
+      "properties": {
+        "@id": "way/1321814687",
+        "addr:housenumber": "28",
+        "addr:street": "Đường số 1",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Bình Đông",
+        "old_name": "Trung tâm Y tế Quận 8",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6524804,
+          10.735167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1321814688",
+      "properties": {
+        "@id": "way/1321814688",
+        "addr:housenumber": "80/5",
+        "addr:street": "Hẻm 80 Bà Huyện Thanh Quan",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Nhiêu Lộc",
+        "old_name": "Trung tâm Y tế Quận 3",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6824441,
+          10.7820472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1412980336",
+      "properties": {
+        "@id": "way/1412980336",
+        "addr:housenumber": "63",
+        "addr:street": "Đường Võ Thị Sáu",
+        "amenity": "clinic",
+        "name": "Trạm y tế Phường Trung Dũng",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8257678,
+          10.9469517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1429659961",
+      "properties": {
+        "@id": "way/1429659961",
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden",
+        "name": "Vườn thuốc Trạm y tế",
+        "operator": "Trạm y tế Phường Thạnh Lộc (Cũ)",
+        "operator:type": "community",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6780372,
+          10.8772309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1431677103",
+      "properties": {
+        "@id": "way/1431677103",
+        "addr:housenumber": "538/2",
+        "addr:postcode": "71516",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Thạnh Lộc 29",
+        "addr:subdistrict": "Phường An Phú Đông",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "layer": "1",
+        "name": "Trạm y tế Phường Thạnh Lộc (Cũ)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.678127,
+          10.8772955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1456906150",
+      "properties": {
+        "@id": "way/1456906150",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế xã Quy Đức",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.649901,
+          10.6489184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536912820",
+      "properties": {
+        "@id": "way/1536912820",
+        "addr:housenumber": "123",
+        "addr:street": "Đường Bùi Hữu Nghĩa",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Trạm y tế phường 7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6744931,
+          10.7540809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544097940",
+      "properties": {
+        "@id": "way/1544097940",
+        "addr:housenumber": "347",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Phan Văn Khải",
+        "addr:subdistrict": "Xã Củ Chi",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Củ Chi (điểm chính)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5059647,
+          10.9583725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544097995",
+      "properties": {
+        "@id": "way/1544097995",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Đường Số 78",
+        "addr:subdistrict": "Xã Củ Chi",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Củ Chi (điểm y tế 2)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5400168,
+          10.9432358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544097999",
+      "properties": {
+        "@id": "way/1544097999",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế xã Củ Chi (điểm y tế 1)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5210897,
+          10.9853117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1544394455",
+      "properties": {
+        "@id": "way/1544394455",
+        "addr:housenumber": "238/18A",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Hẻm 238 Đội Cung",
+        "addr:subdistrict": "Phường Bình Thới",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Bình Thới (điểm y tế 1)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6456108,
+          10.7630108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1545402610",
+      "properties": {
+        "@id": "way/1545402610",
+        "addr:housenumber": "225B",
+        "addr:street": "Đường Trần Hưng Ðạo",
+        "amenity": "clinic",
+        "building": "yes",
+        "name": "Trạm y tế phường Chợ Lớn (Điểm y tế 1)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6639836,
+          10.7520341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1546527729",
+      "properties": {
+        "@id": "way/1546527729",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Thới Hiệp",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.638542,
+          10.8789633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3049905420",
+      "properties": {
+        "@id": "node/3049905420",
+        "addr:housenumber": "2",
+        "addr:street": "Chương Dương",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế Phường Linh Chiểu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7599561,
+          10.8510831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3158933738",
+      "properties": {
+        "@id": "node/3158933738",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Phường Tân Quý",
+        "note": "218 Tân Quý",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6208267,
+          10.7906992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548017645",
+      "properties": {
+        "@id": "node/4548017645",
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "6",
+        "addr:housenumber": "137 bis",
+        "addr:street": "Đường Tân Hòa Đông",
+        "addr:subdistrict": "14",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế Phường 14 Quận 6"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.629618,
+          10.759215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4548017646",
+      "properties": {
+        "@id": "node/4548017646",
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "Tân Bình",
+        "addr:housenumber": "238",
+        "addr:street": "Âu Cơ",
+        "addr:subdistrict": "9",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế Phường 9, Quận Tân Bình"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6497831,
+          10.7723581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4563552019",
+      "properties": {
+        "@id": "node/4563552019",
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "11",
+        "addr:housenumber": "8/32",
+        "addr:street": "Tân Hoá",
+        "addr:subdistrict": "1",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế Phường 1 Quận 11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6384396,
+          10.7564534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4582296797",
+      "properties": {
+        "@id": "node/4582296797",
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "Tân Phú",
+        "addr:housenumber": "149/23",
+        "addr:street": "Lý Thánh Tông",
+        "addr:subdistrict": "Tân Thới Hòa",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế Phường Tân Thới Hòa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6258808,
+          10.7654613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4726045489",
+      "properties": {
+        "@id": "node/4726045489",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Trạm Y Tế Phường Bình Hưng Hoà A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6101592,
+          10.7937905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6727533862",
+      "properties": {
+        "@id": "node/6727533862",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Trạm Y Tế Phường Phú Trung"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.645653,
+          10.777815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7017574263",
+      "properties": {
+        "@id": "node/7017574263",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Trạm Y Tế Phường 7 Quận Phú Nhuận",
+        "operator": "Trạm Y Tế Phường 7 Quận Phú Nhuận",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6866028,
+          10.8037745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8982859894",
+      "properties": {
+        "@id": "node/8982859894",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Tân Mai",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8303974,
+          10.9573833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8995301242",
+      "properties": {
+        "@id": "node/8995301242",
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Hiệp Bình Phước",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7223285,
+          10.8559634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9243986571",
+      "properties": {
+        "@id": "node/9243986571",
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Hiệp Bình Phước",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7224888,
+          10.8557053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11056537972",
+      "properties": {
+        "@id": "node/11056537972",
+        "addr:district": "Nhơn Trạch",
+        "addr:province": "Đồng Nai",
+        "addr:subdistrict": "Phước Khánh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trung Tâm Y Tế Huyện Nhơn Trạch Tram Y Tế Xã Phước Khánh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7874696,
+          10.6798522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11093760297",
+      "properties": {
+        "@id": "node/11093760297",
+        "addr:district": "Châu Thành",
+        "addr:province": "Long An",
+        "addr:subdistrict": "Thuận Mỹ",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y Tế Thuận Mỹ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5637507,
+          10.4466279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11097066558",
+      "properties": {
+        "@id": "node/11097066558",
+        "addr:district": "Tân Trụ",
+        "addr:province": "Long An",
+        "addr:subdistrict": "Bình Tây",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm Y Tế Xã Bình Trinh Đông"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5156639,
+          10.5393794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11112384435",
+      "properties": {
+        "@id": "node/11112384435",
+        "addr:district": "Cần Đước",
+        "addr:province": "Long An",
+        "addr:street": "Quốc lộ 50",
+        "addr:subdistrict": "Phước Đông",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm y tế xã Phước Đông"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6222104,
+          10.4886683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11112386855",
+      "properties": {
+        "@id": "node/11112386855",
+        "addr:district": "Cần Đước",
+        "addr:province": "Long An",
+        "addr:subdistrict": "Ấp 6",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm Y Tế Xã Tân Ân"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5962387,
+          10.4953379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11153640080",
+      "properties": {
+        "@id": "node/11153640080",
+        "addr:city": "Thành phố Biên Hòa",
+        "addr:district": "An Hòa",
+        "addr:province": "Đồng Nai",
+        "addr:street": "Đường Ngô Quyền",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Trạm Y Tế Xã An Hòa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8616285,
+          10.8888316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11342817557",
+      "properties": {
+        "@id": "node/11342817557",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Tân Hạnh",
+        "public_transport": "platform",
+        "ref": "18;605"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7845567,
+          10.9541996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11757081945",
+      "properties": {
+        "@id": "node/11757081945",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Xã Hưng Long",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.616823,
+          10.6538024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11757081966",
+      "properties": {
+        "@id": "node/11757081966",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Xã Hưng Long",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6167835,
+          10.653968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11771724325",
+      "properties": {
+        "@id": "node/11771724325",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường 4",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.65574,
+          10.7915791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11773635224",
+      "properties": {
+        "@id": "node/11773635224",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Phường Tân Quý",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6207469,
+          10.7910272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11774744207",
+      "properties": {
+        "@id": "node/11774744207",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Tân Quy",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7048473,
+          10.7450132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11789253360",
+      "properties": {
+        "@id": "node/11789253360",
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Hiệp Phú",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7822827,
+          10.843995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11793308587",
+      "properties": {
+        "@id": "node/11793308587",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Hiệp Phú",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7816787,
+          10.8443491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11813095060",
+      "properties": {
+        "@id": "node/11813095060",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Phường Tân Tạo",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.586637,
+          10.7556342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11838346598",
+      "properties": {
+        "@id": "node/11838346598",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế - 1786 Nguyễn Duy Trinh",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8299719,
+          10.8095565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11838346602",
+      "properties": {
+        "@id": "node/11838346602",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế - Nguyễn Duy Trinh",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8295533,
+          10.8094728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11847376753",
+      "properties": {
+        "@id": "node/11847376753",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Tân Phú",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7995915,
+          10.8602003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11847376755",
+      "properties": {
+        "@id": "node/11847376755",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Tân Phú",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7996588,
+          10.8600187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11847381526",
+      "properties": {
+        "@id": "node/11847381526",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Tân Kiên",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5914472,
+          10.7007726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11847381535",
+      "properties": {
+        "@id": "node/11847381535",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Tân Kiên",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5917027,
+          10.7008735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11862438557",
+      "properties": {
+        "@id": "node/11862438557",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Tân Thạnh Tây",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5609334,
+          10.984878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11866556374",
+      "properties": {
+        "@id": "node/11866556374",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Xã Lý Nhơn",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.769935,
+          10.4709162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11868700598",
+      "properties": {
+        "@id": "node/11868700598",
+        "bench": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Long Thạnh Mỹ",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8165179,
+          10.8465556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11868700630",
+      "properties": {
+        "@id": "node/11868700630",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Long Thạnh Mỹ",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8164994,
+          10.8464238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11869153638",
+      "properties": {
+        "@id": "node/11869153638",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Xã Bắc Sơn",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9555447,
+          10.9586802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11873793044",
+      "properties": {
+        "@id": "node/11873793044",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế Phường Tân Hạnh",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7842077,
+          10.9544753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12437015555",
+      "properties": {
+        "@id": "node/12437015555",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế phường Phước Long B",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7776063,
+          10.8281938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12437015566",
+      "properties": {
+        "@id": "node/12437015566",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế phường Phước Long B",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.777285,
+          10.8284657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12690298852",
+      "properties": {
+        "@id": "node/12690298852",
+        "addr:housenumber": "946",
+        "addr:street": "Nguyễn Văn Linh",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm Y tế phường Tân Phong",
+        "phone": "+842854112114"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7102084,
+          10.7293745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12898510778",
+      "properties": {
+        "@id": "node/12898510778",
+        "addr:district": "Huyện Bình Chánh",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Trạm Y Tế",
+        "addr:subdistrict": "Xã Bình Hưng",
+        "name": "Trạm Y Tế"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6541582,
+          10.7264794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12948921836",
+      "properties": {
+        "@id": "node/12948921836",
+        "addr:district": "Thành phố Biên Hòa",
+        "addr:province": "Tỉnh Đồng Nai",
+        "addr:street": "Trạm Y Tế",
+        "addr:subdistrict": "Phường Long Bình Tân",
+        "name": "Trạm Y Tế"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8524138,
+          10.8908688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13494872088",
+      "properties": {
+        "@id": "node/13494872088",
+        "addr:district": "Quận 1",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Trạm Y Tế",
+        "addr:subdistrict": "Phường Đa Kao",
+        "name": "Trạm Y Tế"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6981528,
+          10.7899296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13622951702",
+      "properties": {
+        "@id": "node/13622951702",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm y tế phường 15",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6322457,
+          10.7275868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14048221529",
+      "properties": {
+        "@id": "node/14048221529",
+        "addr:housenumber": "111/2A",
+        "addr:province": "Thành phố Hồ Chí Minh",
+        "addr:street": "Lạc Long Quân",
+        "addr:subdistrict": "Phường Bình Thới",
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Trạm y tế phường Bình Thới (điểm y tế 2)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6418396,
+          10.7609116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14210987439",
+      "properties": {
+        "@id": "node/14210987439",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế xã Phú An",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5830604,
+          11.0662332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14210987498",
+      "properties": {
+        "@id": "node/14210987498",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Đối diện Trạm Y tế xã Phú An",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5828398,
+          11.0660879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14210990901",
+      "properties": {
+        "@id": "node/14210990901",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Trạm Y tế Phường Tân An",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.625532,
+          11.0347623
+        ]
+      }
+    }
+  ]
+}

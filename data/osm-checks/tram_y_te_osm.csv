@@ -1,0 +1,157 @@
+id,name,amenity,healthcare,building,office,lon,lat,ntags,district,ring
+way/136495081,Trạm Y tế phường Đức Nhuận,clinic,clinic,yes,,106.6868109,10.8050679,7,PhúNhuận,Ring 1: Lõi lịch sử
+way/290403938,Trạm Y tế,clinic,clinic,yes,,106.8076874,10.8779977,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/314222713,Trạm y tế Phước Bình,hospital,hospital,,,106.7731278,10.8158227,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/432386630,Trạm y tế phường 9 quận 8,hospital,hospital,yes,government,106.6701652,10.745995,7,Quận8,Ring 2: Nội thành nén
+way/456499254,Trạm Y tế phường Phú Lâm,clinic,clinic,,,106.6295576,10.7542213,6,Quận6,Ring 2: Nội thành nén
+way/471462340,Trạm Y tế phường Phú Thọ,clinic,clinic,yes,,106.6536929,10.7718118,9,Quận11,Ring 2: Nội thành nén
+way/489591412,Trạm y tế xã An Phú Tây,clinic,,,,106.6160066,10.6829396,2,BìnhChánh,Ring 4: Ngoại thành
+way/494796874,Trạm y tế xã Vĩnh Lộc A,clinic,clinic,,,106.5772559,10.8126364,7,BìnhChánh,Ring 4: Ngoại thành
+way/504157834,Trạm Y tế xã Tân Nhựt,clinic,clinic,,,106.5850549,10.6914162,6,BìnhChánh,Ring 4: Ngoại thành
+way/516932899,Trạm y tế phường Bình Trị Đông,clinic,,yes,,106.6219342,10.7640348,6,BìnhTân,Ring 3: Đô thị hóa nhanh
+way/532651460,Trạm Y tế xã Nhà Bè,clinic,clinic,,,106.7354036,10.6768565,6,NhàBè,Ring 4: Ngoại thành
+way/549509805,Trạm Y tế phường Tân Hưng Thuận,clinic,clinic,yes,,106.6241701,10.8409152,7,Quận12,Ring 3: Đô thị hóa nhanh
+way/597712894,Trạm y tế xã Phong Phú,clinic,clinic,yes,,106.6454803,10.6914228,7,BìnhChánh,Ring 4: Ngoại thành
+way/606556313,Trạm Y tế phường Phú Thọ Hòa,clinic,clinic,yes,,106.6335262,10.7872611,7,TânPhú,Ring 2: Nội thành nén
+way/606556315,Trạm Y tế phường Bình Hưng Hòa,clinic,clinic,,,106.597438,10.7917416,6,BìnhTân,Ring 3: Đô thị hóa nhanh
+way/682199575,Trạm Y tế phường 1,clinic,clinic,,,106.6913028,10.7547314,6,Quận4,Ring 1: Lõi lịch sử
+way/682415580,Trạm Y tế phường 5,clinic,clinic,,,106.6965043,10.7602008,3,Quận4,Ring 1: Lõi lịch sử
+way/687727978,Trạm Y tế phường 7,clinic,clinic,yes,,106.6375316,10.7257684,8,Quận8,Ring 2: Nội thành nén
+way/693895939,Trạm Y tế phường Cát Lái,clinic,clinic,yes,,106.7699214,10.7704575,8,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/705136274,Trạm Y Tế phường Bình Hưng Hòa,hospital,hospital,,,106.6047985,10.7916713,9,BìnhTân,Ring 3: Đô thị hóa nhanh
+way/727014752,Trạm Y tế phường Hòa Hưng,clinic,clinic,yes,,106.675494,10.7808013,7,Quận10,Ring 1: Lõi lịch sử
+way/738173028,Trạm y tế phường Long Bình Tân,clinic,,,,106.8518921,10.8906567,2,,
+way/754264574,Trạm Y tế thị trấn cần Thạnh,clinic,clinic,,,106.9703056,10.4117008,3,CầnGiờ,Ring 4: Ngoại thành
+way/794216599,Trạm Y tế phường Cát Lái - Điểm Trạm,clinic,clinic,,,106.7573548,10.7829806,6,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/808321455,Trạm Y tế phường Xóm Chiếu,clinic,clinic,yes,,106.7025438,10.7652977,7,Quận4,Ring 1: Lõi lịch sử
+way/837884954,Trạm Y tế xã Long Hoà,clinic,,,,106.909522,10.3850622,5,CầnGiờ,Ring 4: Ngoại thành
+way/900802285,Trạm Y tế phường Tân Định,clinic,clinic,yes,,106.6894508,10.7931848,7,Quận1,Ring 1: Lõi lịch sử
+way/906434467,Trạm Y tế phường 13,clinic,clinic,yes,,106.7062064,10.8263905,10,BìnhThạnh,Ring 2: Nội thành nén
+way/907749120,Trạm Y tế phường Tăng Nhơn Phú,clinic,clinic,,,106.7799848,10.8333163,6,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/907749163,Trạm Y tế phường Tân Thới Hiệp,clinic,clinic,,,106.6384885,10.8748148,6,Quận12,Ring 3: Đô thị hóa nhanh
+way/907749180,Trạm Y tế phường Bình Thới,clinic,clinic,yes,,106.6478293,10.7603615,9,Quận11,Ring 2: Nội thành nén
+way/907923129,Trạm Y tế phường Xuân Hòa,clinic,clinic,yes,,106.6927491,10.7804967,6,Quận3,Ring 1: Lõi lịch sử
+way/972503625,Trạm y tế phường Tân Tiến,clinic,,,,106.8474227,10.9636752,2,,
+way/977812712,Trạm y tế phường Thống Nhất,clinic,,,,106.8352274,10.9550349,2,,
+way/984291549,Trạm y tế phường Trảng Dài,clinic,,,,106.8566053,10.9829796,2,,
+way/984555943,Trạm y tế phường Tân Mai,clinic,,,,106.8507759,10.95637,2,,
+way/984702425,Trạm y tế phường Trung Dũng,clinic,clinic,yes,,106.8235663,10.9523317,4,,
+way/986521858,Trạm y tế phường Long Bình,clinic,,,,106.8703473,10.9465021,2,,
+way/986884996,Trạm Y tế phường Thủ Dầu Một,clinic,clinic,,,106.6542342,10.9781287,6,,
+way/993050397,Trạm y tế xã Hố Nai 3,hospital,hospital,,,106.920561,10.9655886,3,,
+way/997509884,Trạm y tế phường Phước Tân,clinic,,,,106.8988786,10.8879469,2,,
+way/998734893,Trạm y tế phường Tân Hạnh,clinic,,,,106.7841389,10.954195,2,,
+way/1001375691,Trạm y tế phường Bửu Long,clinic,,,,106.7902988,10.9584438,2,,
+way/1001375706,Trạm y tế phường Hóa An,clinic,,,,106.8073783,10.942835,2,,
+way/1004634388,Trạm y tế phường Tam Hiệp,clinic,,,,106.8616756,10.9556294,2,,
+way/1004634393,Trạm y tế phường Tân Hiệp,clinic,,,,106.8560436,10.9615643,3,,
+way/1004637115,Trạm y tế phường Hiệp Hòa,clinic,,,,106.8347452,10.937167,2,,
+way/1016639127,Trạm y tế phường Tam Phước,clinic,,,,106.9291381,10.8544545,2,,
+way/1020260343,Trạm y tế phường Tam Hoà,clinic,,,,106.8668882,10.9459718,2,,
+way/1020572582,Trạm y tế phường Hố Nai,clinic,clinic,,,106.8737507,10.9717743,4,,
+way/1020572588,Trạm y tế phường Tân Biên,clinic,,,,106.8915497,10.9699095,2,,
+way/1020789459,Trạm y tế phường Tân Hoà,clinic,,,,106.9123061,10.966585,2,,
+way/1021404960,Trạm y tế xã Long Hưng,clinic,,yes,,106.8549518,10.8755472,3,,
+way/1021404961,Trạm y tế phường Quang Vinh,clinic,,,,106.8177796,10.954623,2,,
+way/1021433944,Trạm y tế phường Bửu Hoà,clinic,,,,106.8195923,10.9324945,2,,
+way/1021433947,Trạm y tế phường An Hoà,clinic,,,,106.863859,10.8929511,2,,
+way/1021433949,Trạm y tế phường Bình Đa,clinic,,,,106.86217,10.9383293,2,,
+way/1023277568,Trạm Y tế phường Linh Xuân,clinic,clinic,yes,,106.7546852,10.8543951,7,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/1033814255,Trạm y tế phường Thanh Bình,clinic,,,,106.8173867,10.9468939,2,,
+way/1044668058,Trạm Y tế phường Bình Lợi Trung,clinic,clinic,,,106.6947361,10.8109015,6,BìnhThạnh,Ring 2: Nội thành nén
+way/1044673702,Trạm Y tế phường An Hội Đông,clinic,clinic,,,106.6720282,10.8460074,6,GòVấp,Ring 2: Nội thành nén
+way/1046149012,Trạm Y tế phường Tân Mỹ,clinic,clinic,yes,,106.7235913,10.7374383,7,Quận7,Ring 3: Đô thị hóa nhanh
+way/1047084820,Trạm y tế phường Tân Vạn,clinic,,,,106.8282848,10.9104779,2,,
+way/1049517971,Trạm y tế phường Tân Phong,clinic,clinic,,,106.8357959,10.9681097,3,,
+way/1056371307,Trạm y tế phường An Bình,clinic,,,,106.8529838,10.9325358,2,,
+way/1059182038,Trạm y tế phường Hoà Bình,clinic,,,,106.8095741,10.9513212,2,,
+way/1065081385,Trạm y tế xã Thiện Tân,hospital,hospital,,,106.8973945,11.0242697,3,,
+way/1065081409,Trạm y tế xã Tân An,hospital,hospital,,,106.9145824,11.0401496,3,,
+way/1065162183,Trạm y tế xã Tân Bình,hospital,hospital,,,106.8078974,10.9992892,8,,
+way/1074817058,Trạm y tế xã Bình Hoà,hospital,hospital,,,106.7988443,10.9814715,3,,
+way/1085246192,Trạm Y tế xã Hóc Môn,clinic,clinic,,,106.5930587,10.8816192,8,HócMôn,Ring 4: Ngoại thành
+way/1086980045,Trạm Y tế xã Tân An Hội,clinic,clinic,,,106.5021661,10.9760869,7,CủChi,Ring 4: Ngoại thành
+way/1087651849,Trạm Y tế phường Chợ Lớn,clinic,clinic,,,106.665782,10.7541267,8,Quận5,Ring 1: Lõi lịch sử
+way/1098537795,Trạm y tế Xã Phú Hữu,hospital,hospital,,,106.7948014,10.7465975,3,,
+way/1103857430,Trạm y tế xã Hiếu Liêm,hospital,hospital,,,106.9684801,11.11593,3,,
+way/1115082328,Trạm Y Tế Phường Linh Trung,clinic,clinic,,,106.7619449,10.8646123,3,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/1115082344,Trạm Y Tế Phường Linh Chiểu,clinic,,yes,,106.7645435,10.8547328,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/1144380320,Trạm Y Tế Phường Dĩ An,clinic,clinic,,,106.7699734,10.9056572,3,,
+way/1197326547,Trạm y tế Xã Nhị Thành,clinic,clinic,,,106.4255072,10.6052125,3,,
+way/1210579559,Trạm Y tế phường 8,clinic,clinic,yes,,106.6401487,10.7442701,10,Quận6,Ring 2: Nội thành nén
+way/1229638771,Trạm Y tế phường Tân Bình,clinic,clinic,yes,,106.6401341,10.8006643,10,TânBình,Ring 2: Nội thành nén
+way/1245344404,Trạm y tế phường Tân Sơn Nhì,clinic,clinic,,,106.6318375,10.795201,5,TânPhú,Ring 2: Nội thành nén
+way/1265471306,Trạm Y tế phường An Đông,clinic,clinic,yes,,106.6759646,10.7565453,6,Quận5,Ring 1: Lõi lịch sử
+way/1271884826,Trạm Y tế phường Bình Trưng Đông,hospital,hospital,,,106.7720079,10.7896008,3,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/1285054902,Trạm y tế Lưu động Khu công nghiệp Tân Đông Hiệp B,clinic,,yes,,106.7819278,10.9213822,3,,
+way/1306624210,Trạm Y tế phường Cát Lái,clinic,clinic,yes,,106.7702595,10.7746668,10,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/1308615193,Trạm Y tế phường 14,clinic,clinic,yes,,106.6382067,10.8424301,10,GòVấp,Ring 2: Nội thành nén
+way/1309226749,Trạm Y tế phường Tây Thạnh,clinic,clinic,yes,,106.6238898,10.8131991,10,TânPhú,Ring 2: Nội thành nén
+way/1313270546,Trạm Y tế phường Tân Tạo A,clinic,clinic,yes,,106.5918017,10.7510348,9,BìnhTân,Ring 3: Đô thị hóa nhanh
+way/1313916563,Trạm Y tế phường 5,clinic,clinic,yes,,106.6665149,10.7369528,10,Quận8,Ring 2: Nội thành nén
+way/1314190872,Trạm Y tế phường Linh Đông,clinic,clinic,yes,,106.7475289,10.8554468,10,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+way/1314671841,Trạm Y tế xã Nhị Bình,clinic,clinic,yes,,106.6734558,10.9113416,10,HócMôn,Ring 4: Ngoại thành
+way/1314671873,Trạm Y tế xã Bà Điểm,clinic,clinic,yes,,106.5943997,10.8349481,8,HócMôn,Ring 4: Ngoại thành
+way/1321814687,Trạm Y tế phường Bình Đông,clinic,clinic,,,106.6524804,10.735167,6,Quận8,Ring 2: Nội thành nén
+way/1321814688,Trạm Y tế phường Nhiêu Lộc,clinic,clinic,yes,,106.6824441,10.7820472,7,Quận3,Ring 1: Lõi lịch sử
+way/1412980336,Trạm y tế Phường Trung Dũng,clinic,,,,106.8257678,10.9469517,4,,
+way/1429659961,Vườn thuốc Trạm y tế,,,,,106.6780372,10.8772309,6,Quận12,Ring 3: Đô thị hóa nhanh
+way/1431677103,Trạm y tế Phường Thạnh Lộc (Cũ),clinic,clinic,yes,,106.678127,10.8772955,10,Quận12,Ring 3: Đô thị hóa nhanh
+way/1456906150,Trạm Y Tế xã Quy Đức,clinic,clinic,yes,,106.649901,10.6489184,4,BìnhChánh,Ring 4: Ngoại thành
+way/1536912820,Trạm y tế phường 7,clinic,,yes,,106.6744931,10.7540809,5,Quận5,Ring 1: Lõi lịch sử
+way/1544097940,Trạm Y tế xã Củ Chi (điểm chính),clinic,clinic,yes,,106.5059647,10.9583725,8,CủChi,Ring 4: Ngoại thành
+way/1544097995,Trạm Y tế xã Củ Chi (điểm y tế 2),clinic,clinic,yes,,106.5400168,10.9432358,7,CủChi,Ring 4: Ngoại thành
+way/1544097999,Trạm Y tế xã Củ Chi (điểm y tế 1),clinic,clinic,yes,,106.5210897,10.9853117,4,CủChi,Ring 4: Ngoại thành
+way/1544394455,Trạm Y tế phường Bình Thới (điểm y tế 1),clinic,clinic,yes,,106.6456108,10.7630108,8,Quận11,Ring 2: Nội thành nén
+way/1545402610,Trạm y tế phường Chợ Lớn (Điểm y tế 1),clinic,,yes,,106.6639836,10.7520341,5,Quận5,Ring 1: Lõi lịch sử
+way/1546527729,Trạm Y tế phường Tân Thới Hiệp,clinic,clinic,,,106.638542,10.8789633,3,Quận12,Ring 3: Đô thị hóa nhanh
+node/3049905420,Trạm Y Tế Phường Linh Chiểu,clinic,clinic,,,106.7599561,10.8510831,5,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/3158933738,Trạm Y tế Phường Tân Quý,,,,,106.6208267,10.7906992,5,TânPhú,Ring 2: Nội thành nén
+node/4548017645,Trạm Y Tế Phường 14 Quận 6,clinic,clinic,,,106.629618,10.759215,8,Quận6,Ring 2: Nội thành nén
+node/4548017646,"Trạm Y tế Phường 9, Quận Tân Bình",clinic,clinic,,,106.6497831,10.7723581,8,TânBình,Ring 2: Nội thành nén
+node/4563552019,Trạm Y tế Phường 1 Quận 11,clinic,clinic,,,106.6384396,10.7564534,8,Quận11,Ring 2: Nội thành nén
+node/4582296797,Trạm Y Tế Phường Tân Thới Hòa,clinic,clinic,,,106.6258808,10.7654613,8,TânPhú,Ring 2: Nội thành nén
+node/4726045489,Trạm Y Tế Phường Bình Hưng Hoà A,doctors,doctor,,,106.6101592,10.7937905,3,BìnhTân,Ring 3: Đô thị hóa nhanh
+node/6727533862,Trạm Y Tế Phường Phú Trung,pharmacy,pharmacy,,,106.645653,10.777815,3,TânPhú,Ring 2: Nội thành nén
+node/7017574263,Trạm Y Tế Phường 7 Quận Phú Nhuận,hospital,hospital,,,106.6866028,10.8037745,6,PhúNhuận,Ring 1: Lõi lịch sử
+node/8982859894,Trạm y tế Phường Tân Mai,,,,,106.8303974,10.9573833,4,,
+node/8995301242,Trạm y tế Hiệp Bình Phước,,,,,106.7223285,10.8559634,6,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/9243986571,Trạm y tế Phường Hiệp Bình Phước,,,,,106.7224888,10.8557053,6,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11056537972,Trung Tâm Y Tế Huyện Nhơn Trạch Tram Y Tế Xã Phước Khánh,hospital,hospital,,,106.7874696,10.6798522,6,,
+node/11093760297,Trạm Y Tế Thuận Mỹ,clinic,clinic,,,106.5637507,10.4466279,6,,
+node/11097066558,Trạm Y Tế Xã Bình Trinh Đông,hospital,hospital,,,106.5156639,10.5393794,6,,
+node/11112384435,Trạm y tế xã Phước Đông,hospital,hospital,,,106.6222104,10.4886683,7,,
+node/11112386855,Trạm Y Tế Xã Tân Ân,hospital,hospital,,,106.5962387,10.4953379,6,,
+node/11153640080,Trạm Y Tế Xã An Hòa,hospital,hospital,,,106.8616285,10.8888316,7,,
+node/11342817557,Trạm y tế Phường Tân Hạnh,,,,,106.7845567,10.9541996,5,,
+node/11757081945,Trạm Y tế Xã Hưng Long,,,,,106.616823,10.6538024,4,BìnhChánh,Ring 4: Ngoại thành
+node/11757081966,Trạm Y tế Xã Hưng Long,,,,,106.6167835,10.653968,4,BìnhChánh,Ring 4: Ngoại thành
+node/11771724325,Trạm y tế Phường 4,,,,,106.65574,10.7915791,4,TânBình,Ring 2: Nội thành nén
+node/11773635224,Trạm Y tế Phường Tân Quý,,,,,106.6207469,10.7910272,4,TânPhú,Ring 2: Nội thành nén
+node/11774744207,Trạm Y tế Tân Quy,,,,,106.7048473,10.7450132,4,Quận7,Ring 3: Đô thị hóa nhanh
+node/11789253360,Trạm y tế Phường Hiệp Phú,,,,,106.7822827,10.843995,6,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11793308587,Trạm y tế Phường Hiệp Phú,,,,,106.7816787,10.8443491,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11813095060,Trạm Y tế Phường Tân Tạo,,,,,106.586637,10.7556342,4,BìnhTân,Ring 3: Đô thị hóa nhanh
+node/11838346598,Trạm y tế - 1786 Nguyễn Duy Trinh,,,,,106.8299719,10.8095565,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11838346602,Trạm y tế - Nguyễn Duy Trinh,,,,,106.8295533,10.8094728,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11847376753,Trạm y tế Phường Tân Phú,,,,,106.7995915,10.8602003,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11847376755,Trạm y tế Phường Tân Phú,,,,,106.7996588,10.8600187,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11847381526,Trạm y tế Tân Kiên,,,,,106.5914472,10.7007726,4,BìnhChánh,Ring 4: Ngoại thành
+node/11847381535,Trạm y tế Tân Kiên,,,,,106.5917027,10.7008735,4,BìnhChánh,Ring 4: Ngoại thành
+node/11862438557,Trạm y tế Tân Thạnh Tây,,,,,106.5609334,10.984878,4,CủChi,Ring 4: Ngoại thành
+node/11866556374,Trạm y tế Xã Lý Nhơn,,,,,106.769935,10.4709162,4,CầnGiờ,Ring 4: Ngoại thành
+node/11868700598,Trạm y tế Phường Long Thạnh Mỹ,,,,,106.8165179,10.8465556,6,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11868700630,Trạm y tế Phường Long Thạnh Mỹ,,,,,106.8164994,10.8464238,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/11869153638,Trạm y tế Xã Bắc Sơn,,,,,106.9555447,10.9586802,4,,
+node/11873793044,Trạm y tế Phường Tân Hạnh,,,,,106.7842077,10.9544753,4,,
+node/12437015555,Trạm y tế phường Phước Long B,,,,,106.7776063,10.8281938,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/12437015566,Trạm y tế phường Phước Long B,,,,,106.777285,10.8284657,4,TP. Thủ Đức,Ring 3: Đô thị hóa nhanh
+node/12690298852,Trạm Y tế phường Tân Phong,clinic,clinic,,,106.7102084,10.7293745,6,Quận7,Ring 3: Đô thị hóa nhanh
+node/12898510778,Trạm Y Tế,,,,,106.6541582,10.7264794,5,BìnhChánh,Ring 4: Ngoại thành
+node/12948921836,Trạm Y Tế,,,,,106.8524138,10.8908688,5,,
+node/13494872088,Trạm Y Tế,,,,,106.6981528,10.7899296,5,Quận1,Ring 1: Lõi lịch sử
+node/13622951702,Trạm y tế phường 15,,,,,106.6322457,10.7275868,4,Quận8,Ring 2: Nội thành nén
+node/14048221529,Trạm y tế phường Bình Thới (điểm y tế 2),clinic,clinic,,,106.6418396,10.7609116,7,Quận11,Ring 2: Nội thành nén
+node/14210987439,Trạm Y tế xã Phú An,,,,,106.5830604,11.0662332,4,,
+node/14210987498,Đối diện Trạm Y tế xã Phú An,,,,,106.5828398,11.0660879,4,,
+node/14210990901,Trạm Y tế Phường Tân An,,,,,106.625532,11.0347623,4,,

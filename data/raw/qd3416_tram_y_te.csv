@@ -1,0 +1,503 @@
+﻿nhom,ttyt_khu_vuc,stt,loai,ten,dia_chi,phuong_xa_moi,co_dau_X,trang_pdf
+A,Trung tâm Y tế khu vực Sài Gòn,,ttyt_khu_vuc,Trung tâm Y tế khu vực Sài Gòn,"Số 02 đường Đặng Tất, phường Tân Định, Thành phố Hồ Chí Minh | Số 01 Đặng Tất, phường Tân Định, Thành phố Hồ Chí Minh | Số 48 - 52 Mã Lộ, phường Tân Định Thành phố Hồ Chí Minh | Số 231 Trần Hưng Đạo, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",phường Tân Định,FALSE,21
+A,Trung tâm Y tế khu vực Sài Gòn,1,tram_y_te,Trạm Y tế phường Tân Định,"Số 72 đường Đinh Tiên Hoàng, phường Tân Định, Thành phố Hồ Chí Minh",phường Tân Định,TRUE,22
+A,Trung tâm Y tế khu vực Sài Gòn,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Định,"Số 64 đường Trần Quang Khải, phường Tân Định, Thành phố Hồ Chí Minh",phường Tân Định,FALSE,22
+A,Trung tâm Y tế khu vực Sài Gòn,2,tram_y_te,Trạm Y tế phường Sài Gòn,"Số 62 đường Hồ Tùng Mậu, phường Sài Gòn, Thành phố Hồ Chí Minh",phường Sài Gòn,TRUE,22
+A,Trung tâm Y tế khu vực Sài Gòn,1,tram_y_te,Trạm Y tế phường Bến Thành,"Số 227 đường Lý Tự Trọng, phường Bến Thành, Thành phố Hồ Chí Minh",phường Bến Thành,TRUE,22
+A,Trung tâm Y tế khu vực Sài Gòn,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bến Thành,"Số 160 đường Nguyễn Công Trứ, phường Bến Thành, Thành phố Hồ Chí Minh",phường Bến Thành,FALSE,22
+A,Trung tâm Y tế khu vực Sài Gòn,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bến Thành,"Số 307 đường Phạm Ngũ Lão, phường Bến Thành, Thành phố Hồ Chí Minh",phường Bến Thành,FALSE,22
+A,Trung tâm Y tế khu vực Sài Gòn,4,tram_y_te,Trạm Y tế phường Cầu Ông Lãnh,"Số 30 đường Cống Quỳnh, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",phường Cầu Ông Lãnh,TRUE,22
+A,Trung tâm Y tế khu vực Sài Gòn,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Cầu Ông Lãnh,"Số 97 đường Cô Giang, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",phường Cầu Ông Lãnh,FALSE,22
+A,Trung tâm Y tế khu vực Sài Gòn,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Cầu Ông Lãnh,"Số 522 đường Võ Văn Kiệt, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",phường Cầu Ông Lãnh,FALSE,22
+A,Trung tâm Y tế khu vực Sài Gòn,4.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bến Thành,"Số 242 đường Võ Văn Kiệt, phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh",phường Cầu Ông Lãnh,FALSE,22
+A,Trung tâm Y tế khu vực Nhiêu Lộc,,ttyt_khu_vuc,Trung tâm Y tế khu vực Nhiêu Lộc,"Số 80/5 Bà Huyện Thanh Quan, phường Nhiêu Lộc, Thành phố Hồ Chí Minh Số 309 Nguyễn Thượng Hiền, phường Bàn Cờ, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,FALSE,22
+A,Trung tâm Y tế khu vực Nhiêu Lộc,1,tram_y_te,Trạm Y tế phường Bàn Cờ,"Số 117/1 Bàn Cờ, phường Bàn Cờ, Thành phố Hồ Chí Minh",phường Bàn Cờ,TRUE,22
+A,Trung tâm Y tế khu vực Nhiêu Lộc,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bàn Cờ,"Số 175/4-6 Nguyễn Thiện Thuật, phường Bàn Cờ, Thành phố Hồ Chí Minh",phường Bàn Cờ,FALSE,22
+A,Trung tâm Y tế khu vực Nhiêu Lộc,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bàn Cờ,"Số 64 Lý Thái Tổ, phường Bàn Cờ, Thành phố Hồ Chí Minh",phường Bàn Cờ,FALSE,22
+A,Trung tâm Y tế khu vực Nhiêu Lộc,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bàn Cờ,"Số 424 Võ Văn Tần, phường Bàn Cờ, Thành phố Hồ Chí Minh",phường Bàn Cờ,FALSE,22
+A,Trung tâm Y tế khu vực Nhiêu Lộc,1,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Bàn Cờ,"Số 420 Nguyễn Đình Chiểu, phường Bàn Cờ, Thành phố Hồ Chí Minh",phường Bàn Cờ,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,2,tram_y_te,Trạm Y tế phường Xuân Hòa,"Số 279 Nam Kỳ Khởi Nghĩa, phường Xuân Hòa, Thành phố Hồ Chí Minh",phường Xuân Hòa,TRUE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Xuân Hòa,"Số 40 Cách Mạng Tháng Tám, phường Xuân Hòa, Thành phố Hồ Chí Minh",phường Xuân Hòa,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Xuân Hòa,"Số 6 Nguyễn Văn Mai, phường Xuân Hòa, Thành phố Hồ Chí Minh",phường Xuân Hòa,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,3,tram_y_te,Trạm Y tế phường Nhiêu Lộc,"Số 368 Cách Mạng Tháng Tám, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,TRUE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Nhiêu Lộc,"Số 14/40C đường Kỳ Đồng, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Nhiêu Lộc,"Số 398B Cách Mạng Tháng Tám, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Nhiêu Lộc,"Số 231 đường Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,3.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Nhiêu Lộc,"Số 407/12 đường Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,FALSE,23
+A,Trung tâm Y tế khu vực Nhiêu Lộc,3.5,diem_y_te,Điểm y tế 5 của Trạm Y tế phường Nhiêu Lộc,"Số 450 đường Lê Văn Sỹ, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",phường Nhiêu Lộc,FALSE,23
+A,Trung tâm Y tế khu vực Xóm Chiếu,1,ttyt_khu_vuc,Trung tâm Y tế khu vực Xóm Chiếu Xóm 2C hiếu,"Số 02 đường Lê Quốc Hưng, phường Xóm Chiếu, Thành phố Hồ Chí Minh | Số 217 Khánh Hội, phường Vĩnh Hội, Thành phố Hồ Chí Minh | Số 51 Vĩnh Khánh, phường Khánh Hội, Thành phố Hồ Chí Minh | Số 20/14 Nguyễn Trường Tộ, phường Xóm Chiếu, Thành phố Hồ Chí Minh | Số 396/27 Nguyễn Tất Thành, phường Xóm Chiếu, Thành phố Hồ Chí Minh",phường Xóm Chiếu,FALSE,23
+A,Trung tâm Y tế khu vực Xóm Chiếu,1,tram_y_te,Trạm Y tế phường Vĩnh Hội,"Số 183C/3B đường Tôn Thất Thuyết, phường Vĩnh Hội, Thành phố Hồ Chí Minh",phường Vĩnh Hội,TRUE,23
+A,Trung tâm Y tế khu vực Xóm Chiếu,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Vĩnh Hội,"Số 01 đường Nguyễn Khoái, phường Vĩnh Hội, Thành phố Hồ Chí Minh",phường Vĩnh Hội,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Vĩnh Hội,"Số 226 đường Bến Vân Đồn, phường Vĩnh Hội, Thành phố Hồ Chí Minh",phường Vĩnh Hội,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Vĩnh Hội,"Số 209/10C đường Tôn Thất Thuyết, phường Vĩnh Hội, Thành phố Hồ Chí Minh",phường Vĩnh Hội,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,2,tram_y_te,Trạm Y tế phường Khánh Hội,"Số 178 đường Bến Vân Đồn, phường Khánh Hội, Thành phố Hồ Chí Minh",phường Khánh Hội,TRUE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Khánh Hội,"Số 122/30A đường Tôn Đản, phường Khánh Hội, Thành phố Hồ Chí Minh",phường Khánh Hội,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Khánh Hội,"Số 55 đường Tôn Đản, phường Khánh Hội, Thành phố Hồ Chí Minh",phường Khánh Hội,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,3,tram_y_te,Trạm Y tế phường Xóm Chiếu,"Số 24 đường Lê Văn Linh, phường Xóm Chiếu, Thành phố Hồ Chí Minh",phường Xóm Chiếu,TRUE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Xóm Chiếu,"Số 92B/20 đường Tôn Thất Thuyết, phường Xóm Chiếu, Thành phố Hồ Chí Minh",phường Xóm Chiếu,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Xóm Chiếu,"Số 89 bis đường Tôn Thất Thuyết, phường Xóm Chiếu, Thành phố Hồ Chí Minh",phường Xóm Chiếu,FALSE,24
+A,Trung tâm Y tế khu vực Xóm Chiếu,1,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Xóm Chiếu,"Số 448/3E đường Nguyễn Tất Thành, phường Xóm Chiếu, Thành phố Hồ Chí Minh",phường Xóm Chiếu,FALSE,24
+A,Trung tâm Y tế khu vực Chợ Lớn,,ttyt_khu_vuc,Trung tâm Y tế khu vực Chợ Lớn,"Số 642A đường Nguyễn Trãi, phường Chợ Lớn, Thành phố Hồ Chí Minh | Số 591A Nguyễn Trãi, phường An Đông, Thành phố Hồ Chí Minh | Số 164 - 166 - 168 - 170 Nguyễn Tri Phương, phường An Đông, Thành phố Hồ Chí Minh | Số 136G Nguyễn Tri Phương, phường An Đông, Thành phố Hồ Chí Minh | Số 74 - 76 - 78 Ngô Quyền, phường An Đông, Thành phố Hồ Chí Minh | Số 262 Hồng Bàng, phường Chợ Lớn, Thành phố Hồ Chí Minh",phường Chợ Lớn,FALSE,24
+A,Trung tâm Y tế khu vực Chợ Lớn,1,tram_y_te,Trạm Y tế phường Chợ Quán,"Số 76 đường Nguyễn Biểu, phường Chợ Quán, Thành phố Hồ Chí Minh",phường Chợ Quán,TRUE,24
+A,Trung tâm Y tế khu vực Chợ Lớn,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Chợ Quán,"Số 458 đường Trần Hưng Đạo, phường Chợ Quán, Thành phố Hồ Chí Minh",phường Chợ Quán,FALSE,24
+A,Trung tâm Y tế khu vực Chợ Lớn,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Chợ Quán,"Số 140 đường Lê Hồng Phong, phường Chợ Quán, Thành phố Hồ Chí Minh",phường Chợ Quán,FALSE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,2,tram_y_te,Trạm Y tế phường An Đông,"Số 282 đường Trần Phú, phường An Đông, Thành phố Hồ Chí Minh",phường An Đông,TRUE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường An Đông,"Số 50 đường Nguyễn Văn Đừng, phường An Đông, Thành phố Hồ Chí Minh",phường An Đông,FALSE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,1,diem_y_te,Điểm y tế 2 của Trạm Y tế phường An Đông,"Số 86D/3 đường Hùng Vương, phường An Đông, Thành phố Hồ Chí Minh",phường An Đông,FALSE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,3,tram_y_te,Trạm Y tế phường Chợ Lớn,"Số 227 đường Nguyễn Chí Thanh, phường Chợ Lớn, Thành phố Hồ Chí Minh",phường Chợ Lớn,TRUE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Chợ Lớn,"Số 225B đường Trần Hưng Đạo, phường Chợ Lớn, Thành phố Hồ Chí Minh",phường Chợ Lớn,FALSE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Chợ Lớn,"Số 227 đường Hải Thượng Lãn Ông, phường Chợ Lớn, Thành phố Hồ Chí Minh",phường Chợ Lớn,FALSE,25
+A,Trung tâm Y tế khu vực Chợ Lớn,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Chợ Lớn,"Số 525 đường Trần Hưng Đạo, phường Chợ Lớn, Thành phố Hồ Chí Minh",phường Chợ Lớn,FALSE,25
+A,Trung tâm Y tế khu vực Phú Lâm,,ttyt_khu_vuc,Trung tâm Y tế khu vực Phú Lâm,"số A14/1 Bà Hom, phường Phú Lâm, Thành phố Hồ Chí Minh | Số 1039A Hồng Bàng, phường Phú Lâm, Thành phố Hồ Chí Minh",phường Phú Lâm,FALSE,25
+A,Trung tâm Y tế khu vực Phú Lâm,1,tram_y_te,Trạm Y tế phường Bình Tiên,"Số 148-150 Gia Phú, phường Bình Tiên, Thành phố Hồ Chí Minh",phường Bình Tiên,TRUE,25
+A,Trung tâm Y tế khu vực Phú Lâm,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Tiên,"Số 67-69 Mai Xuân Thưởng, phường Bình Tiên, Thành phố Hồ Chí Minh",phường Bình Tiên,FALSE,25
+A,Trung tâm Y tế khu vực Phú Lâm,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Tiên,"Số 715 Phạm Văn Chí, phường Bình Tiên, Thành phố Hồ Chí Minh",phường Bình Tiên,FALSE,25
+A,Trung tâm Y tế khu vực Phú Lâm,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bình Tiên,"Số 958/24K Lò Gốm, phường Bình Tiên, Thành phố Hồ Chí Minh",phường Bình Tiên,FALSE,25
+A,Trung tâm Y tế khu vực Phú Lâm,2,tram_y_te,Trạm Y tế phường Bình Tây,"Số 223 Hậu Giang, phường Bình Tây, Thành phố Hồ Chí Minh",phường Bình Tây,TRUE,25
+A,Trung tâm Y tế khu vực Phú Lâm,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Tây,"Số 69 Phạm Đình Hổ, phường Bình Tây, Thành phố Hồ Chí Minh",phường Bình Tây,FALSE,25
+A,Trung tâm Y tế khu vực Phú Lâm,1,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Tây,"Số 30/13 Nguyễn Đình Chi, phường Bình Tây, Thành phố Hồ Chí Minh",phường Bình Tây,FALSE,26
+A,Trung tâm Y tế khu vực Phú Lâm,3,tram_y_te,Trạm Y tế phường Bình Phú,"Số 20-22C Lý Chiêu Hoàng, phường Bình Phú, Thành phố Hồ Chí Minh",phường Bình Phú,TRUE,26
+A,Trung tâm Y tế khu vực Phú Lâm,3.1,diem_y_te,Điểm y tế của Trạm Y tế phường Bình Phú,"Số 2A đường số 14, phường Bình Phú, Thành phố Hồ Chí Minh",phường Bình Phú,FALSE,26
+A,Trung tâm Y tế khu vực Phú Lâm,4,tram_y_te,Trạm Y tế phường Phú Lâm,"Số 137bis Tân Hòa Đông, phường Phú Lâm, Thành phố Hồ Chí Minh",phường Phú Lâm,TRUE,26
+A,Trung tâm Y tế khu vực Phú Lâm,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phú Lâm,"Số 264-266 Nguyễn Văn Luông, phường Phú Lâm, Thành phố Hồ Chí Minh",phường Phú Lâm,FALSE,26
+A,Trung tâm Y tế khu vực Phú Lâm,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú Lâm,"Số A14/1 Bà Hom, phường Phú Lâm, Thành phố Hồ Chí Minh",phường Phú Lâm,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,1,tram_y_te,Trạm Y tế phường Phú Thuận,"Số 1705 đường Huỳnh Tấn Phát, phường Phú Thuận, Thành phố Hồ Chí Minh",phường Phú Thuận,TRUE,26
+A,Trung tâm Y tế khu vực Tân Hưng,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường Phú Thuận,"A53-A54-A55 Khu dân cư Tân Thuận Nam, phường Phú Thuận, Thành phố Hồ Chí Minh",phường Phú Thuận,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,2,tram_y_te,Trạm Y tế phường Tân Mỹ,"Số 01 đường Võ Thị Đặng, phường Tân Mỹ, Thành phố Hồ Chí Minh",phường Tân Mỹ,TRUE,26
+A,Trung tâm Y tế khu vực Tân Hưng,3,tram_y_te,Trạm Y tế phường Tân Thuận,"Số 531 - 533 đường Huỳnh Tấn Phát, phường Tân Thuận, Thành phố Hồ Chí Minh",phường Tân Thuận,TRUE,26
+A,Trung tâm Y tế khu vực Tân Hưng,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Thuận,"Số 478 đường Huỳnh Tấn Phát, phường Tân Thuận, Thành phố Hồ Chí Minh",phường Tân Thuận,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Thuận,"Số 139 đường Trần Xuân Soạn, phường Tân Thuận, Thành phố Hồ Chí Minh",phường Tân Thuận,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,1,tram_y_te,Trạm Y tế phường Tân Hưng,"Số 208 đường Lê Văn Lương, phường Tân Hưng, Thành phố Hồ Chí Minh",phường Tân Hưng,TRUE,26
+A,Trung tâm Y tế khu vực Tân Hưng,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Hưng,"Số 946 đường Nguyễn Văn Linh, phường Tân Hưng, Thành phố Hồ Chí Minh",phường Tân Hưng,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Hưng,"Số 107 đường số 15, phường Tân Hưng, Thành phố Hồ Chí Minh",phường Tân Hưng,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,4.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Tân Hưng,"Số 98 đường số 13, phường Tân Hưng, Thành phố Hồ Chí Minh",phường Tân Hưng,FALSE,26
+A,Trung tâm Y tế khu vực Tân Hưng,VI,ttyt_khu_vuc,Trung tâm Y tế khu vực Tân Hưng,"Số 101 đường Nguyễn Thị Thập phường Tân Mỹ, Thành phố Hồ Chí Minh",phường Tân Mỹ,FALSE,
+A,Trung tâm Y tế khu vực Bình Đông,,ttyt_khu_vuc,Trung tâm Y tế khu vực Bình Đông,"Số 28 đường số 1, phường Bình Đông, Thành phố Hồ Chí Minh | Số 7-9 đường Dương Bạch Mai, phường Chánh Hưng, Thành phố Hồ Chí Minh",phường Bình Đông,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,1,tram_y_te,Trạm Y tế Phường Chánh Hưng,"Số 141 đường Hưng Phú, phường Chánh Hưng, Thành phố Hồ Chí Minh",phường Chánh Hưng,TRUE,27
+A,Trung tâm Y tế khu vực Bình Đông,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế Phường Chánh Hưng,"Số 314 đường Âu Dương Lân, phường Chánh Hưng, Thành phố Hồ Chí Minh",phường Chánh Hưng,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế Phường Chánh Hưng,"Số 456 đường Dương Bá Trạc, phường Chánh Hưng, Thành phố Hồ Chí Minh",phường Chánh Hưng,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế Phường Chánh Hưng,"Số 623 đường Phạm Thế Hiển, phường Chánh Hưng, Thành phố Hồ Chí Minh",phường Chánh Hưng,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,1.4,diem_y_te,Điểm y tế 4 của Trạm Y tế Phường Chánh Hưng,"Số 18 đường số 1, Khu Hiệp Ân, phường Chánh Hưng, Thành phố Hồ Chí Minh",phường Chánh Hưng,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,2,tram_y_te,Trạm Y tế Phường Bình Đông,"Số 2683 đường Phạm Thế Hiển, phường Bình Đông, Thành phố Hồ Chí Minh",phường Bình Đông,TRUE,27
+A,Trung tâm Y tế khu vực Bình Đông,1,diem_y_te,Điểm y tế của Trạm Y tế Phường Bình Đông,"Số 1663 đường Phạm Thế Hiển, phường Bình Đông, Thành phố Hồ Chí Minh",phường Bình Đông,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,3,tram_y_te,Trạm Y tế Phường Phú Định,"Số 6B đường Phú Định, phường Phú Định, Thành phố Hồ Chí Minh",phường Phú Định,TRUE,27
+A,Trung tâm Y tế khu vực Bình Đông,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế Phường Phú Định,"Số 59 đường Lương Ngọc Quyến, phường Phú Định, Thành phố Hồ Chí Minh",phường Phú Định,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú Định,"Số 64 đường Hoài Thanh, phường Phú Định, Thành phố Hồ Chí Minh",phường Phú Định,FALSE,27
+A,Trung tâm Y tế khu vực Bình Đông,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế Phường Phú Định,"Số 19 đường Mễ Cốc, Phường Phú Định, Thành phố Hồ Chí Minh",phường Phú Định,FALSE,27
+A,Trung tâm Y tế khu vực Hòa Hưng,,ttyt_khu_vuc,Trung tâm Y tế khu vực Hòa Hưng,"Số 403 đường Cách Mạng Tháng Tám, phường Hòa Hưng, Thành phố Hồ Chí Minh | Số 473C đường Cách Mạng Tháng Tám, phường Hòa Hưng, Thành phố Hồ Chí Minh | Số 475A đường Cách Mạng Tháng Tám, phường Hòa Hưng, Thành phố Hồ Chí Minh | Số 475B đường Cách Mạng Tháng Tám, phường Hòa Hưng, Thành phố Hồ Chí Minh | Số 571 đường Sư Vạn Hạnh, phường Hòa Hưng, Thành phố Hồ Chí Minh",phường Hòa Hưng,FALSE,27
+A,Trung tâm Y tế khu vực Hòa Hưng,1,tram_y_te,Trạm Y tế phường Diên Hồng,"Số 397 đường Tô Hiến Thành, phường Diên Hồng, Thành phố Hồ Chí Minh",phường Diên Hồng,TRUE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Diên Hồng,"Số 32 đường Ngô Quyền, phường Diên Hồng, Thành phố Hồ Chí Minh",phường Diên Hồng,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Diên Hồng,"Số 400 đường Nguyễn Chí Thanh, phường Diên Hồng, Thành phố Hồ Chí Minh",phường Diên Hồng,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Diên Hồng,"Số 91D Cư xá Lý Thường Kiệt, phường Diên Hồng, Thành phố Hồ Chí Minh",phường Diên Hồng,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,1.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Diên Hồng,"Số 384 đường Bà Hạt, phường Diên Hồng, Thành phố Hồ Chí Minh",phường Diên Hồng,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,2,tram_y_te,Trạm Y tế phường Hòa Hưng,"Số 85 đường Hòa Hưng, phường Hòa Hưng, Thành phố Hồ Chí Minh",phường Hòa Hưng,TRUE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Hòa Hưng,"Số 463A2 đường Cách Mạng Tháng Tám, phường Hòa Hưng, Thành phố Hồ Chí Minh",phường Hòa Hưng,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Hòa Hưng,"Số 64 đường Tô Hiến Thành, phường Hòa Hưng, Thành phố Hồ Chí Minh",phường Hòa Hưng,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,3,tram_y_te,Trạm Y tế Phường Vườn Lài,"Số 262 đường Nguyễn Tri Phương, phường Vườn Lài, Thành phố Hồ Chí Minh",phường Vườn Lài,TRUE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Vườn Lài,"Số 498/43 đường Lê Hồng Phong, phường Vườn Lài, Thành phố Hồ Chí Minh",phường Vườn Lài,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Vườn Lài,"Số 140 đường Hùng Vương, phường Vườn Lài, Thành phố Hồ Chí Minh",phường Vườn Lài,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Vườn Lài,"Số 445 đường Lý Thái Tổ, phường Vườn Lài, Thành phố Hồ Chí Minh",phường Vườn Lài,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,3.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Vườn Lài,"Số 456 đường Lý Thái Tổ, phường Vườn Lài, Thành phố Hồ Chí Minh",phường Vườn Lài,FALSE,28
+A,Trung tâm Y tế khu vực Hòa Hưng,3.5,diem_y_te,Điểm y tế 5 của Trạm Y tế phường Vườn Lài,"Số 192 đường Cao Thắng, phường Vườn Lài, Thành phố Hồ Chí Minh",phường Vườn Lài,FALSE,28
+A,Trung tâm Y tế khu vực Bình Thới,1,ttyt_khu_vuc,Trung tâm Y tế khu vực Bình Thới,"Số 72A đường số 5 cư xá Bình Thới, phường Bình Thới, Thành phố Hồ Chí Minh | Số 349/1 Lê Đại Hành, phường Phú Thọ, Thành phố Hồ Chí Minh",phường Bình Thới,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,1,tram_y_te,Trạm Y tế phường Minh Phụng,"Số 526 Đường Hồng Bàng, phường Minh Phụng, Thành phố Hồ Chí Minh",phường Minh Phụng,TRUE,29
+A,Trung tâm Y tế khu vực Bình Thới,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Minh Phụng,"Số 8/32 đường Tân Hóa, phường Minh Phụng, Thành phố Hồ Chí Minh",phường Minh Phụng,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Minh Phụng,"Số 144 đường Phó Cơ Điều, phường Minh Phụng,Thành phố Hồ Chí Minh",phường Minh Phụng,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,2,tram_y_te,Trạm Y tế phường Bình Thới,"Số 238/18A đường Đội Cung, phường Bình Thới, Thành phố Hồ Chí Minh",phường Bình Thới,TRUE,29
+A,Trung tâm Y tế khu vực Bình Thới,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Thới,"Số 48/7-9 đường Dương Đình Nghệ, phường Bình Thới, Thành phố Hồ Chí Minh",phường Bình Thới,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Thới,"Số 111/2A đường Lạc Long Quân, phường Bình Thới, Thành phố Hồ Chí Minh",phường Bình Thới,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,3,tram_y_te,Trạm Y tế phường Hòa Bình,"Số 43C-45C Cư xá Phú Hòa, đường Lạc Long Quân, phường Hòa Bình, Thành phố Hồ Chí Minh",phường Hòa Bình,TRUE,29
+A,Trung tâm Y tế khu vực Bình Thới,3.1,diem_y_te,Điểm y tế của Trạm Y tế phường Hoà Bình,"Số 125 Đường 100 Bình Thới, phường Hòa Bình, Thành phố Hồ Chí Minh",phường Hòa Bình,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,4,tram_y_te,Trạm Y tế phường Phú Thọ,"Số 62/13 Đường số 02 cư xá Lữ Gia, phường Phú Thọ, Thành phố Hồ Chí Minh",phường Phú Thọ,TRUE,29
+A,Trung tâm Y tế khu vực Bình Thới,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phú Thọ,"Số 228 đường Lãnh Binh Thăng, phường Phú Thọ, Thành phố Hồ Chí Minh",phường Phú Thọ,FALSE,29
+A,Trung tâm Y tế khu vực Bình Thới,1,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú Thọ,"Số 1.156 Đường Ba Tháng Hai, phường Phú Thọ, Thành phố Hồ Chí Minh",phường Phú Thọ,FALSE,29
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,,ttyt_khu_vuc,Trung tâm Y tế khu vực Tân Thới Hiệp,"Số 495 Dương Thị Mười, phường Tân Thới Hiệp, Thành phố Hồ Chí Minh | Số 79 đường Tô Ngọc Vân, phường Thới An, Thành phố Hồ Chí Minh",phường Tân Thới Hiệp,FALSE,29
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,1,tram_y_te,Trạm Y tế phường An Phú Đông,"Số 44 đường Vườn Lài, phường An Phú Đông, Thành phố Hồ Chí Minh",phường An Phú Đông,TRUE,29
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường An Phú Đông,"Số 538/2 đường TL29, phường An Phú Đông, Thành phố Hồ Chí Minh",phường An Phú Đông,FALSE,29
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,2,tram_y_te,Trạm Y tế phường Thới An,"Số 30 đường TA16, phường Thới An, Thành phố Hồ Chí Minh",phường Thới An,TRUE,29
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,2.1,diem_y_te,Điểm y tế của Trạm Y tế phường Thới An,"Số 459 đường Tô Ngọc Vân, phường Thới An, Thành phố Hồ Chí Minh",phường Thới An,FALSE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,3,tram_y_te,Trạm Y tế phường Tân Thới Hiệp,"Số 286B đường HT13, phường Tân Thới Hiệp, Thành phố Hồ Chí Minh",phường Tân Thới Hiệp,TRUE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,3.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Thới Hiệp,"Số 99/7 đường Nguyễn Thị Đặng, phường Tân Thới Hiệp, Thành phố Hồ Chí Minh",phường Tân Thới Hiệp,FALSE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,4,tram_y_te,Trạm Y tế phường Trung Mỹ Tây,"Số 43 đường Trần Thị Năm, phường Trung Mỹ Tây, Thành phố Hồ Chí Minh",phường Trung Mỹ Tây,TRUE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Trung Mỹ Tây,"Số 2384/34 đường Quốc lộ 1A, phường Trung Mỹ Tây, Thành phố Hồ Chí Minh",phường Trung Mỹ Tây,FALSE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,5,tram_y_te,Trạm Y tế Phường Đông Hưng Thuận,"Số 593 đường Nguyễn Văn Quá, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh",phường Đông Hưng Thuận,TRUE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Đông Hưng Thuận,"Số 4/9D đường Tân Thới Nhất 01, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh",phường Đông Hưng Thuận,FALSE,30
+A,Trung tâm Y tế khu vực Tân Thới Hiệp,5.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Đông Hưng Thuận,"Số 49 đường DD7, phường Đông Hưng Thuận, Thành phố Hồ Chí Minh",phường Đông Hưng Thuận,FALSE,30
+A,Trung tâm Y tế khu vực Bình Tân,,ttyt_khu_vuc,Trung tâm Y tế khu vực Bình Tân,"Số 1014/88/1 Tân Kỳ Tân Quý, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh | Số 549 Hồ Học Lãm, phường An Lạc, Thành phố Hồ Chí Minh",phường Bình Hưng Hòa,FALSE,30
+A,Trung tâm Y tế khu vực Bình Tân,1,tram_y_te,Trạm Y tế phường An Lạc,"Số 835 đường Tỉnh lộ 10, phường An Lạc, Thành phố Hồ Chí Minh",phường An Lạc,TRUE,30
+A,Trung tâm Y tế khu vực Bình Tân,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường An Lạc,"Số 64A đường 2C, Khu dân cư Nam Hùng Vương, phường An Lạc, Thành phố Hồ Chí Minh",phường An Lạc,FALSE,30
+A,Trung tâm Y tế khu vực Bình Tân,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường An Lạc,"Số 9-11 Lô I, đường Nguyễn Thức Đường, phường An Lạc, Thành phố Hồ Chí Minh",phường An Lạc,FALSE,30
+A,Trung tâm Y tế khu vực Bình Tân,2,tram_y_te,Trạm Y tế phường Tân Tạo,"Số 02 đường 3C, phường Tân Tạo, Thành phố Hồ Chí Minh",phường Tân Tạo,TRUE,30
+A,Trung tâm Y tế khu vực Bình Tân,3,tram_y_te,Trạm Y tế phường Bình Trị Đông,"Số 815 đường Hương Lộ 2, phường Bình Trị Đông, Thành phố Hồ Chí Minh",phường Bình Trị Đông,TRUE,30
+A,Trung tâm Y tế khu vực Bình Tân,3.1,diem_y_te,Điểm y tế của Trạm Y tế phường Bình Trị Đông,"Số 276/51 đường Tân Hòa Đông, phường Bình Trị Đông, Thành phố Hồ Chí Minh",phường Bình Trị Đông,FALSE,30
+A,Trung tâm Y tế khu vực Bình Tân,4,tram_y_te,Trạm Y tế phường Bình Hưng Hòa,"Số 716 đường Tân Kỳ Tân Quý, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh",phường Bình Hưng Hòa,TRUE,30
+A,Trung tâm Y tế khu vực Bình Tân,1,diem_y_te,Điểm y tế của Trạm Y tế phường Bình Hưng Hòa,"Số 621 đường Tân Kỳ Tân Quý, phường Bình Hưng Hòa, Thành phố Hồ Chí Minh",phường Bình Hưng Hòa,FALSE,31
+A,Trung tâm Y tế khu vực Bình Tân,5,tram_y_te,Trạm Y tế phường Bình Tân,"Số 41 đường 16, phường Bình Tân, Thành phố Hồ Chí Minh",phường Bình Tân,TRUE,31
+A,Trung tâm Y tế khu vực Bình Tân,5.1,diem_y_te,Điểm y tế của Trạm Y tế phường Bình Tân,"Số 1452 đường Tỉnh lộ 10, phường Bình Tân, Thành phố Hồ Chí Minh",phường Bình Tân,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,,ttyt_khu_vuc,Trung tâm Y tế khu vực Bình Thạnh,"Số 99/6 Nơ Trang Long, phường Bình Lợi Trung, Thành phố Hồ Chí Minh | Số 8/104 Đinh Bộ Lĩnh, phường Bình Thạnh, Thành phố Hồ Chí Minh",phường Bình Lợi Trung,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1,tram_y_te,Trạm Y tế phường Gia Định,"Số 339 đường Bạch Đằng, phường Gia Định, Thành phố Hồ Chí Minh",phường Gia Định,TRUE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Gia Định,"Số 91/18G Lê Văn Duyệt, phường Gia Định, Thành phố Hồ Chí Minh",phường Gia Định,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Gia Định,"Số 54 Vũ Tùng, phường Gia Định, Thành phố Hồ Chí Minh",phường Gia Định,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Gia Định,"Số 60 Vũ Tùng, phường Gia Định, Thành phố Hồ Chí Minh",phường Gia Định,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Gia Định,"Số 42/16 Hoàng Hoa Thám, phường Gia Định, Thành phố Hồ Chí Minh",phường Gia Định,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1.5,diem_y_te,Điểm y tế 5 của Trạm Y tế phường Gia Định,"Số 105 Xô Viết Nghệ Tĩnh, phường Gia Định, Thành phố Hồ Chí Minh",phường Gia Định,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,2,tram_y_te,Trạm Y tế phường Bình Lợi Trung,"Số 21A Bình Lợi, phường Bình Lợi Trung, Thành phố Hồ Chí Minh",phường Bình Lợi Trung,TRUE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Lợi Trung,"Số 45/25/17 Nguyễn Văn Đậu, phường Bình Lợi Trung, Thành phố Hồ Chí Minh",phường Bình Lợi Trung,FALSE,31
+A,Trung tâm Y tế khu vực Bình Thạnh,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Lợi Trung,"Số 323/7 Lê Quang Định, phường Bình Lợi Trung, Thành phố Hồ Chí Minh",phường Bình Lợi Trung,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,2.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bình Lợi Trung,"Số 235 Phan Văn Trị, phường Bình Lợi Trung, Thành phố Hồ Chí Minh",phường Bình Lợi Trung,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,3,tram_y_te,Trạm Y tế phường Bình Thạnh,"Số 435-437 Xô Viết Nghệ Tĩnh, phường Bình Thạnh, Thành phố Hồ Chí Minh",phường Bình Thạnh,TRUE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Thạnh,"Số 290/43 Nơ Trang Long, phường Bình Thạnh, Thành phố Hồ Chí Minh",phường Bình Thạnh,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Thạnh,"Số 196 Bis Nơ Trang Long, phường Bình Thạnh, Thành phố Hồ Chí Minh",phường Bình Thạnh,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bình Thạnh,"Số 32/21 Nguyễn Huy Lượng, phường Bình Thạnh, Thành phố Hồ Chí Minh",phường Bình Thạnh,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,3.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Bình Thạnh,"Số 8/8B Nguyễn Thiện Thuật, phường Bình Thạnh, Thành phố Hồ Chí Minh",phường Bình Thạnh,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,4,tram_y_te,Trạm Y tế phường Thạnh Mỹ Tây,"Số 220/24 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",phường Thạnh Mỹ Tây,TRUE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Thạnh Mỹ Tây,"Số 220/2 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",phường Thạnh Mỹ Tây,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Thạnh Mỹ Tây,"Số B7 Phú Mỹ, phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",phường Thạnh Mỹ Tây,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,4.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Thạnh Mỹ Tây,"Số 524 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh",phường Thạnh Mỹ Tây,FALSE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,1,tram_y_te,Trạm Y tế phường Bình Quới,"Số 1, Khu Hành chính Thanh Đa, phường Bình Quới, Thành phố Hồ Chí Minh",phường Bình Quới,TRUE,32
+A,Trung tâm Y tế khu vực Bình Thạnh,5.1,diem_y_te,Điểm y tế của Trạm Y tế phường Bình Quới,"Số 1003 đường Bình Quới, phường Bình Quới, Thành phố Hồ Chí Minh",phường Bình Quới,FALSE,32
+A,Trung tâm Y tế khu vực Gò Vấp,,ttyt_khu_vuc,Trung tâm Y tế khu vực Gò Vấp,"Số 662 - 664 - 666 Lê Đức Thọ, phường An Hội Đông, Thành phố Hồ Chí Minh | Số 201 Nguyễn Thái Sơn, phường Hạnh Thông, Thành phố Hồ Chí Minh | Số 556 Lê Đức Thọ, phường Gò Vấp, Thành phố Hồ Chí Minh",phường An Hội Đông,FALSE,32
+A,Trung tâm Y tế khu vực Gò Vấp,1,tram_y_te,Trạm Y tế phường Hạnh Thông,"Số 79 đường Nguyễn Văn Nghi, phường Hạnh Thông, Thành phố Hồ Chí Minh",phường Hạnh Thông,TRUE,32
+A,Trung tâm Y tế khu vực Gò Vấp,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Hạnh Thông,"Số 499/4/1 đường Lê Quang Định (số cũ: 487/14 đường Lê Quang Định), phường Hạnh Thông, Thành phố Hồ Chí Minh",phường Hạnh Thông,FALSE,32
+A,Trung tâm Y tế khu vực Gò Vấp,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Hạnh Thông,"Số 124/3 đường Phạm Văn Đồng (Số cũ: 123/5 Phạm Văn Đồng), phường Hạnh Thông, Thành phố Hồ Chí Minh",phường Hạnh Thông,FALSE,33
+A,Trung tâm Y tế khu vực Gò Vấp,2,tram_y_te,Trạm Y tế phường An Nhơn,"Số 364 - 366 đường Lê Đức Thọ, phường An Nhơn, Thành phố Hồ Chí Minh",phường An Nhơn,TRUE,33
+A,Trung tâm Y tế khu vực Gò Vấp,2.1,diem_y_te,Điểm y tế của Trạm Y tế phường An Nhơn,"Số 310/31 đường Dương Quảng Hàm, phường An Nhơn, Thành phố Hồ Chí Minh",phường An Nhơn,FALSE,33
+A,Trung tâm Y tế khu vực Gò Vấp,3,tram_y_te,Trạm Y tế phường Gò Vấp,"Số 507B đường Quang Trung, phường Gò Vấp, Thành phố Hồ Chí Minh",phường Gò Vấp,TRUE,33
+A,Trung tâm Y tế khu vực Gò Vấp,1,diem_y_te,Điểm y tế của Trạm Y tế phường Gò Vấp,"Số 37 đường Nguyễn Văn Lượng, phường Gò Vấp, Thành phố Hồ Chí Minh",phường Gò Vấp,FALSE,33
+A,Trung tâm Y tế khu vực Gò Vấp,4,tram_y_te,Trạm Y tế phường Thông Tây Hội,"Số 1000 đường Quang Trung, phường Thông Tây Hội, Thành phố Hồ Chí Minh",phường Thông Tây Hội,TRUE,33
+A,Trung tâm Y tế khu vực Gò Vấp,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Thông Tây Hội,"Số 637 đường Quang Trung, phường Thông Tây Hội, Thành phố Hồ Chí Minh",phường Thông Tây Hội,FALSE,33
+A,Trung tâm Y tế khu vực Gò Vấp,5,tram_y_te,Trạm Y tế phường An Hội Tây,"Số 218/39 đường Nguyễn Duy Cung, phường An Hội Tây, Thành phố Hồ Chí Minh",phường An Hội Tây,TRUE,33
+A,Trung tâm Y tế khu vực Gò Vấp,5.1,diem_y_te,Điểm y tế của Trạm Y tế phường An Hội Tây,"Số 397 đường Phan Huy Ích, phường An Hội Tây, Thành phố Hồ Chí Minh",phường An Hội Tây,FALSE,33
+A,Trung tâm Y tế khu vực Gò Vấp,6,tram_y_te,Trạm Y tế phường An Hội Đông,"Số 440/44 đường Thống Nhất, phường An Hội Đông, Thành phố Hồ Chí Minh",phường An Hội Đông,TRUE,33
+A,Trung tâm Y tế khu vực Gò Vấp,6.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường An Hội Đông,"Số 818 đường Thống nhất (Số cũ: 660 Thống Nhất), phường An Hội Đông, Thành phố Hồ Chí Minh",phường An Hội Đông,FALSE,33
+A,Trung tâm Y tế khu vực Gò Vấp,6.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường An Hội Đông,"Số 1161 đường Lê Đức Thọ, phường An Hội Đông, Thành phố Hồ Chí Minh",phường An Hội Đông,FALSE,33
+A,Trung tâm Y tế khu vực Phú Nhuận,,ttyt_khu_vuc,Trung tâm Y tế khu vực Phú Nhuận,"Số 23 Nguyễn Văn Đậu, phường Đức Nhuận, Thành phố Hồ Chí Minh | Số 72/6 Huỳnh Văn Bánh, phường Cầu Kiệu, Thành phố Hồ Chí Minh | Số 373 Nguyễn Kiệm, phường Đức Nhuận, Thành phố Hồ Chí Minh",phường Đức Nhuận,FALSE,33
+A,Trung tâm Y tế khu vực Phú Nhuận,1,tram_y_te,Trạm Y tế phường Đức Nhuận,"Số 80A đường Thích Quảng Đức, phường Đức Nhuận, Thành phố Hồ Chí Minh",phường Đức Nhuận,TRUE,33
+A,Trung tâm Y tế khu vực Phú Nhuận,1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Đức Nhuận,"Số 166 đường Thích Quảng Đức, phường Đức Nhuận, Thành phố Hồ Chí Minh",phường Đức Nhuận,FALSE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Đức Nhuận,"Số 387 đường Phan Xích Long, phường Đức Nhuận, Thành phố Hồ Chí Minh",phường Đức Nhuận,FALSE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,2,tram_y_te,Trạm Y tế phường Cầu Kiệu,"Số 330/23 đường Phan Đình Phùng, phường Cầu Kiệu, Thành phố Hồ Chí Minh",phường Cầu Kiệu,TRUE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Cầu Kiệu,"Số 01 đường Nguyễn Trọng Tuyển, phường Cầu Kiệu, Thành phố Hồ Chí Minh",phường Cầu Kiệu,FALSE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Cầu Kiệu,"Số 162 đường Phan Đình Phùng, phường Cầu Kiệu, Thành phố Hồ Chí Minh",phường Cầu Kiệu,FALSE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,3,tram_y_te,Trạm Y tế phường Phú Nhuận,"Số 138 đường Đặng Văn Ngữ, phường Phú Nhuận, Thành phố Hồ Chí Minh",phường Phú Nhuận,TRUE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phú Nhuận,"Số 225 đường Huỳnh Văn Bánh, phường Phú Nhuận, Thành phố Hồ Chí Minh",phường Phú Nhuận,FALSE,34
+A,Trung tâm Y tế khu vực Phú Nhuận,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú Nhuận,"Số 223 đường Nguyễn Trọng Tuyển, phường Phú Nhuận, Thành phố Hồ Chí Minh",phường Phú Nhuận,FALSE,34
+A,Trung tâm Y tế khu vực Tân Bình,,ttyt_khu_vuc,Trung tâm Y tế khu vực Tân Bình,"Số 12 Tân Hải, phường Tân Bình, Thành phố Hồ Chí Minh | Số 254/86 Âu Cơ, phường Tân Hòa, Thành phố Hồ Chí Minh",phường Tân Bình,FALSE,34
+A,Trung tâm Y tế khu vực Tân Bình,1,tram_y_te,Trạm Y tế phường Tân Sơn Hòa,"Số 337/5 đường Lê Văn Sỹ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh",phường Tân Sơn Hòa,TRUE,34
+A,Trung tâm Y tế khu vực Tân Bình,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Sơn Hòa,"Số 376 đường Lê Văn Sỹ, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh",phường Tân Sơn Hòa,FALSE,34
+A,Trung tâm Y tế khu vực Tân Bình,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Sơn Hòa,"Số 188 đường Phạm Văn Hai, phường Tân Sơn Hòa, Thành phố Hồ Chí Minh",phường Tân Sơn Hòa,FALSE,34
+A,Trung tâm Y tế khu vực Tân Bình,1,tram_y_te,Trạm Y tế phường Tân Sơn Nhất,"Số 458 đường Cách Mạng Tháng Tám, phường Tân Sơn Nhất, Thành phố Hồ Chí Minh",phường Tân Sơn Nhất,TRUE,34
+A,Trung tâm Y tế khu vực Tân Bình,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Sơn Nhất,"Số 159/1 đường Phạm Văn Hai, phường Tân Sơn Nhất, Thành phố Hồ Chí Minh",phường Tân Sơn Nhất,FALSE,34
+A,Trung tâm Y tế khu vực Tân Bình,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Sơn Nhất,"Số 179 đường Bành Văn Trân, phường Tân Sơn Nhất, Thành phố Hồ Chí Minh",phường Tân Sơn Nhất,FALSE,34
+A,Trung tâm Y tế khu vực Tân Bình,3,tram_y_te,Trạm Y tế phường Tân Hòa,"Số 238 đường Âu Cơ, phường Tân Hòa, Thành phố Hồ Chí Minh",phường Tân Hòa,TRUE,35
+A,Trung tâm Y tế khu vực Tân Bình,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Hòa,"Số 2/61 đường Đất Thánh, phường Tân Hòa, Thành phố Hồ Chí Minh",phường Tân Hòa,FALSE,35
+A,Trung tâm Y tế khu vực Tân Bình,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Hòa,"Số 42 đường Đông Hồ, phường Tân Hòa, Thành phố Hồ Chí Minh",phường Tân Hòa,FALSE,35
+A,Trung tâm Y tế khu vực Tân Bình,4,tram_y_te,Trạm Y tế phường Bảy Hiền,"Số 21 đường Trần Mai Ninh, phường Bảy Hiền, Thành phố Hồ Chí Minh",phường Bảy Hiền,TRUE,35
+A,Trung tâm Y tế khu vực Tân Bình,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bảy Hiền,"Số 304 đường Âu Cơ, phường Bảy Hiền, Thành phố Hồ Chí Minh",phường Bảy Hiền,FALSE,35
+A,Trung tâm Y tế khu vực Tân Bình,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bảy Hiền,"Số 117 đường Năm Châu, phường Bảy Hiền, Thành phố Hồ Chí Minh",phường Bảy Hiền,FALSE,35
+A,Trung tâm Y tế khu vực Tân Bình,5,tram_y_te,Trạm Y tế phường Tân Bình,"Số 347A đường Trường Chinh, phường Tân Bình, Thành phố Hồ Chí Minh",phường Tân Bình,TRUE,35
+A,Trung tâm Y tế khu vực Tân Bình,5.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Bình,"Số 324A đường Trường Chinh, phường Tân Bình, Thành phố Hồ Chí Minh",phường Tân Bình,FALSE,35
+A,Trung tâm Y tế khu vực Tân Bình,6,tram_y_te,Trạm Y tế phường Tân Sơn,"Số 40 đường Trần Thái Tông, phường Tân Sơn, Thành phố Hồ Chí Minh",phường Tân Sơn,TRUE,35
+A,Trung tâm Y tế khu vực Tân Phú,1,ttyt_khu_vuc,Trung tâm Y tế khu vực Tân Phú,"Số 145 đường Nguyễn Xuân Khoát, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh | Số 44A đường Thống Nhất, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh | Số 90C đường Nguyễn Sơn, phường Phú Thạnh, Thành phố Hồ Chí Minh | Số 609 đường Trường Chinh, phường Tân Sơn Nhì, Thành phố Hồ Chí Minh",phường Phú Thọ Hòa,FALSE,35
+A,Trung tâm Y tế khu vực Tân Phú,1,tram_y_te,Trạm Y tế phường Tây Thạnh,"200/14 đường Nguyễn Hữu Tiến, phường Tây Thạnh, Thành phố Hồ Chí Minh",phường Tây Thạnh,TRUE,35
+A,Trung tâm Y tế khu vực Tân Phú,2,tram_y_te,Trạm Y tế phường Tân Sơn Nhì,"382/46 đường Tân Kỳ Tân Quý, phường Tân Sơn Nhì, Thành phố Hồ Chí Minh",phường Tân Sơn Nhì,TRUE,35
+A,Trung tâm Y tế khu vực Tân Phú,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Sơn Nhì,"08 đường Nguyễn Thế Truyện, phường Tân Sơn Nhì, Thành phố Hồ Chí Minh",phường Tân Sơn Nhì,FALSE,35
+A,Trung tâm Y tế khu vực Tân Phú,3,tram_y_te,Trạm Y tế phường Phú Thọ Hòa,"Số 265 đường Tân Quý, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh",phường Phú Thọ Hòa,TRUE,35
+A,Trung tâm Y tế khu vực Tân Phú,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phú Thọ Hòa,"Số 368-370 đường Phú Thọ Hòa, phường Phú Thọ Hòa Thành phố Hồ Chí Minh",phường Phú Thọ Hòa,FALSE,35
+A,Trung tâm Y tế khu vực Tân Phú,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú Thọ Hòa,"Số 44 đường Thống Nhất, phường Phú Thọ Hòa, Thành phố Hồ Chí Minh",phường Phú Thọ Hòa,FALSE,36
+A,Trung tâm Y tế khu vực Tân Phú,4,tram_y_te,Trạm Y tế phường Phú Thạnh,"Số 149/23 đường Lý Thánh Tông, phường Phú Thạnh, Thành phố Hồ Chí Minh",phường Phú Thạnh,TRUE,36
+A,Trung tâm Y tế khu vực Tân Phú,1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phú Thạnh,"Số 221/25 đường Thoại Ngọc Hầu, phường Phú Thạnh, Thành phố Hồ Chí Minh",phường Phú Thạnh,FALSE,36
+A,Trung tâm Y tế khu vực Tân Phú,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú Thạnh,"Số 299 đường Lũy Bán Bích, phường Phú Thạnh, Thành phố Hồ Chí Minh",phường Phú Thạnh,FALSE,36
+A,Trung tâm Y tế khu vực Tân Phú,5,tram_y_te,Trạm Y tế phường Tân Phú,"Số 70/1B đường Huỳnh Thiện Lộc, phường Tân Phú, Thành phố Hồ Chí Minh",phường Tân Phú,TRUE,36
+A,Trung tâm Y tế khu vực Tân Phú,5.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Phú,"Số 419 - 421, đường Âu Cơ, phường Tân Phú, Thành phố Hồ Chí Minh",phường Tân Phú,FALSE,36
+A,Trung tâm Y tế khu vực Thủ Đức,,ttyt_khu_vuc,Trung tâm Y tế khu vực Thủ Đức,"Số 48A Tăng Nhơn Phú, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh | Số 06 Trịnh Khắc Lập, phường Cát Lái, Thành phố Hồ Chí Minh | Số 02 Nguyễn Văn Lịch, phường Linh Xuân, Thành phố Hồ Chí Minh",phường Tăng Nhơn Phú,FALSE,36
+A,Trung tâm Y tế khu vực Thủ Đức,1,tram_y_te,Trạm Y tế phường An Khánh,"Số 89 đường Thảo Điền, phường An Khánh, Thành phố Hồ Chí Minh",phường An Khánh,TRUE,36
+A,Trung tâm Y tế khu vực Thủ Đức,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường An Khánh,"Số 8 đường 30, Phường An Khánh, Thành phố Hồ Chí Minh",phường An Khánh,FALSE,36
+A,Trung tâm Y tế khu vực Thủ Đức,2,tram_y_te,Trạm Y tế phường Bình Trưng,"Số 72 đường Nguyễn Duy Trinh, phường Bình Trưng, Thành phố Hồ Chí Minh",phường Bình Trưng,TRUE,36
+A,Trung tâm Y tế khu vực Thủ Đức,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Trưng,"Số 10 đường Hồ Thị Nhung, phường Bình Trưng, Thành phố Hồ Chí Minh",phường Bình Trưng,FALSE,36
+A,Trung tâm Y tế khu vực Thủ Đức,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Trưng,"Số 168A đường Nguyễn Hoàng, phường Bình Trưng, Thành phố Hồ Chí Minh",phường Bình Trưng,FALSE,36
+A,Trung tâm Y tế khu vực Thủ Đức,1,tram_y_te,Trạm Y tế phường Cát Lái,"Số 564 đường Trương Gia Mô, phường Cát Lái, Thành phố Hồ Chí Minh",phường Cát Lái,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,3.1,diem_y_te,Điểm y tế của Trạm Y tế phường Cát Lái,"Số 705/2 đường Nguyễn Thị Định, phường Cát Lái, Thành phố Hồ Chí Minh",phường Cát Lái,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,4,tram_y_te,Trạm Y tế phường Linh Xuân,"Số 1.262 đường Kha Vạn Cân, phường Linh Xuân, Thành phố Hồ Chí Minh",phường Linh Xuân,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Linh Xuân,"Số 09 đường số 3, khu Tái định cư 6,8 hecta, phường Linh Xuân, Thành phố Hồ Chí Minh",phường Linh Xuân,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Linh Xuân,"Số 23 đường Nguyễn Văn Lịch, phường Linh Xuân, Thành phố Hồ Chí Minh",phường Linh Xuân,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,5,tram_y_te,Trạm Y tế phường Tam Bình,"Số 43, đường Bình Chiểu, phường Tam Bình, Thành phố Hồ Chí Minh",phường Tam Bình,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,5.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tam Bình,"Số 04 đường số 9, phường Tam Bình, Thành phố Hồ Chí Minh",phường Tam Bình,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,5.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tam Bình,"Số 104 đường số 4, phường Tam Bình, Thành phố Hồ Chí Minh",phường Tam Bình,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,6,tram_y_te,Trạm Y tế phường Thủ Đức,"Số 34 đường số 22, phường Thủ Đức, Thành phố Hồ Chí Minh",phường Thủ Đức,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,6.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Thủ Đức,"Số 08 đường Khổng Tử, phường Thủ Đức, Thành phố Hồ Chí Minh",phường Thủ Đức,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,6.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Thủ Đức,"Số 71A đường 8, phường Thủ Đức, Thành phố Hồ Chí Minh",phường Thủ Đức,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,7,tram_y_te,Trạm Y tế phường Hiệp Bình,"Số 07 đường số 22, phường Hiệp Bình, Thành phố Hồ Chí Minh",phường Hiệp Bình,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,7.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Hiệp Bình,"Số 686 đường Quốc lộ 13, phường Hiệp Bình, Thành phố Hồ Chí Minh",phường Hiệp Bình,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,1,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Hiệp Bình,"Số 48 đường Lý Tế Xuyên, phường Hiệp Bình, Thành phố Hồ Chí Minh",phường Hiệp Bình,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,8,tram_y_te,Trạm Y tế phường Long Bình,"Số 107 đường Nguyễn Văn Tăng, phường Long Bình, Thành phố Hồ Chí Minh",phường Long Bình,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,8.1,diem_y_te,Điểm y tế của Trạm Y tế phường Long Bình,"Khu Tái định cư Long Bình - Long Thạnh Mỹ, phường Long Bình, Thành phố Hồ Chí Minh",phường Long Bình,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,9,tram_y_te,Trạm Y tế phường Long Phước,"Đường Long phước, phường Long Phước, Thành phố Hồ Chí Minh",phường Long Phước,TRUE,37
+A,Trung tâm Y tế khu vực Thủ Đức,9.1,diem_y_te,Điểm y tế của Trạm Y tế phường Long Phước,"Số 1.693 đường Nguyễn Duy Trinh, phường Long Phước, Thành phố Hồ Chí Minh",phường Long Phước,FALSE,37
+A,Trung tâm Y tế khu vực Thủ Đức,10,tram_y_te,Trạm Y tế phường Long Trường,"Số 887 đường Nguyễn Duy Trinh, phường Long Trường, Thành phố Hồ Chí Minh",phường Long Trường,TRUE,38
+A,Trung tâm Y tế khu vực Thủ Đức,10.1,diem_y_te,Điểm y tế của Trạm Y tế phường Long Trường,"Số 1322 đường Nguyễn Duy Trinh, phường Long Trường, Thành phố Hồ Chí Minh",phường Long Trường,FALSE,38
+A,Trung tâm Y tế khu vực Thủ Đức,11,tram_y_te,Trạm Y tế phường Phước Long,"Đường số 8, phường Phước Long, Thành phố Hồ Chí Minh",phường Phước Long,TRUE,38
+A,Trung tâm Y tế khu vực Thủ Đức,11.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phước Long,"Số 51 đường Hồ Bá Phấn, phường Phước Long, Thành phố Hồ Chí Minh",phường Phước Long,FALSE,38
+A,Trung tâm Y tế khu vực Thủ Đức,11.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phước Long,"Đường số 22, phường Phước Long, Thành phố Hồ Chí Minh",phường Phước Long,FALSE,38
+A,Trung tâm Y tế khu vực Thủ Đức,12,tram_y_te,Trạm Y tế phường Tăng Nhơn Phú,"Số 01, đường Trương Văn Thành, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh",phường Tăng Nhơn Phú,TRUE,38
+A,Trung tâm Y tế khu vực Thủ Đức,1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tăng Nhơn Phú,"Số 82 đường Nam Cao, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh",phường Tăng Nhơn Phú,FALSE,38
+A,Trung tâm Y tế khu vực Thủ Đức,12.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tăng Nhơn Phú,"Số 410 đường Lê Văn Việt, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh",phường Tăng Nhơn Phú,FALSE,38
+A,Trung tâm Y tế khu vực Thủ Đức,12.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Tăng Nhơn Phú,"Số 185 đường Đình Phong Phú, phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh",phường Tăng Nhơn Phú,FALSE,38
+A,Trung tâm Y tế khu vực Bình Chánh,1,tram_y_te,Trạm Y tế xã Bình Hưng,"Số 71A Đường số 1 Khu dân cư Bình Hưng, Ấp 5, xã Bình Hưng, Thành phố Hồ Chí Minh",xã Bình Hưng,TRUE,38
+A,Trung tâm Y tế khu vực Bình Chánh,1.1,diem_y_te,Điểm y tế của Trạm Y tế xã Bình Hưng,"Số 116 Đs 09 KDC Phong Phú 4, ấp 57, xã Bình Hưng, Thành phố Hồ Chí Minh",xã Bình Hưng,FALSE,38
+A,Trung tâm Y tế khu vực Bình Chánh,2,tram_y_te,Trạm Y tế xã Hưng Long,"số 758 đường Đoàn Nguyễn Tuấn, ấp 11, xã Hưng Long, Thành phố Hồ Chí Minh",xã Hưng Long,TRUE,38
+A,Trung tâm Y tế khu vực Bình Chánh,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Hưng Long,"B3/24/1 đường Phạm Thị Tánh, ấp 21, xã Hưng Long, Thành phố Hồ Chí Minh",xã Hưng Long,FALSE,38
+A,Trung tâm Y tế khu vực Bình Chánh,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Hưng Long,"Số 2620 Văn Tiến Dũng (Quốc Lộ 50), Ấp 43, xã Hưng Long, Thành phố Hồ Chí Minh",xã Hưng Long,FALSE,38
+A,Trung tâm Y tế khu vực Bình Chánh,3,tram_y_te,Trạm Y tế xã Bình Chánh,"Số 254 đường hương lộ 11 ấp 26, xã Bình Chánh, Thành phố Hồ Chí Minh",xã Bình Chánh,TRUE,38
+A,Trung tâm Y tế khu vực Bình Chánh,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Bình Chánh,"C17/5A đường Đinh Đức thiện, ấp 10, xã Bình Chánh, Thành phố Hồ Chí Minh",xã Bình Chánh,FALSE,39
+A,Trung tâm Y tế khu vực Bình Chánh,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Bình Chánh,"số 1 đường 4D khu dân cư An Phú Tây, ấp 38 xã Bình Chánh, Thành phố Hồ Chí Minh",xã Bình Chánh,FALSE,39
+A,Trung tâm Y tế khu vực Bình Chánh,1,tram_y_te,Trạm Y tế xã Tân Nhựt,"B10/203G, ấp 13, xã Tân Nhựt, Thành phố Hồ Chí Minh",xã Tân Nhựt,TRUE,39
+A,Trung tâm Y tế khu vực Bình Chánh,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Tân Nhựt,"số 151 đường Dương Đình Cúc, ấp 46, xã Tân Nhựt, Thành phố Hồ Chí Minh",xã Tân Nhựt,FALSE,39
+A,Trung tâm Y tế khu vực Bình Chánh,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Tân Nhựt,"C3/6E đường Bùi Thanh Khiết, ấp 52, xã Tân Nhựt, Thành phố Hồ Chí Minh",xã Tân Nhựt,FALSE,39
+A,Trung tâm Y tế khu vực Bình Chánh,5,tram_y_te,Trạm Y tế xã Bình Lợi,"Số 1903, Đường Trần Văn Giàu, ấp 24, xã Bình Lợi, Thành phố Hồ Chí Minh",xã Bình Lợi,TRUE,39
+A,Trung tâm Y tế khu vực Bình Chánh,5.1,diem_y_te,Điểm y tế của Trạm Y tế xã Bình Lợi,"Số 1030 Đường Vườn Thơm, ấp 3, xã Bình Lợi, Thành phố Hồ Chí Minh",xã Bình Lợi,FALSE,39
+A,Trung tâm Y tế khu vực Bình Chánh,6,tram_y_te,Trạm Y tế xã Vĩnh Lộc,"F1/50 Đường Vĩnh Lộc, ấp 69, xã Vĩnh Lộc, Thành phố Hồ Chí Minh",xã Vĩnh Lộc,TRUE,39
+A,Trung tâm Y tế khu vực Bình Chánh,7,tram_y_te,Trạm Y tế xã Tân Vĩnh Lộc,"Số 2B 39 Ấp 70, Xã Tân Vĩnh Lộc, Thành phố Hồ Chí Minh",xã Tân Vĩnh Lộc,TRUE,39
+A,Trung tâm Y tế khu vực Bình Chánh,7.1,diem_y_te,Điểm y tế của Trạm Y tế xã Tân Vĩnh Lộc,"Số 109 đường Lại Hùng Cường, ấp 31, xã Tân Vĩnh Lộc, Thành phố Hồ Chí Minh",xã Tân Vĩnh Lộc,FALSE,39
+A,Trung tâm Y tế khu vực Bình Chánh,XVIII,ttyt_khu_vuc,Trung tâm Y tế khu vực Bình Chánh,"Số 100 Tân Túc, xã Tân Nhựt Thành phố Hồ Chí Minh",xã Tân Nhựt,FALSE,
+A,Trung tâm Y tế khu vực Cần Giờ,1,tram_y_te,Trạm Y tế xã Bình Khánh,"Ấp Tam Thôn Hiệp, xã Bình Khánh, Thành phố Hồ Chí Minh",xã Bình Khánh,TRUE,39
+A,Trung tâm Y tế khu vực Cần Giờ,1.1,diem_y_te,Điểm y tế của Trạm Y tế xã Bình Khánh,"Ấp Bình Khánh, xã Bình Khánh, Thành phố Hồ Chí Minh",xã Bình Khánh,FALSE,39
+A,Trung tâm Y tế khu vực Cần Giờ,2,tram_y_te,Trạm Y tế xã An Thới Đông,"Ấp Quảng Xuyên, xã An Thới Đông, Thành phố Hồ Chí Minh",xã An Thới Đông,TRUE,39
+A,Trung tâm Y tế khu vực Cần Giờ,2.1,diem_y_te,Điểm y tế của Trạm Y tế xã An Thới Đông,"Ấp Lý Thái Bửu, xã An Thới Đông, Thành phố Hồ Chí Minh",xã An Thới Đông,FALSE,39
+A,Trung tâm Y tế khu vực Cần Giờ,1,tram_y_te,Trạm Y tế xã Cần Giờ,"Ấp Long Thạnh, xã Cần Giờ, Thành phố Hồ Chí Minh",xã Cần Giờ,TRUE,40
+A,Trung tâm Y tế khu vực Cần Giờ,3.1,diem_y_te,Điểm y tế của Trạm Y tế xã Cần Giờ,"Đường Lê Thương, ấp Miễu Nhì, xã Cần Giờ, Thành phố Hồ Chí Minh",xã Cần Giờ,FALSE,40
+A,Trung tâm Y tế khu vực Cần Giờ,4,tram_y_te,Trạm Y tế Xã Thạnh An,"Ấp Thạnh Bình, xã Thạnh An, Thành phố Hồ Chí Minh",xã Thạnh An,TRUE,40
+A,Trung tâm Y tế khu vực Cần Giờ,4.1,diem_y_te,Điểm y tế của Trạm Y tế xã Thạnh An,"Ấp Thiềng Liềng, xã Thạnh An, Thành phố Hồ Chí Minh",xã Thạnh An,FALSE,40
+A,Trung tâm Y tế khu vực Cần Giờ,XIX,ttyt_khu_vuc,Trung tâm Y tế khu vực Cần Giờ,"ấp An Nghĩa, xã Bình Khánh Thành phố Hồ Chí Minh (hiện là Phòng khám đa khoa An Nghĩa)",xã Bình Khánh,FALSE,
+A,Trung tâm Y tế khu vực Củ Chi,1,tram_y_te,Trạm Y tế xã Tân An Hội,"Đường Lê Minh Nhựt, xã Tân An Hội, Thành phố Hồ Chí Minh",xã Tân An Hội,TRUE,40
+A,Trung tâm Y tế khu vực Củ Chi,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Tân An Hội,"Số 3, đường Phạm Hữu Tâm, xã Tân An Hội, Thành phố Hồ Chí Minh",xã Tân An Hội,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Tân An Hội,"Đường Phan Văn Khải, xã Tân An Hội, Thành phố Hồ Chí Minh",xã Tân An Hội,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,2,tram_y_te,Trạm Y tế xã Củ Chi,"Đường 78, xã Củ Chi, Thành phố Hồ Chí Minh",xã Củ Chi,TRUE,40
+A,Trung tâm Y tế khu vực Củ Chi,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Củ Chi,"Số 553 đường Tỉnh lộ 8, xã Củ Chi, Thành phố Hồ Chí Minh",xã Củ Chi,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Củ Chi,"Số 347 đường Phan Văn Khải, xã Củ Chi, Thành phố Hồ Chí Minh",xã Củ Chi,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,3,tram_y_te,Trạm Y tế xã Phú Hòa Đông,"Số 151 đường Tỉnh lộ 15, xã Phú Hòa Đông, Thành phố Hồ Chí Minh",xã Phú Hòa Đông,TRUE,40
+A,Trung tâm Y tế khu vực Củ Chi,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Phú Hòa Đông,"Số 256 đường Tỉnh lộ 8, xã Phú Hòa Đông, Thành phố Hồ Chí Minh",xã Phú Hòa Đông,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Phú Hòa Đông,"Đường Nguyễn Thị Hảo, xã Phú Hoà Đông, Thành phố Hồ Chí Minh",xã Phú Hoà Đông,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,1,tram_y_te,Trạm Y tế xã Nhuận Đức,"Đường Nhuận Đức, Xã Nhuận Đức, Thành phố Hồ Chí Minh",xã Nhuận Đức,TRUE,40
+A,Trung tâm Y tế khu vực Củ Chi,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Nhuận Đức,"Số 76 đường Phạm Văn Cội, Xã Nhuận Đức, Thành phố Hồ Chí Minh",xã Nhuận Đức,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Nhuận Đức,"Số 234 đường Tỉnh lộ 2, xã Nhuận Đức, Thành phố Hồ Chí Minh",xã Nhuận Đức,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,5,tram_y_te,Trạm Y tế xã An Nhơn Tây,"Số 05, đường Đỗ Đăng Tuyển, xã An Nhơn Tây, Thành phố Hồ Chí Minh",xã An Nhơn Tây,TRUE,40
+A,Trung tâm Y tế khu vực Củ Chi,5.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã An Nhơn Tây,"Đường Tỉnh lộ 15, xã An Nhơn Tây, Thành phố Hồ Chí Minh",xã An Nhơn Tây,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,5.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã An Nhơn Tây,"Số 4 đường Phú Thuận, xã An Nhơn Tây, Thành phố Hồ Chí Minh",xã An Nhơn Tây,FALSE,40
+A,Trung tâm Y tế khu vực Củ Chi,6,tram_y_te,Trạm Y tế xã Thái Mỹ,"Số 394 đường Tỉnh lộ 7, xã Thái Mỹ, Thành phố Hồ Chí Minh",xã Thái Mỹ,TRUE,40
+A,Trung tâm Y tế khu vực Củ Chi,6.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Thái Mỹ,"Số 01 đường 642, xã Thái Mỹ, Thành phố Hồ Chí Minh",xã Thái Mỹ,FALSE,41
+A,Trung tâm Y tế khu vực Củ Chi,6.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Thái Mỹ,"Số 83 đường Trung Lập, xã Thái Mỹ, Thành phố Hồ Chí Minh",xã Thái Mỹ,FALSE,41
+A,Trung tâm Y tế khu vực Củ Chi,7,tram_y_te,Trạm Y tế xã Bình Mỹ,"Số 80 đường Hà Duy Phiên, xã Bình Mỹ, Thành phố Hồ Chí Minh",xã Bình Mỹ,TRUE,41
+A,Trung tâm Y tế khu vực Củ Chi,7.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Bình Mỹ,"Số 351 đường Bến Than, xã Bình Mỹ, Thành phố Hồ Chí Minh",xã Bình Mỹ,FALSE,41
+A,Trung tâm Y tế khu vực Củ Chi,7.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Bình Mỹ,"Số 247 đường Trung An, xã Bình Mỹ, Thành phố Hồ Chí Minh",xã Bình Mỹ,FALSE,41
+A,Trung tâm Y tế khu vực Củ Chi,XX,ttyt_khu_vuc,Trung tâm Y tế khu vực Củ Chi,"Số 11 đường Vũ Duy Chí, ấp 4, xã Tân An Hội, Thành phố Hồ Chí Minh",xã Tân An Hội,FALSE,
+A,Trung tâm Y tế khu vực Hóc Môn,1,ttyt_khu_vuc,Trung tâm Y tế khu vực Hóc Môn,"Số 75 Bà Triệu, xã Hóc Môn, Thành phố Hồ Chí Minh | Số 142 đường Bà Triệu, ấp 32, xã Hóc Môn, Thành phố Hồ Chí Minh | Số 870 đường Lê Quang Đạo, ấp 43, xã Hóc Môn, Thành phố Hồ Chí Minh",xã Hóc Môn,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,1,tram_y_te,Trạm Y tế xã Hóc Môn,"Số 76/1 đường Lê Lợi, ấp 27, xã Hóc Môn, Thành phố Hồ Chí Minh",xã Hóc Môn,TRUE,41
+A,Trung tâm Y tế khu vực Hóc Môn,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Hóc Môn,"Số 902 Lê Quang Đạo, ấp 43, xã Hóc Môn, Thành phố Hồ Chí Minh",xã Hóc Môn,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Hóc Môn,"Số 31 đường Tân Hiệp 14, ấp 12, xã Hóc Môn, Thành phố Hồ Chí Minh",xã Hóc Môn,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,2,tram_y_te,Trạm Y tế xã Bà Điểm,"Số 1193 đường Phan Văn Hớn, ấp 32, xã Bà Điểm, Thành phố Hồ Chí Minh",xã Bà Điểm,TRUE,41
+A,Trung tâm Y tế khu vực Hóc Môn,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Bà Điểm,"Số 93, đường Tiền Lân 8, ấp Tiền Lân 7, xã Bà Điểm, Thành phố Hồ Chí Minh",xã Bà Điểm,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Bà Điểm,"Số 81 đường Nguyễn Hữu Cầu, ấp 53, xã Bà Điểm, Thành phố Hồ Chí Minh",xã Bà Điểm,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,3,tram_y_te,Trạm Y tế xã Đông Thạnh,"Số 07 đường Đông Thạnh 4-2, ấp 55, xã Đông Thạnh, Thành phố Hồ Chí Minh",xã Đông Thạnh,TRUE,41
+A,Trung tâm Y tế khu vực Hóc Môn,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Đông Thạnh,"Số 368 đường Bùi Công Trừng, ấp 117, xã Đông Thạnh, Thành phố Hồ Chí Minh",xã Đông Thạnh,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Đông Thạnh,"Số 683 đường Trịnh Thị Miếng, ấp 97, xã Đông Thạnh, Thành phố Hồ Chí Minh",xã Đông Thạnh,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,4,tram_y_te,Trạm Y tế xã Xuân Thới Sơn,"Số 189 đường Lê Thị Kim, ấp 11, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh",xã Xuân Thới Sơn,TRUE,41
+A,Trung tâm Y tế khu vực Hóc Môn,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Xuân Thới Sơn,"Số 312 đường Võ Thị Hồi, ấp 29, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh",xã Xuân Thới Sơn,FALSE,41
+A,Trung tâm Y tế khu vực Hóc Môn,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Xuân Thới Sơn,"Số 7 đường Nguyễn Thị Nuôi, ấp 52, xã Xuân Thới Sơn, Thành phố Hồ Chí Minh",xã Xuân Thới Sơn,FALSE,41
+A,Trung tâm Y tế khu vực Nhà Bè,1,tram_y_te,Trạm Y tế xã Nhà Bè,"Hẻm 2637, đường Huỳnh Tấn Phát, ấp 30, xã Nhà Bè, Thành phố Hồ Chí Minh",xã Nhà Bè,TRUE,42
+A,Trung tâm Y tế khu vực Nhà Bè,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Nhà Bè,"Đường Huỳnh Tấn Phát, xã Nhà Bè, Thành phố Hồ Chí Minh",xã Nhà Bè,FALSE,42
+A,Trung tâm Y tế khu vực Nhà Bè,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Nhà Bè,"Số 1410, đường Lê Văn Lương, ấp 55, xã Nhà Bè, Thành phố Hồ Chí Minh",xã Nhà Bè,FALSE,42
+A,Trung tâm Y tế khu vực Nhà Bè,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế xã Nhà Bè,"Số 423/1, đường Đào Sư Tích, ấp 97, xã Nhà Bè, Thành phố Hồ Chí Minh",xã Nhà Bè,FALSE,42
+A,Trung tâm Y tế khu vực Nhà Bè,2,tram_y_te,Trạm Y tế xã Hiệp Phước,"Đường Nguyễn Văn Tạo, ấp 23, xã Hiệp Phước, Thành phố Hồ Chí Minh",xã Hiệp Phước,TRUE,42
+A,Trung tâm Y tế khu vực Nhà Bè,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Hiệp Phước,"Số 548/28, đường Lê Thị Tám, ấp 3, xã Hiệp Phước, Thành phố Hồ Chí Minh",xã Hiệp Phước,FALSE,42
+A,Trung tâm Y tế khu vực Nhà Bè,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Hiệp Phước,"Số 01, đường số 8, KDC Hiệp Phước 1 ra đường Nguyễn Văn Tạo, ấp 31, xã Hiệp Phước, Thành phố Hồ Chí Minh",xã Hiệp Phước,FALSE,42
+A,Trung tâm Y tế khu vực Nhà Bè,XXII,ttyt_khu_vuc,Trung tâm Y tế khu vực Nhà Bè,"Số 01 đường số 18, Khu dân cư Cotec xã Nhà Bè, Thành phố Hồ Chí Minh",xã Nhà Bè,FALSE,
+A,Trung tâm Y tế khu vực Thủ Dầu Một,,ttyt_khu_vuc,Trung tâm Y tế khu vực Thủ Dầu Một,"Số 03 đường Văn Công Khai, phường Thủ Dầu Một, Thành phố Hồ Chí Minh | Số 201 Cách Mạng Tháng Tám, phường Thủ Dầu Một, Thành phố Hồ Chí Minh | Số 19 Cách Mạng Tháng Tám, phường Thủ Dầu Một, Thành phố Hồ Chí Minh",phường Thủ Dầu Một,FALSE,42
+A,Trung tâm Y tế khu vực Thủ Dầu Một,1,tram_y_te,Trạm Y tế phường Bình Dương,"Đường Võ Nguyên Giáp, phường Bình Dương Thành phố Hồ Chí Minh",phường Bình Dương,TRUE,42
+A,Trung tâm Y tế khu vực Thủ Dầu Một,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bình Dương,"Đường D3, khu phố 1, phường Bình Dương, Thành phố Hồ Chí Minh",phường Bình Dương,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bình Dương,"Đường Huỳnh Văn Luỹ, khu phố Phú Thọ, phường Bình Dương, Thành phố Hồ Chí Minh",phường Bình Dương,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bình Dương,"Đường Huỳnh Văn Luỹ, phường Bình Dương, Thành phố Hồ Chí Minh",phường Bình Dương,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,2,tram_y_te,Trạm Y tế phường Chánh Hiệp,"Đường Trần Ngọc Lên, phường Chánh Hiệp, Thành phố Hồ Chí Minh",phường Chánh Hiệp,TRUE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,2.1,diem_y_te,Điểm y tế của Trạm Y tế phường Chánh Hiệp,"Đường Lê Văn Tách, phường Chánh Hiệp, Thành phố Hồ Chí Minh",phường Chánh Hiệp,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,3,tram_y_te,Trạm Y tế phường Thủ Dầu Một,"Đường Bùi Quốc Khánh, phường Thủ Dầu Một, Thành phố Hồ Chí Minh",phường Thủ Dầu Một,TRUE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Thủ Dầu Một,"Đường Lê Hồng Phong, phường Thủ Dầu Một, Thành phố Hồ Chí Minh",phường Thủ Dầu Một,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Thủ Dầu Một,"Đường Phạm Ngũ Lão, phường Thủ Dầu Một, Thành phố Hồ Chí Minh",phường Thủ Dầu Một,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Thủ Dầu Một,"Đường Huỳnh Văn Cù, Chánh Lộc 7, phường Thủ Dầu Một, Thành phố Hồ Chí Minh",phường Thủ Dầu Một,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,1,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Thủ Dầu Một,"Số 11-13 đường Nguyễn An Ninh, phường Thủ Dầu Một, Thành phố Hồ Chí Minh",phường Thủ Dầu Một,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,4,tram_y_te,Trạm Y tế phường Phú Lợi,"Hẻm 210 đường Huỳnh Văn Lũy, Khu phố Phú Lợi 7, phường Phú Lợi, Thành phố Hồ Chí Minh",phường Phú Lợi,TRUE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Phú Lợi,"Số 106 đường 30/4, phường Phú lợi, Thành phố Hồ Chí Minh",phường Phú lợi,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,5,tram_y_te,Trạm Y tế phường Phú An,"Đường DT 744, khu Bến Giảng, phường Phú An, Thành phố Hồ Chí Minh",phường Phú An,TRUE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,5.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Phú An,"ĐX 091, khu phố 4, phường Phú An, Thành phố Hồ Chí Minh",phường Phú An,FALSE,43
+A,Trung tâm Y tế khu vực Thủ Dầu Một,5.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Phú An,"Đường Nguyễn Chí Thanh, phường Phú An, Thành phố Hồ Chí Minh",phường Phú An,FALSE,43
+A,Trung tâm Y tế khu vực Vũng Tàu,1,tram_y_te,Trạm Y tế phường Vũng Tàu,"Số 131 đường Trương Công Định, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,TRUE,43
+A,Trung tâm Y tế khu vực Vũng Tàu,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Vũng Tàu,"Số 19 đường Lê Lợi, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Vũng Tàu,"Số 01 đường Phan Bội Châu, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Vũng Tàu,"Số 23 đường Ký Con, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,1.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Vũng Tàu,"Số 151 đường Trần Phú, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,1.5,diem_y_te,Điểm y tế 5 của Trạm Y tế phường Vũng Tàu,"Số 47 đường Nguyễn An Ninh, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,1,diem_y_te,Điểm y tế 6 của Trạm Y tế phường Vũng Tàu,"Số 89 đường Hoàng Hoa Thám, phường Vũng Tàu, Thành phố Hồ Chí Minh",phường Vũng Tàu,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,2,tram_y_te,Trạm Y tế phường Tam Thắng,"Số 17 đường Trần Bình Trọng, phường Tam Thắng, Thành phố Hồ Chí Minh",phường Tam Thắng,TRUE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tam Thắng,"Số 180 đường Nguyễn An Ninh, phường Tam Thắng, Thành phố Hồ Chí Minh",phường Tam Thắng,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tam Thắng,"Số 135 đường Chu Mạnh Trinh, phường Tam Thắng, Thành phố Hồ Chí Minh",phường Tam Thắng,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,2.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Tam Thắng,"Số 82 đường Ông Ích Khiêm, phường Tam Thắng, Thành phố Hồ Chí Minh",phường Tam Thắng,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,3,tram_y_te,Trạm Y tế phường Rạch Dừa,"Số 03 đường Nguyễn Hữu Cảnh, phường Rạch Dừa, Thành phố Hồ Chí Minh",phường Rạch Dừa,TRUE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Rạch Dừa,"Số 484/2 đường 30/4, phường Rạch Dừa, Thành phố Hồ Chí Minh",phường Rạch Dừa,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Rạch Dừa,"Số 935/1 đường Bình Giã, phường Rạch Dừa, Thành phố Hồ Chí Minh",phường Rạch Dừa,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,4,tram_y_te,Trạm Y tế phường Phước Thắng,"Số 58A đường Phước Thắng, phường Phước Thắng, Thành phố Hồ Chí Minh",phường Phước Thắng,TRUE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Phước Thắng,"Số 04 đường Đô Lương, phường Phước Thắng, Thành phố Hồ Chí Minh",phường Phước Thắng,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,5,tram_y_te,Trạm Y tế xã Long Sơn,"Số 632 đường 28 tháng 4, Thôn 1, xã Long Sơn, Thành phố Hồ Chí Minh",xã Long Sơn,TRUE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,5.1,diem_y_te,Điểm y tế của Trạm Y tế xã Long Sơn,"Tổ 4, Thôn 9, xã Long Sơn, Thành phố Hồ Chí Minh",xã Long Sơn,FALSE,44
+A,Trung tâm Y tế khu vực Vũng Tàu,XXIV,ttyt_khu_vuc,Trung tâm Y tế khu vực Vũng Tàu,"Số 278 đường Lê Lợi, phường Tam Thắng, Thành phố Hồ Chí Minh",phường Tam Thắng,FALSE,
+A,Trung tâm Y tế khu vực Bà Rịa,1,tram_y_te,Trạm Y tế phường Bà Rịa,"Đường Hoàng Diệu, Khu phố 4, phường Bà Rịa, Thành phố Hồ Chí Minh",phường Bà Rịa,TRUE,45
+A,Trung tâm Y tế khu vực Bà Rịa,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bà Rịa,"Hẻm 498, đường Cách Mạng tháng 8, khu phố 4, phường Bà Rịa, Thành phố Hồ Chí Minh",phường Bà Rịa,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bà Rịa,"Số 29 Tú Mỡ, khu phố 8, phường Bà Rịa, Thành phố Hồ Chí Minh",phường Bà Rịa,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,1.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Bà Rịa,"Số 69 Trương Hán siêu, khu phố 3, phường Bà Rịa, Thành phố Hồ Chí Minh",phường Bà Rịa,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,1.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Bà Rịa,"Đường Nguyễn Tất Thành, Khu phố 4, phường Bà Rịa, Thành phố Hồ Chí Minh",phường Bà Rịa,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,2,tram_y_te,Trạm Y tế phường Tam Long,"Tỉnh Lộ 52, Khu phố Nam Long Phước, phường Tam Long, Thành phố Hồ Chí Minh",phường Tam Long,TRUE,45
+A,Trung tâm Y tế khu vực Bà Rịa,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tam Long,"Số 90, đường Hoàng Hoa Thám, phường Tam Long, Thành phố Hồ Chí Minh",phường Tam Long,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tam Long,"Tỉnh Lộ 52, Khu phố Bắc 1 Hòa Long, phường Tam Long, Thành phố Hồ Chí Minh",phường Tam Long,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,3,tram_y_te,Trạm Y tế phường Long Hương,"Số 94 đường Cách Mạng Tháng 8, Khu phố Hương Giang, phường Long Hương, Thành phố Hồ Chí Minh",phường Long Hương,TRUE,45
+A,Trung tâm Y tế khu vực Bà Rịa,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Long Hương,"Số 593 Đường Phan Văn Trị , Khu phố Kim Hải, phường Long Hương, Thành phố Hồ Chí Minh",phường Long Hương,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Long Hương,"Số 13, Đường Lê Trọng Tấn, phường Long Hương, Thành phố Hồ Chí Minh",phường Long Hương,FALSE,45
+A,Trung tâm Y tế khu vực Bà Rịa,XXV,ttyt_khu_vuc,Trung tâm Y tế khu vực Bà Rịa,"Số 57 Nguyễn Thanh Đằng, phường Bà Rịa, Thành phố Hồ Chí Minh",phường Bà Rịa,FALSE,
+B,Trung tâm Y tế khu vực Dĩ An,1.1,tram_y_te,Trạm Y tế phường Dĩ An,"Số 544 đường Trần Hưng Đạo, phường Dĩ An, Thành phố Hồ Chí Minh",phường Dĩ An,TRUE,45
+B,Trung tâm Y tế khu vực Dĩ An,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Dĩ An,"Đường Chu Văn An, khu phố Bình Đường 2, phường Dĩ An, Thành phố Hồ Chí Minh",phường Dĩ An,FALSE,45
+B,Trung tâm Y tế khu vực Dĩ An,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Dĩ An,"Đường Lê Hồng Phong, khu phố Đông Chiêu, phường Dĩ An, Thành phố Hồ Chí Minh",phường Dĩ An,FALSE,46
+B,Trung tâm Y tế khu vực Dĩ An,2,tram_y_te,Trạm Y tế phường Đông Hòa,"Đường Đ12, khu phố Châu Thới, phường Đông Hòa, Thành phố Hồ Chí Minh",phường Đông Hòa,TRUE,46
+B,Trung tâm Y tế khu vực Dĩ An,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Đông Hòa,"Đường 30/4, khu phố Hiệp Thắng, phường Đông Hòa, Thành phố Hồ Chí Minh",phường Đông Hòa,FALSE,46
+B,Trung tâm Y tế khu vực Dĩ An,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Đông Hòa,"Số 4 đường Trần Hưng Đạo, phường Đông Hòa, Thành phố Hồ Chí Minh",phường Đông Hòa,FALSE,46
+B,Trung tâm Y tế khu vực Dĩ An,3,tram_y_te,Trạm Y tế phường Tân Đông Hiệp,"Đường Nguyễn Thị Minh Khai, khu phố Tân Phú 2, phường Tân Đông Hiệp, Thành phố Hồ Chí Minh",phường Tân Đông Hiệp,TRUE,46
+B,Trung tâm Y tế khu vực Dĩ An,I,ttyt_khu_vuc,Trung tâm Y tế khu vực Dĩ An,"Số 500 đường ĐT 743, khu phố Đông Tác, phường Dĩ An, Thành phố Hồ Chí Minh",phường Dĩ An,FALSE,
+B,Trung tâm Y tế khu vực Thuận An,1,tram_y_te,Trạm Y tế phường Thuận Giao,"Số 08 Đại lộ Bình Dương, khu phố Hòa Lân 1, phường Thuận Giao, Thành phố Hồ Chí Minh",phường Thuận Giao,TRUE,46
+B,Trung tâm Y tế khu vực Thuận An,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường Thuận Giao,"Đường Bình Chuẩn 18, khu phố Bình Phú, phường Thuận Giao, Thành phố Hồ Chí Minh",phường Thuận Giao,FALSE,46
+B,Trung tâm Y tế khu vực Thuận An,1,tram_y_te,Trạm Y tế phường Thuận An,"Đường Cách Mạng Tháng Tám, khu phố Thạnh Lợi, phường Thuận An, Thành phố Hồ Chí Minh",phường Thuận An,TRUE,46
+B,Trung tâm Y tế khu vực Thuận An,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Thuận An,"Hương lộ 9, ấp An Phú, phường Thuận An, Thành phố Hồ Chí Minh",phường Thuận An,FALSE,46
+B,Trung tâm Y tế khu vực Thuận An,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Thuận An,"Đường Chòm Sao, khu phố Hưng Phước, phường Thuận An, Thành phố Hồ Chí Minh",phường Thuận An,FALSE,46
+B,Trung tâm Y tế khu vực Thuận An,3,tram_y_te,Trạm Y tế phường Lái Thiêu,"Quốc lộ 13, khu phố Tây, phường Lái Thiêu, Thành phố Hồ Chí Minh",phường Lái Thiêu,TRUE,46
+B,Trung tâm Y tế khu vực Thuận An,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Lái Thiêu,"Số 547B đường Nguyễn Trãi, phường Lái Thiêu, Thành phố Hồ Chí Minh",phường Lái Thiêu,FALSE,46
+B,Trung tâm Y tế khu vực Thuận An,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Lái Thiêu,"Đường Nguyễn Văn Lộng, khu phố Bình Phước, phường Lái Thiêu, Thành phố Hồ Chí Minh",phường Lái Thiêu,FALSE,46
+B,Trung tâm Y tế khu vực Thuận An,4,tram_y_te,Trạm Y tế phường Bình Hòa,"Số 1.375 Tỉnh lộ 43, khu phố Đông Ba, phường Bình Hòa, Thành phố Hồ Chí Minh",phường Bình Hòa,TRUE,46
+B,Trung tâm Y tế khu vực Thuận An,5,tram_y_te,Trạm Y tế phường An Phú,"Đường ĐT 743, khu phố 1A, phường An Phú, Thành phố Hồ Chí Minh",phường An Phú,TRUE,46
+B,Trung tâm Y tế khu vực Thuận An,II,ttyt_khu_vuc,Trung tâm Y tế khu vực Thuận An,"Đường Nguyễn Văn Tiết, khu phố Đông Tư, phường Lái Thiêu, Thành phố Hồ Chí Minh",phường Lái Thiêu,FALSE,
+B,Trung tâm Y tế khu vực Tân Uyên,1,tram_y_te,Trạm Y tế phường Vĩnh Tân,"Đường DT 742, khu phố 4, phường Vĩnh Tân, Thành phố Hồ Chí Minh",phường Vĩnh Tân,TRUE,47
+B,Trung tâm Y tế khu vực Tân Uyên,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường Vĩnh Tân,"Đường DT 741, khu phố Nhà Đỏ, phường Vĩnh Tân, Thành phố Hồ Chí Minh",phường Vĩnh Tân,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,2,tram_y_te,Trạm Y tế phường Bình Cơ,"Đường DT 747, khu phố Mỹ Đức, phường Bình Cơ, Thành phố Hồ Chí Minh",phường Bình Cơ,TRUE,47
+B,Trung tâm Y tế khu vực Tân Uyên,1,diem_y_te,Điểm y tế của Trạm Y tế phường Bình Cơ,"Đường DT 747, khu phố 2, phường Bình Cơ, Thành phố Hồ Chí Minh",phường Bình Cơ,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,3,tram_y_te,Trạm Y tế phường Tân Uyên,"Đường Nguyễn Hữu Cảnh, khu phố Uyên Hưng 7, phường Tân Uyên, Thành phố Hồ Chí Minh",phường Tân Uyên,TRUE,47
+B,Trung tâm Y tế khu vực Tân Uyên,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Uyên,"Khu phố Điều Hòa, phường Tân Uyên, Thành phố Hồ Chí Minh",phường Tân Uyên,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Uyên,"Đường DT 746B, Khu phố Tân Lập 4, phường Tân Uyên, Thành phố Hồ Chí Minh",phường Tân Uyên,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,3.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Tân Uyên,"Đường DT 746, Khu phố Rạch Rớ, phường Tân Uyên, Thành phố Hồ Chí Minh",phường Tân Uyên,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,4,tram_y_te,Trạm Y tế phường Tân Hiệp,"Đường DT 746, Khu phố Khánh Bình, phường Tân Hiệp, Thành phố Hồ Chí Minh",phường Tân Hiệp,TRUE,47
+B,Trung tâm Y tế khu vực Tân Uyên,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Hiệp,"Đường Nguyễn Khuyến, khu phố Bến Sắn, phường Tân Hiệp, Thành phố Hồ Chí Minh",phường Tân Hiệp,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,5,tram_y_te,Trạm Y tế phường Tân Khánh,"Đường Yết Kiêu, khu phố Khánh Hòa, phường Tân Khánh, Thành phố Hồ Chí Minh",phường Tân Khánh,TRUE,47
+B,Trung tâm Y tế khu vực Tân Uyên,5.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Tân Khánh,"Đường Cây Me, khu phố Cây Chàm, phường Tân Khánh, Thành phố Hồ Chí Minh",phường Tân Khánh,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,5.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Tân Khánh,"Đường Thạnh Hội 04, khu phố Nhựt Thạnh, phường Tân Khánh, Thành phố Hồ Chí Minh",phường Tân Khánh,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,5.3,diem_y_te,Điểm y tế 3 của Trạm Y tế phường Tân Khánh,"Khu phố An Thành, phường Tân Khánh, Thành phố Hồ Chí Minh",phường Tân Khánh,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,5.4,diem_y_te,Điểm y tế 4 của Trạm Y tế phường Tân Khánh,"Đường DT 746, khu phố Tân Hóa, phường Tân Khánh, Thành phố Hồ Chí Minh",phường Tân Khánh,FALSE,47
+B,Trung tâm Y tế khu vực Tân Uyên,III,ttyt_khu_vuc,Trung tâm Y tế khu vực Tân Uyên,"Đường DT 747, khu phố Uyên Hưng 7, phường Tân Uyên, Thành phố Hồ Chí Minh",phường Tân Uyên,FALSE,
+B,Trung tâm Y tế khu vực Bến Cát,1,tram_y_te,Trạm Y tế phường Tây Nam,"Đường ĐT 744, khu phố An Thành, phường Tây Nam, Thành phố Hồ Chí Minh",phường Tây Nam,TRUE,48
+B,Trung tâm Y tế khu vực Bến Cát,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tây Nam,"Khu phố Chợ, phường Tây Nam, Thành phố Hồ Chí Minh",phường Tây Nam,FALSE,48
+B,Trung tâm Y tế khu vực Bến Cát,2,tram_y_te,Trạm Y tế phường Long Nguyên,"Khu phố Kiến An, phường Long Nguyên, Thành phố Hồ Chí Minh",phường Long Nguyên,TRUE,48
+B,Trung tâm Y tế khu vực Bến Cát,2.1,diem_y_te,Điểm y tế của Trạm Y tế phường Long Nguyên,"Khu phố Suối Tre, phường Long Nguyên, Thành phố Hồ Chí Minh",phường Long Nguyên,FALSE,48
+B,Trung tâm Y tế khu vực Bến Cát,3,tram_y_te,Trạm Y tế phường Bến Cát,"Quốc lộ 13 khu phố 4, phường Bến Cát, Thành phố Hồ Chí Minh",phường Bến Cát,TRUE,48
+B,Trung tâm Y tế khu vực Bến Cát,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế phường Bến Cát,"Khu phố Lai Khê, phường Bến Cát, Thành phố Hồ Chí Minh",phường Bến Cát,FALSE,48
+B,Trung tâm Y tế khu vực Bến Cát,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế phường Bến Cát,"Khu phố Tân Hưng, phường Bến Cát, Thành phố Hồ Chí Minh",phường Bến Cát,FALSE,48
+B,Trung tâm Y tế khu vực Bến Cát,4,tram_y_te,Trạm Y tế phường Chánh Phú Hòa,"Khu phố 9, phường Chánh Phú Hòa, Thành phố Hồ Chí Minh",phường Chánh Phú Hòa,TRUE,48
+B,Trung tâm Y tế khu vực Bến Cát,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Chánh Phú Hòa,"Khu phố 5 Hưng Hòa, phường Chánh Phú Hòa, Thành phố Hồ Chí Minh",phường Chánh Phú Hòa,FALSE,48
+B,Trung tâm Y tế khu vực Bến Cát,5,tram_y_te,Trạm Y tế phường Thới Hòa,"Khu phố 3B, phường Thới Hòa, Thành phố Hồ Chí Minh",phường Thới Hòa,TRUE,48
+B,Trung tâm Y tế khu vực Bến Cát,6,tram_y_te,Trạm Y tế phường Hòa Lợi,"Khu phố An Hòa, phường Hòa Lợi, Thành phố Hồ Chí Minh",phường Hòa Lợi,TRUE,48
+B,Trung tâm Y tế khu vực Bến Cát,6.1,diem_y_te,Điểm y tế của Trạm Y tế phường Hòa Lợi,"Khu phố 3, phường Hòa Lợi, Thành phố Hồ Chí Minh",phường Hòa Lợi,FALSE,48
+B,Trung tâm Y tế khu vực Bến Cát,IV,ttyt_khu_vuc,Trung tâm Y tế khu vực Bến Cát,"Số 103, khu phố Long Hưng phường Bến Cát, Thành phố Hồ Chí Minh",phường Bến Cát,FALSE,
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,1,tram_y_te,Trạm Y tế xã Bắc Tân Uyên,"Ấp Tân Thành 4, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh",xã Bắc Tân Uyên,TRUE,48
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,1.1,diem_y_te,Điểm y tế của Trạm Y tế xã Bắc Tân Uyên,"Ấp Đá Bàn, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh",xã Bắc Tân Uyên,FALSE,48
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,1.2,diem_y_te,Điểm y tế của Trạm Y tế xã Bắc Tân Uyên,"Ấp Bà Đã, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh",xã Bắc Tân Uyên,FALSE,48
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,2,tram_y_te,Trạm Y tế xã Thường Tân,"Ấp Lạc An 3, xã Thường Tân, Thành phố Hồ Chí Minh",xã Thường Tân,TRUE,48
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,2.1,diem_y_te,Điểm y tế của Trạm Y tế xã Thường Tân,"Ấp Thường Tân 3, xã Thường Tân, Thành phố Hồ Chí Minh",xã Thường Tân,FALSE,49
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,2.2,diem_y_te,Điểm y tế của Trạm Y tế xã Thường Tân,"Ấp Chánh Hưng, xã Thường Tân, Thành phố Hồ Chí Minh",xã Thường Tân,FALSE,49
+B,Trung tâm Y tế khu vực Bắc Tân Uyên,V,ttyt_khu_vuc,Trung tâm Y tế khu vực Bắc Tân Uyên,"Ấp Tân Thành 2, xã Bắc Tân Uyên, Thành phố Hồ Chí Minh",xã Bắc Tân Uyên,FALSE,
+B,Trung tâm Y tế khu vực Phú Giáo,1,tram_y_te,Trạm Y tế xã Phú Giáo,"Ấp Bình Thắng, xã Phú Giáo, Thành phố Hồ Chí Minh",xã Phú Giáo,TRUE,49
+B,Trung tâm Y tế khu vực Phú Giáo,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Phú Giáo,"Ấp Tam Lập, xã Phú Giáo, Thành phố Hồ Chí Minh",xã Phú Giáo,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Phú Giáo,"Ấp 9, xã Phú Giáo, Thành phố Hồ Chí Minh",xã Phú Giáo,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,2,tram_y_te,Trạm Y tế xã Phước Hòa,"Ấp 1A, xã Phước Hòa, Thành phố Hồ Chí Minh",xã Phước Hòa,TRUE,49
+B,Trung tâm Y tế khu vực Phú Giáo,2.1,diem_y_te,Điểm y tế của Trạm Y tế xã Phước Hòa,"Ấp Vĩnh Tiến, xã Phước Hòa, Thành phố Hồ Chí Minh",xã Phước Hòa,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,1,tram_y_te,Trạm Y tế xã Phước Thành,"Ấp Sa Dụp, xã Phước Thành, Thành phố Hồ Chí Minh",xã Phước Thành,TRUE,49
+B,Trung tâm Y tế khu vực Phú Giáo,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Phước Thành,"Ấp 1, xã Phước Thành, Thành phố Hồ Chí Minh",xã Phước Thành,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Phước Thành,"Ấp Phú Thịnh 1, xã Phước Thành, Thành phố Hồ Chí Minh",xã Phước Thành,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,4,tram_y_te,Trạm Y tế xã An Long,"Ấp Xóm Quạt, xã An Long, Thành phố Hồ Chí Minh",xã An Long,TRUE,49
+B,Trung tâm Y tế khu vực Phú Giáo,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã An Long,"Ấp 9, xã An Long, Thành phố Hồ Chí Minh",xã An Long,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã An Long,"Ấp 1, xã An Long, Thành phố Hồ Chí Minh",xã An Long,FALSE,49
+B,Trung tâm Y tế khu vực Phú Giáo,VI,ttyt_khu_vuc,Trung tâm Y tế khu vực Phú Giáo,"Ấp 3, xã Phú Giáo, Thành phố Hồ Chí Minh",xã Phú Giáo,FALSE,
+B,Trung tâm Y tế khu vực Bàu Bàng,1,tram_y_te,Trạm Y tế xã Bàu Bàng,"Quốc Lộ 13, ấp Xà Mách, xã Bàu Bàng, Thành phố Hồ Chí Minh",xã Bàu Bàng,TRUE,49
+B,Trung tâm Y tế khu vực Bàu Bàng,2,tram_y_te,Trạm Y tế xã Trừ Văn Thố,"Đường ĐT750, Ấp 1, xã Trừ Văn Thố, Thành phố Hồ Chí Minh",xã Trừ Văn Thố,TRUE,49
+B,Trung tâm Y tế khu vực Bàu Bàng,2.1,diem_y_te,Điểm y tế của Trạm Y tế xã Trừ Văn Thố,"Ấp Ông Chài, xã Trừ Văn Thố, Thành phố Hồ Chí Minh",xã Trừ Văn Thố,FALSE,49
+B,Trung tâm Y tế khu vực Bàu Bàng,VII,ttyt_khu_vuc,Trung tâm Y tế khu vực Bàu Bàng,"Đường D7-N9, khu Công nghiệp và Đô thị Bàu Bàng, xã Bàu Bàng, Thành phố Hồ Chí Minh",xã Bàu Bàng,FALSE,
+B,Trung tâm Y tế khu vực Dầu Tiếng,1,tram_y_te,Trạm Y tế xã Long Hòa,"Ấp Long Nguyên, xã Long Hòa, Thành phố Hồ Chí Minh",xã Long Hòa,TRUE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,1.1,diem_y_te,Điểm y tế của Trạm Y tế xã Long Hòa,"Ấp Long Chiểu, xã Long Hòa, Thành phố Hồ Chí Minh",xã Long Hòa,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,1,tram_y_te,Trạm Y tế xã Thanh An,"Ấp Cần Giăng, xã Thanh An, Thành phố Hồ Chí Minh",xã Thanh An,TRUE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,2.1,diem_y_te,Điểm y tế của Trạm Y tế xã Thanh An,"Ấp Bàu Khai, xã Thanh An, Thành phố Hồ Chí Minh",xã Thanh An,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,3,tram_y_te,Trạm Y tế xã Minh Thạnh,"Ấp Hòa Cường, xã Minh Thạnh, Thành phố Hồ Chí Minh",xã Minh Thạnh,TRUE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Minh Thạnh,"Ấp Tân Đức, xã Minh Thạnh, Thành phố Hồ Chí Minh",xã Minh Thạnh,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Minh Thạnh,"Ấp Cây Liễu, xã Minh Thạnh, Thành phố Hồ Chí Minh",xã Minh Thạnh,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,4,tram_y_te,Trạm Y tế xã Dầu Tiếng,"Ấp Chợ Sáng, xã Dầu Tiếng, Thành phố Hồ Chí Minh",xã Dầu Tiếng,TRUE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Dầu Tiếng,"Ấp An Phước, xã Dầu Tiếng, Thành phố Hồ Chí Minh",xã Dầu Tiếng,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Dầu Tiếng,"Ấp Hiệp Phước, xã Dầu Tiếng, Thành phố Hồ Chí Minh",xã Dầu Tiếng,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,4.3,diem_y_te,Điểm y tế 3 của Trạm Y tế xã Dầu Tiếng,"Ấp Núi Đất, xã Dầu Tiếng, Thành phố Hồ Chí Minh",xã Dầu Tiếng,FALSE,50
+B,Trung tâm Y tế khu vực Dầu Tiếng,VIII,ttyt_khu_vuc,Trung tâm Y tế khu vực Dầu Tiếng,"Đường Nguyễn Bỉnh Khiêm, ấp Cầu Đúc, xã Dầu Tiếng, Thành phố Hồ Chí Minh",xã Dầu Tiếng,FALSE,
+B,Trung tâm Y tế khu vực Phú Mỹ,1,tram_y_te,Trạm Y tế phường Phú Mỹ,"Số 25 Huỳnh Tịnh Của, khu phố Ngọc Hà, phường Phú Mỹ, Thành phố Hồ Chí Minh",phường Phú Mỹ,TRUE,50
+B,Trung tâm Y tế khu vực Phú Mỹ,1.1,diem_y_te,Điểm y tế của Trạm Y tế phường Phú Mỹ,"Khu phố Thị Vải, phường Phú Mỹ, Thành phố Hồ Chí Minh",phường Phú Mỹ,FALSE,50
+B,Trung tâm Y tế khu vực Phú Mỹ,2,tram_y_te,Trạm Y tế phường Tân Phước,"Khu phố Tân Lộc, phường Tân Phước, Thành phố Hồ Chí Minh",phường Tân Phước,TRUE,50
+B,Trung tâm Y tế khu vực Phú Mỹ,1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Phước,"Khu phố Ông Trịnh, phường Tân Phước, Thành phố Hồ Chí Minh",phường Tân Phước,FALSE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,3,tram_y_te,Trạm Y tế phường Tân Hải,"Khu phố Phước Hải, phường Tân Hải, Thành phố Hồ Chí Minh",phường Tân Hải,TRUE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,3.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Hải,"Khu phố Phước Tấn, phường Tân Hải, Thành phố Hồ Chí Minh",phường Tân Hải,FALSE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,4,tram_y_te,Trạm Y tế phường Tân Thành,"Tổ 2, khu phố Trảng Lớn, phường Tân Thành, Thành phố Hồ Chí Minh",phường Tân Thành,TRUE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,4.1,diem_y_te,Điểm y tế của Trạm Y tế phường Tân Thành,"Khu phố Sông Xoài 2, phường Tân Thành, Thành phố Hồ Chí Minh",phường Tân Thành,FALSE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,5,tram_y_te,Trạm Y tế xã Châu Pha,"Ấp Tân Lễ B, xã Châu Pha, Thành phố Hồ Chí Minh",xã Châu Pha,TRUE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,5.1,diem_y_te,Điểm y tế của Trạm Y tế xã Châu Pha,"Ấp 2, xã Châu Pha, Thành phố Hồ Chí Minh",xã Châu Pha,FALSE,51
+B,Trung tâm Y tế khu vực Phú Mỹ,IX,ttyt_khu_vuc,Trung tâm Y tế khu vực Phú Mỹ,"Số 106 Trường Chinh, phường Phú Mỹ, Thành phố Hồ Chí Minh",phường Phú Mỹ,FALSE,
+B,Trung tâm Y tế khu vực Long Đất,1,tram_y_te,Trạm Y tế xã Long Hải,"Số 174, đường Võ Thị Sáu, ấp Lò Vôi, xã Long Hải, Thành phố Hồ Chí Minh",xã Long Hải,TRUE,51
+B,Trung tâm Y tế khu vực Long Đất,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Long Hải,"Ấp Phước Lợi, xã Long Hải, Thành phố Hồ Chí Minh",xã Long Hải,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Long Hải,"Ấp Hải Lộc, xã Long Hải, Thành phố Hồ Chí Minh",xã Long Hải,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,2,tram_y_te,Trạm Y tế xã Long Điền,"Đường Võ Thị Sáu, ấp Long An, xã Long Điền, Thành phố Hồ Chí Minh",xã Long Điền,TRUE,51
+B,Trung tâm Y tế khu vực Long Đất,2.1,diem_y_te,Điểm y tế của Trạm Y tế xã Long Điền,"Ấp An Phước, xã Long Điền, Thành phố Hồ Chí Minh",xã Long Điền,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,1,tram_y_te,Trạm Y tế xã Phước Hải,"Ấp Phước Lộc, xã Phước Hải, Thành phố Hồ Chí Minh",xã Phước Hải,TRUE,51
+B,Trung tâm Y tế khu vực Long Đất,3.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Phước Hải,"Ấp An Hải, xã Phước Hải, Thành phố Hồ Chí Minh",xã Phước Hải,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,3.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Phước Hải,"Ấp Hải Sơn, xã Phước Hải, Thành phố Hồ Chí Minh",xã Phước Hải,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,4,tram_y_te,Trạm Y tế xã Đất Đỏ,"Đường Phạm Văn Đồng, ấp Thanh Bình, xã Đất Đỏ, Thành phố Hồ Chí Minh",xã Đất Đỏ,TRUE,51
+B,Trung tâm Y tế khu vực Long Đất,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Đất Đỏ,"Ấp Tân Hiệp, xã Đất Đỏ, Thành phố Hồ Chí Minh",xã Đất Đỏ,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Đất Đỏ,"Ấp Thanh An, xã Đất Đỏ, Thành phố Hồ Chí Minh",xã Đất Đỏ,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,4.3,diem_y_te,Điểm y tế 3 của Trạm Y tế xã Đất Đỏ,"Ấp Phước Trung A, xã Đất Đỏ, Thành phố Hồ Chí Minh",xã Đất Đỏ,FALSE,51
+B,Trung tâm Y tế khu vực Long Đất,X,ttyt_khu_vuc,Trung tâm Y tế khu vực Long Đất,"Hương lộ 14, ấp An Thạnh, xã Long Điền, Thành phố Hồ Chí Minh",xã Long Điền,FALSE,
+B,Trung tâm Y tế khu vực Hồ Tràm,1,tram_y_te,Trạm Y tế xã Hồ Tràm,"Hẻm 26, đường Hùng Vương, xã Hồ Tràm, Thành phố Hồ Chí Minh",xã Hồ Tràm,TRUE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Hồ Tràm,"Ấp Xóm Rẫy, xã Hồ Tràm, Thành phố Hồ Chí Minh",xã Hồ Tràm,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Hồ Tràm,"Tỉnh lộ 328, ấp Bà Tô, xã Hồ Tràm, Thành phố Hồ Chí Minh",xã Hồ Tràm,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,2,tram_y_te,Trạm Y tế xã Hòa Hội,"Ấp 2, xã Hòa Hội, Thành phố Hồ Chí Minh",xã Hòa Hội,TRUE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,2.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Hòa Hội,"Ấp 9, xã Hòa Hội, Thành phố Hồ Chí Minh",xã Hòa Hội,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Hòa Hội,"Tỉnh lộ 329, ấp 13, xã Hòa Hội, Thành phố Hồ Chí Minh",xã Hòa Hội,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,1,tram_y_te,Trạm Y tế xã Bàu Lâm,"Tỉnh lộ 328, xã Bàu Lâm, Thành phố Hồ Chí Minh",xã Bàu Lâm,TRUE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,3.1,diem_y_te,Điểm y tế của Trạm Y tế xã Bàu Lâm,"Ấp 4B, xã Bàu Lâm, Thành phố Hồ Chí Minh",xã Bàu Lâm,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,4,tram_y_te,Trạm Y tế xã Xuyên Mộc,"Tỉnh lộ 329, xã Xuyên Mộc, Thành phố Hồ Chí Minh",xã Xuyên Mộc,TRUE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,4.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Xuyên Mộc,"Quốc lộ 55, ấp Trang Trí, xã Xuyên Mộc, Thành phố Hồ Chí Minh",xã Xuyên Mộc,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,4.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Xuyên Mộc,"Ấp 2, xã Xuyên Mộc, Thành phố Hồ Chí Minh",xã Xuyên Mộc,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,5,tram_y_te,Trạm Y tế xã Bình Châu,"Quốc lộ 55, ấp Láng Găng, xã Bình Châu, Thành phố Hồ Chí Minh",xã Bình Châu,TRUE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,6,tram_y_te,Trạm Y tế xã Hòa Hiệp,"Ấp Phú Sơn, xã Hòa Hiệp, Thành phố Hồ Chí Minh",xã Hòa Hiệp,TRUE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,6.1,diem_y_te,Điểm y tế của Trạm Y tế xã Hòa Hiệp,"Tỉnh lộ 329, ấp Phú Hòa, xã Hòa Hiệp, Thành phố Hồ Chí Minh",xã Hòa Hiệp,FALSE,52
+B,Trung tâm Y tế khu vực Hồ Tràm,XI,ttyt_khu_vuc,Trung tâm Y tế khu vực Hồ Tràm,"Số 338 Quốc lộ 55, xã Hồ Tràm Thành phố Hồ Chí Minh",xã Hồ Tràm,FALSE,
+B,Trung tâm Y tế khu vực Châu Đức,1,tram_y_te,Trạm Y tế xã Ngãi Giao,"Số 19, đường Trần Phú, ấp Ngãi Giao, xã Ngãi Giao, Thành phố Hồ Chí Minh",xã Ngãi Giao,TRUE,52
+B,Trung tâm Y tế khu vực Châu Đức,1.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Ngãi Giao,"Ấp Bình Đức, xã Ngãi Giao, Thành phố Hồ Chí Minh",xã Ngãi Giao,FALSE,52
+B,Trung tâm Y tế khu vực Châu Đức,1.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Ngãi Giao,"Ấp Suối Nghệ, xã Ngãi Giao, Thành phố Hồ Chí Minh",xã Ngãi Giao,FALSE,52
+B,Trung tâm Y tế khu vực Châu Đức,2,tram_y_te,Trạm Y tế xã Kim Long,"Ấp Lạc Long, xã Kim Long, Thành phố Hồ Chí Minh",xã Kim Long,TRUE,52
+B,Trung tâm Y tế khu vực Châu Đức,1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Kim Long,"Ấp Sông Xoài 3, xã Kim Long, Thành phố Hồ Chí Minh",xã Kim Long,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,2.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Kim Long,"Ấp Tân Hiệp, xã Kim Long, Thành phố Hồ Chí Minh",xã Kim Long,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,3,tram_y_te,Trạm Y tế xã Châu Đức,"Ấp Liên Hiệp, xã Châu Đức, Thành phố Hồ Chí Minh",xã Châu Đức,TRUE,53
+B,Trung tâm Y tế khu vực Châu Đức,3.1,diem_y_te,Điểm y tế của Trạm Y tế xã Châu Đức,"Ấp Đồng Tiến, xã Châu Đức, Thành phố Hồ Chí Minh",xã Châu Đức,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,4,tram_y_te,Trạm Y tế xã Nghĩa Thành,"Ấp Quảng Nam, xã Nghĩa Thành, Thành phố Hồ Chí Minh",xã Nghĩa Thành,TRUE,53
+B,Trung tâm Y tế khu vực Châu Đức,4.1,diem_y_te,Điểm y tế của Trạm Y tế xã Nghĩa Thành,"Ấp Phú Sơn, xã Nghĩa Thành, Thành phố Hồ Chí Minh",xã Nghĩa Thành,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,5,tram_y_te,Trạm Y tế xã Bình Giã,"Ấp Gia Hòa Yên, xã Bình Giã, Thành phố Hồ Chí Minh",xã Bình Giã,TRUE,53
+B,Trung tâm Y tế khu vực Châu Đức,5.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Bình Giã,"Ấp 6, xã Bình Giã, Thành phố Hồ Chí Minh",xã Bình Giã,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,5.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Bình Giã,"Ấp Công Thành, xã Bình Giã, Thành phố Hồ Chí Minh",xã Bình Giã,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,6,tram_y_te,Trạm y tế xã Xuân Sơn,"Ấp Quảng Giao, xã Xuân Sơn, Thành phố Hồ Chí Minh",xã Xuân Sơn,TRUE,53
+B,Trung tâm Y tế khu vực Châu Đức,6.1,diem_y_te,Điểm y tế 1 của Trạm Y tế xã Xuân Sơn,"Ấp 4, xã Xuân Sơn, Thành phố Hồ Chí Minh",xã Xuân Sơn,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,6.2,diem_y_te,Điểm y tế 2 của Trạm Y tế xã Xuân Sơn,"Ấp Sơn Lập, xã Xuân Sơn, Thành phố Hồ Chí Minh",xã Xuân Sơn,FALSE,53
+B,Trung tâm Y tế khu vực Châu Đức,XII,ttyt_khu_vuc,Trung tâm Y tế khu vực Châu Đức,"Số 31 đường Điện Biên Phủ (nối dài), Ấp Vinh Thanh, xã Ngãi Giao, Thành phố Hồ Chí Minh",xã Ngãi Giao,FALSE,
+B,Trung tâm Y tế Quân dân y đặc khu Côn Đảo,1,tram_y_te,Trạm Y tế Bến Đầm,"Đường 30/4, khu dân cư số 10, đặc khu Côn Đảo, Thành phố Hồ Chí Minh",đặc khu Côn Đảo,TRUE,53
+B,Trung tâm Y tế Quân dân y đặc khu Côn Đảo,1.1,diem_y_te,Điểm y tế của Trạm Y tế Bến Đầm,"Đường Cách Mạng Tháng Tám, khu dân cư số 1, đặc khu Côn Đảo, Thành phố Hồ Chí Minh",đặc khu Côn Đảo,FALSE,53
+B,Trung tâm Y tế Quân dân y đặc khu Côn Đảo,XIII,ttyt_khu_vuc,Trung tâm Y tế Quân dân y đặc khu Côn Đảo,"Số 68 đường Huỳnh Thúc Kháng, khu dân cư số 3, đặc khu Côn Đảo, Thành phố Hồ Chí Minh",đặc khu Côn Đảo,FALSE,
