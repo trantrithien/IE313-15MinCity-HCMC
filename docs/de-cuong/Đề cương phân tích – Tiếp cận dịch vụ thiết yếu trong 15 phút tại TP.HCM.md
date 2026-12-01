@@ -1,19 +1,6 @@
-# Đề cương phân tích v5 – Tiếp cận dịch vụ thiết yếu trong 15 phút tại TP.HCM
+# Đề cương phân tích – Tiếp cận dịch vụ thiết yếu trong 15 phút tại TP.HCM
 
-*Soạn ngày 28/11/2026 trên cơ sở v4, kết quả kiểm tra dataset ngày 27/11 và nội dung Bài 1–7 của môn IE313.*
-
-## 0. Thay đổi so với v4
-
-| # | v4 | v5 | Lý do |
-| :-- | :-- | :-- | :-- |
-| 1 | Q2 "Ai chịu thiệt thòi?" (trẻ dưới 5 tuổi, người từ 65 tuổi) | **Bỏ** | Dữ liệu tuổi WorldPop 2020 là một tỷ lệ chung cho cả TP (0,1288 ở mọi ô), không phân tích được |
-| 2 | Q3 phân rã cung ứng / mạng lưới, K-Means | **Q2 mới:** yếu tố nào liên quan đến thời gian đi bộ (tương quan, groupby, ANOVA – Bài 5) | Bám quy trình bài giảng: EDA chọn biến quan trọng rồi đưa vào mô hình (Bài 5 → Bài 6) |
-| 3 | Q4A (LightGBM, tùy chọn) và Q4B (đặt thêm điểm) | **Q3 mới:** dự đoán thời gian đi bộ, so sánh hồi quy truyền thống (đơn biến, đa biến, đa thức + Ridge) với học máy (Random Forest) | Bài 6–7; Template cho phép dùng nhiều loại mô hình |
-| 4 | Thêm nguồn tham chiếu (Sở Y tế, niên giám, …) | **Không thêm nguồn mới.** Biến mới chỉ tính từ chính bản OSM và WorldPop đã tải | Giữ phạm vi khả thi |
-| 5 | Tiền đăng ký nhiều ngưỡng, bootstrap, spatial block | Tiêu chí kết luận đơn giản, ghi ở từng câu hỏi | Kết quả sơ bộ đã được in ra ngày 13/11, nên "đặt ngưỡng trước" không còn trung thực; thay bằng tiêu chí rõ ràng và báo cáo minh bạch |
-| 6 | 43 cột | Khoảng 32 cột (bỏ 16, thêm 5–6) | Xem mục 2.3 |
-
-**Không đổi:** ranh giới 22 quận/huyện trước 01/07/2025, ô lưới WorldPop (~92 m), H3 mức 9 để vẽ bản đồ, 3 dịch vụ lõi (y tế, giáo dục, không gian mở) + 1 nhóm đối chứng (chợ/siêu thị), 4 vành đai, tốc độ đi bộ 75 m/phút.
+**Phạm vi:** ranh giới 22 quận/huyện TP.HCM trước 01/07/2025; đơn vị phân tích là ô lưới WorldPop (~92 m), gộp lên H3 mức 9 để vẽ bản đồ; 3 dịch vụ lõi (y tế, giáo dục, không gian mở) + 1 nhóm đối chứng (chợ/siêu thị); 4 vành đai đô thị; tốc độ đi bộ 75 m/phút.
 
 ## 1. Tên đề tài và thông điệp
 
@@ -23,50 +10,51 @@
 
 ## 2. Dữ liệu
 
-### 2.1. Nguồn (giữ nguyên, không thêm)
+### 2.1. Nguồn
 
 | Nguồn | Dùng cho |
 | :-- | :-- |
-| OpenStreetMap (Geofabrik, bản trích 13/11/2026) | Mạng đường đi bộ, POI 4 nhóm dịch vụ, **và các biến hình thái mới ở mục 2.3** |
+| OpenStreetMap (Geofabrik, bản tải tại thời điểm chạy notebook; mốc dữ liệu ghi trong nhật ký) | Mạng đường đi bộ, POI 4 nhóm dịch vụ, các biến hình thái đô thị |
+| Quyết định 3416/QĐ-UBND TP.HCM (2025), Phụ lục 04 | 290 trạm/điểm y tế trong 22 quận/huyện cũ, geocode từ địa chỉ |
 | WorldPop 2020 Constrained UN-adjusted, 100 m | Dân số mỗi ô |
 | GADM 4.1 cấp 2 | Ranh giới 22 quận/huyện |
 
-### 2.2. Lỗi phải sửa trong notebook thu thập (trước khi phân tích)
+### 2.2. Quy trình thu thập và kiểm soát chất lượng
 
-1. **Cần Giờ bị tách khỏi mạng đường** (chỉ nối với đất liền qua phà, nên bị loại khỏi thành phần liên thông lớn nhất): bỏ bước lọc LCC, chạy Dijkstra trên toàn đồ thị. Ô nằm trong thành phần không có POI nhận T = ∞.
-2. **137 ô trùng** ở ranh giới Bình Chánh / Hóc Môn: thêm `drop_duplicates(subset=['lon','lat'])` sau `sjoin`.
-3. **Sửa Bảng 1 trong báo cáo** theo khoảng giá trị thật: population 9,4–828,6; snap_dist_m 0,1–29.105; dist_CBD_km 0,04–50,36; 4 biến chuỗi, 37 float, 2 int (sẽ đổi sau khi gọn cột).
-4. **Khớp báo cáo với code:** công viên cũng dùng tâm hình học (hoặc đổi code sang điểm trên đường biên, mỗi 50 m một điểm).
-5. **Chuẩn hóa tên quận** (Bài 2 – định dạng dữ liệu): "BìnhChánh" → "Bình Chánh", "Quận1" → "Quận 1".
-6. **Ghi rõ vào Giới hạn:** 289 POI y tế có thể thiếu so với thực tế (không có tham chiếu để kiểm), nên độ phủ y tế là cận dưới.
+1. **Mạng đường:** dùng toàn bộ đồ thị đi bộ OSM (kể cả các thành phần không nối với đất liền như Cần Giờ), Dijkstra đa nguồn từ tất cả POI cùng loại. Ô không tới được POI nào nhận T = ∞.
+2. **Ô dân số:** mỗi toạ độ một ô (`drop_duplicates(subset=['lon','lat'])` sau `sjoin`, có `assert`).
+3. **POI:**
+   - Y tế: 290 trạm/điểm y tế chính thức (QĐ 3416) + bệnh viện, phòng khám đa khoa và phòng mạch OSM (bỏ phòng khám chuyên khoa: mắt, sản, da liễu, xét nghiệm, đông y, … theo tên và tag `healthcare:speciality`); gộp các điểm cách nhau < 50 m, ưu tiên điểm chính thức.
+   - Giáo dục: trường học OSM, lọc bỏ trung tâm ngoại ngữ, đại học theo tên.
+   - Không gian mở: công viên ≥ 1.000 m², biểu diễn bằng các điểm trên đường biên, mỗi 50 m một điểm.
+   - Đối chứng: chợ, siêu thị.
+4. **Gắn vào mạng:** ô và POI cùng ngưỡng snap 500 m; d_net không nhỏ hơn d_euc.
+5. **Định dạng** (Bài 2): tên quận có dấu cách ("Bình Chánh", "Quận 1"); kiểm tra tổng diện tích 22 quận/huyện ≈ 2.095 km².
+6. **Nhật ký:** mỗi lần chạy ghi một file `logs/run_<thời điểm>.md` (mốc dữ liệu OSM, số POI, số ô, độ phủ).
 
-### 2.3. Cột: bỏ, giữ, thêm
+### 2.3. Các cột của bộ dữ liệu (31 cột)
 
-**Bỏ (16 cột):**
-- 11 cột tuổi: `pct_under5_pixel`, `pct_over65_pixel`, `vulnerable_ratio_pixel`, `district_vulnerable_ratio`, `pct_under5`, `pct_over65`, `vulnerable_ratio`, `pop_under5`, `pop_over65`, `vulnerable_pop`, `vulnerable_density_km2`. Lý do: là hằng số hoặc tỉ lệ thuận với `population`.
-- 4 cột `T_slow_{cat}_min`: bằng `T × 1,286`, tính lại khi cần.
-- `far_from_network`: bằng `snap_dist_m > 500`.
-
-**Giữ (27 cột):** `lon`, `lat`, `district_name`, `urban_ring`, `h3_res9`, `h3_res8`, `dist_CBD_km`, `snap_dist_m`, `population`; 4 dịch vụ × (`d_euc`, `d_net`, `T`, `NI`); `T_hospital_only_min`; `is_service_desert`.
-
-**Thêm (tính từ chính đồ thị OSM ở cell 2 và raster WorldPop, không cần nguồn mới):**
-
-| Cột mới | Cách tính | Dùng cho |
+| Nhóm | Cột | Cách tính |
 | :-- | :-- | :-- |
-| `pop_density_km2` | `population / diện tích ô` | Q1, Q2 |
-| `road_density_km_km2` | Tổng chiều dài cạnh đồ thị trong bán kính 500 m / diện tích vòng tròn | Q2, Q3 |
-| `intersection_density_km2` | Số nút có bậc ≥ 3 trong bán kính 500 m / diện tích | Q2, Q3 |
-| `deadend_ratio` | Số nút bậc 1 / tổng số nút trong bán kính 500 m | Q2, Q3 |
-| `n_poi_1km_{cat}` (3 dịch vụ lõi) | Số POI trong bán kính 1 km | Q2, Q3 |
-| *(tùy chọn)* `n_water_cross_{cat}` | Số lần đoạn thẳng từ ô tới POI gần nhất cắt kênh/sông (`waterway` trong cùng file PBF) | Q2, Q3 |
+| Định danh, vị trí | `cell_id`, `lon`, `lat`, `district_name`, `urban_ring`, `h3_res9`, `dist_CBD_km` | Toạ độ tâm ô; quận và vành đai theo ranh giới GADM; khoảng cách chim bay tới trung tâm |
+| Dân số | `population`, `pop_density_km2` | WorldPop; `population / diện tích ô` |
+| Mạng đường | `snap_dist_m` | Khoảng cách từ ô tới nút mạng gần nhất |
+| Hình thái đô thị | `road_density_km_km2` | Tổng chiều dài đường trong bán kính 500 m / diện tích |
+| | `intersection_density_km2` | Số nút bậc ≥ 3 trong bán kính 500 m / diện tích |
+| | `deadend_ratio` | Số nút bậc 1 / (số nút bậc 1 + số nút bậc ≥ 3) trong bán kính 500 m |
+| Tiếp cận (4 nhóm dịch vụ) | `d_euc_{cat}_m`, `d_net_{cat}_m`, `T_{cat}_min` | Khoảng cách chim bay, khoảng cách theo mạng tới POI gần nhất; T = d_net / 75 |
+| | `T_hospital_only_min` | T tới bệnh viện (phân tích độ nhạy) |
+| | `T_health_station_only_min` | T tới trạm/điểm y tế chính thức QĐ 3416 (phân tích độ nhạy) |
+| | `is_service_desert` | T > 20 phút ở ít nhất 2/3 dịch vụ lõi |
+| Mật độ dịch vụ | `n_poi_1km_{healthcare, education, greenspace}` | Số POI trong bán kính 1 km |
 
-Tất cả tính bằng `cKDTree.query_ball_point` trên tọa độ nút đã có, nên không tốn thêm nhiều thời gian chạy.
+`{cat}` ∈ {`healthcare`, `education`, `greenspace`, `food_control`}.
 
 ### 2.4. Sắp xếp dữ liệu (Bài 2) – ghi thành một mục trong báo cáo
 
 | Bước (Bài 2) | Áp dụng |
 | :-- | :-- |
-| Giá trị khuyết | `NI` = NaN khi d_euc < 50 m (có chủ đích); T = ∞ khi ô xa mạng. Trong Q1 giữ ô T = ∞ ở mẫu số tỷ lệ phủ; trong Q3 loại khỏi tập huấn luyện và báo cáo % dân số bị loại |
+| Giá trị khuyết | T = ∞ khi ô xa mạng hoặc không tới được POI; `deadend_ratio` = NaN khi bán kính 500 m không có nút bậc 1 hay bậc ≥ 3. Trong Q1 giữ ô T = ∞ ở mẫu số tỷ lệ phủ; trong Q3 loại khỏi tập huấn luyện và báo cáo % dân số bị loại. Chạy ngày 01/12/2026: 147 ô thiếu `deadend_ratio`; trong file H3 có 52–60 ô lục giác thiếu `T_*_pw_min` vì mọi ô con đều T = ∞, coi là không tiếp cận được |
 | Định dạng | Tên quận, kiểu dữ liệu (`astype`) |
 | Chuẩn hóa | `StandardScaler` (z-score) trước hồi quy đa biến, đa thức, Ridge |
 | Số → phân loại | `pd.cut` T thành 0–5, 5–10, 10–15, 15–20, > 20 phút |
@@ -88,7 +76,7 @@ Tất cả tính bằng `cKDTree.query_ball_point` trên tọa độ nút đã c
 ### Q2 – Những yếu tố nào liên quan đến thời gian đi bộ tới dịch vụ?
 
 - **Biến mục tiêu:** `T_{cat}_min` của 3 dịch vụ lõi.
-- **Biến số ứng viên:** `d_euc_{cat}`, `snap_dist_m`, `dist_CBD_km`, `pop_density_km2`, `road_density_km_km2`, `intersection_density_km2`, `deadend_ratio`, `n_poi_1km_{cat}` (và `n_water_cross_{cat}` nếu làm).
+- **Biến số ứng viên:** `d_euc_{cat}`, `snap_dist_m`, `dist_CBD_km`, `pop_density_km2`, `road_density_km_km2`, `intersection_density_km2`, `deadend_ratio`, `n_poi_1km_{cat}`.
 - **Biến phân loại ứng viên:** `urban_ring`, `district_name`.
 - **Phân tích (Bài 5):**
   - Tương quan Pearson + p-value giữa T và từng biến số; bản đồ nhiệt tương quan (gồm cả tương quan giữa các biến độc lập để phát hiện đa cộng tuyến).
@@ -104,7 +92,7 @@ Tất cả tính bằng `cKDTree.query_ball_point` trên tọa độ nút đã c
 
 - **Câu hỏi:** dùng các biến chọn ở Q2, mô hình học máy có dự đoán thời gian đi bộ tới dịch vụ tốt hơn các mô hình hồi quy truyền thống không, và có còn tốt hơn khi dự đoán cho một quận chưa có trong dữ liệu huấn luyện không?
 - **Vì sao câu hỏi có ý nghĩa:** tính T theo mạng đường cần dựng đồ thị và chạy Dijkstra; nhiều nghiên cứu "đô thị 15 phút" thay bằng khoảng cách chim bay (vòng tròn bán kính 1.125 m). Mô hình cho biết cách ước lượng nhanh nào đủ tốt và yếu tố nào làm đường đi dài hơn.
-- **Mẫu:** ô có T hữu hạn và T ≤ 60 phút; làm chính cho y tế (dịch vụ có độ phủ thấp nhất), lặp cùng quy trình cho giáo dục và không gian mở, kết quả đưa vào bảng.
+- **Mẫu:** ô có T hữu hạn và T ≤ 60 phút; làm chính cho y tế, lặp cùng quy trình cho giáo dục và không gian mở, kết quả đưa vào bảng.
 - **Các mô hình (Bài 6–7):**
 
 | Mã | Mô hình | Vai trò |
@@ -120,16 +108,6 @@ Tất cả tính bằng `cKDTree.query_ball_point` trên tọa độ nút đã c
   - **Kiểm định chéo theo quận** (`GroupKFold(5)`, nhóm = `district_name`): các ô gần nhau rất giống nhau, nên chia ngẫu nhiên cho kết quả lạc quan; chia theo quận cho biết mô hình dùng được cho khu vực mới hay không.
   - Trực quan (Bài 6): `regplot` thực tế – dự đoán, `residplot`, distribution plot thực tế so với dự đoán.
   - Ứng dụng: từ T dự đoán, tính lại tỷ lệ phủ 15 phút theo vành đai và so với tỷ lệ thật từ Q1; độ chính xác phân loại "≤ 15 phút".
-- **Kết quả thử ngày 28/11** (y tế, chỉ dùng các cột hiện có, chưa có biến hình thái; chỉ để kiểm tính khả thi):
-
-| Mô hình | R² test (chia ngẫu nhiên 70/30) | R² (chia theo quận) |
-| :-- | --: | --: |
-| M0 đơn biến | 0,854 | 0,852 |
-| M1 đa biến | 0,869 | 0,862 |
-| M2 đa thức bậc 2 + Ridge | 0,884 | 0,649 |
-| M3 Random Forest | 0,937 (train 0,972) | 0,842 |
-
-  Ghi nhận: chia ngẫu nhiên thì học máy thắng rõ; chia theo quận thì đa thức sụp (overfitting) và Random Forest thấp hơn đa biến. Q3 phải trả lời liệu các biến hình thái mới có thay đổi được điều này không.
 - **Tiêu chí kết luận:** M3 được coi là tốt hơn nếu R² chia theo quận cao hơn M1 ít nhất 0,02 **và** MAE thấp hơn M1 ít nhất 0,5 phút. Nếu không, kết luận "hồi quy đa biến là đủ; ưu thế của học máy chỉ có khi dự đoán trong vùng đã thấy".
 - **Hình:**
   - Hình 5: cột R² (hoặc MAE) theo mô hình, hai nhóm cột cho chia ngẫu nhiên và chia theo quận.
@@ -154,19 +132,21 @@ Phụ lục (không tính trang): phân công nhiệm vụ, bảng kết quả c
 
 | Bước | Nội dung | Ngày công |
 | :-- | :-- | --: |
-| 1 | Sửa notebook thu thập (mục 2.2), thêm cột (mục 2.3), chạy lại trên Colab | 2–3 |
+| 1 | Chạy notebook thu thập trên Colab, kiểm tra nhật ký | 1 |
 | 2 | Notebook sắp xếp dữ liệu + Q1 (thống kê mô tả, ANOVA, Hình 2–3) | 2–3 |
 | 3 | Q2 (tương quan, groupby, ANOVA, Hình 4, Bảng 2) | 1–2 |
 | 4 | Q3 (4 mô hình, GridSearch, CV, Hình 5–6, Bảng 3) | 3–4 |
 | 5 | Viết báo cáo theo Template, vẽ Hình 1, làm slide | 3–4 |
-| | **Tổng** | **11–16** |
+| | **Tổng** | **10–14** |
 
-Hạn nộp: **[XÁC MINH]**. Nếu thiếu thời gian: bỏ biến `n_water_cross`, chỉ làm Q3 cho y tế, bỏ M2 bậc 3.
+Hạn nộp: **[XÁC MINH]**. Nếu thiếu thời gian: chỉ làm Q3 cho y tế, bỏ M2 bậc 3.
 
 ## 6. Giới hạn cần ghi trong báo cáo
 
 - Thời gian đi bộ là lý thuyết (75 m/phút), không xét vỉa hè, an toàn, thời tiết; chưa xét xe máy.
-- OSM có thể thiếu POI (nhất là y tế) và hẻm ở vùng ven; không có nguồn tham chiếu để kiểm, nên độ phủ là cận dưới.
+- Trạm/điểm y tế được geocode từ địa chỉ: 56/290 điểm tra tay trên Google Maps, phần còn lại phần lớn khớp tới mức tên đường nên vị trí có thể lệch vài trăm mét.
+- Gộp điểm trong 50 m giữ toạ độ trạm y tế thay cho bệnh viện ở gần, nên 167 ô (~20,6 nghìn dân, chủ yếu TP. Thủ Đức và Quận 4) có `T_healthcare_min` lớn hơn `T_hospital_only_min` 0,02–0,86 phút; chỉ 3 ô đổi kết quả ngưỡng 15 phút, ảnh hưởng không đáng kể.
+- OSM có thể thiếu trường học, công viên, chợ và hẻm ở vùng ven, nên độ phủ các nhóm này là cận dưới.
 - WorldPop 2020 lệch 6 năm so với OSM 2026; tổng dân số WorldPop (~10,3 triệu) chưa đối chiếu với số liệu chính thức.
 - Không phân tích theo nhóm tuổi vì dữ liệu tuổi không đủ chi tiết.
 - Phân tích theo ranh giới trước 01/07/2025.
@@ -175,9 +155,8 @@ Hạn nộp: **[XÁC MINH]**. Nếu thiếu thời gian: bỏ biến `n_water_cr
 
 ## 7. Danh mục kiểm tra
 
-- [ ] Sửa 2 lỗi dữ liệu (Cần Giờ, ô trùng) và gọn cột
-- [ ] Tính các biến hình thái mới
-- [ ] Cập nhật Bảng 1 và các con số trong báo cáo thu thập
+- [ ] Chạy notebook thu thập, kiểm tra nhật ký
+- [ ] Bảng 1 (mô tả 31 cột) theo dữ liệu thật
 - [ ] Q1: Hình 2–3, ANOVA + η²
 - [ ] Q2: Hình 4, Bảng 2 (danh sách biến)
 - [ ] Q3: 4 mô hình, chia ngẫu nhiên + chia theo quận, Hình 5–6, Bảng 3

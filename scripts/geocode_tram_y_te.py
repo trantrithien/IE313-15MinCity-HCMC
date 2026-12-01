@@ -45,7 +45,7 @@ TTYT_QUAN_CU = {
     'Thủ Đức': 'TP. Thủ Đức', 'Bình Chánh': 'Bình Chánh', 'Cần Giờ': 'Cần Giờ', 'Củ Chi': 'Củ Chi',
     'Hóc Môn': 'Hóc Môn', 'Nhà Bè': 'Nhà Bè',
 }
-# tên GADM (NAME_2) -> tên quận dùng trong dataset v5 (giống bảng DISTRICTS trong notebook v5)
+# tên GADM (NAME_2) -> tên quận dùng trong dataset (giống bảng DISTRICTS trong notebook thu thập)
 GADM_TEN = {
     'Quận1': 'Quận 1', 'Quận3': 'Quận 3', 'Quận4': 'Quận 4', 'Quận5': 'Quận 5', 'Quận6': 'Quận 6',
     'Quận7': 'Quận 7', 'Quận8': 'Quận 8', 'Quận10': 'Quận 10', 'Quận11': 'Quận 11', 'Quận12': 'Quận 12',
@@ -164,7 +164,7 @@ def geocode(row, nomi, osm):
 
 
 def load_districts():
-    """Ranh giới 22 quận/huyện cũ từ GADM 4.1 (cùng nguồn với notebook v5) -> [(tên, polygon)]."""
+    """Ranh giới 22 quận/huyện cũ từ GADM 4.1 (cùng nguồn với notebook thu thập) -> [(tên, polygon)]."""
     if not GADM_ZIP.exists():
         urllib.request.urlretrieve(GADM_URL, GADM_ZIP)
     with zipfile.ZipFile(GADM_ZIP) as z:
