@@ -1,0 +1,5 @@
+﻿Dịch vụ,F-statistic,p-value,Eta²,Mức độ hiệu ứng
+Y tế,6692.81,< 1e-300,0.1826,Lớn (>= 0.14)
+Giáo dục,8248.22,< 1e-300,0.2159,Lớn (>= 0.14)
+Không gian mở,5811.67,< 1e-300,0.1625,Lớn (>= 0.14)
+Chợ/siêu thị (đối chứng),4709.3,< 1e-300,0.1359,Trung bình (0.06–0.14)

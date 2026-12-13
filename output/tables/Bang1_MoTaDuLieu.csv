@@ -1,0 +1,32 @@
+﻿STT,Tên cột,Kiểu dữ liệu,Phạm vi,Giải thích
+1,cell_id,int64,"0 – 90,694",Mã định danh ô lưới WorldPop (~91m x 92m)
+2,lon,float64,106.36 – 107.02,Kinh độ tâm ô lưới (WGS84)
+3,lat,float64,10.38 – 11.16,Vĩ độ tâm ô lưới (WGS84)
+4,district_name,str,22 giá trị phân biệt,Tên quận/huyện (22 đơn vị trước 01/07/2025)
+5,urban_ring,str,4 giá trị phân biệt,Phân nhóm 4 vành đai đô thị
+6,h3_res9,str,"9,035 giá trị phân biệt",Mã ô lục giác H3 mức 9 chứa tâm ô
+7,dist_CBD_km,float64,0.04 – 50.36,Khoảng cách chim bay tới trung tâm TP (km)
+8,population,float64,9.44 – 828.62,Dân số ước tính trong ô (WorldPop 2020)
+9,pop_density_km2,float64,"1,124.90 – 98,693.90",Mật độ dân số (người/km²)
+10,snap_dist_m,float64,"0.10 – 2,709.60",Khoảng cách gắn ô vào nút mạng đường gần nhất (m)
+11,road_density_km_km2,float64,0.00 – 49.93,Mật độ đường trong bán kính 500 m (km/km²)
+12,intersection_density_km2,float64,"0.00 – 1,008.40",Mật độ giao lộ bậc >= 3 trong bán kính 500 m (nút/km²)
+13,deadend_ratio,float64,0.00 – 1.00 (+ 147 ô NaN),Tỷ lệ đường cụt trong bán kính 500 m
+14,d_euc_healthcare_m,float64,"3.30 – 11,710.20",Khoảng cách chim bay tới cơ sở y tế gần nhất (m)
+15,d_net_healthcare_m,float64,"8.10 – 10,887.30 (+ 829 ô Inf)",Khoảng cách mạng đường tới cơ sở y tế gần nhất (m)
+16,T_healthcare_min,float64,0.11 – 145.16 (+ 829 ô Inf),"Thời gian đi bộ tới cơ sở y tế (phút, v = 75 m/phút)"
+17,d_euc_education_m,float64,"1.60 – 15,112.30",Khoảng cách chim bay tới trường học gần nhất (m)
+18,d_net_education_m,float64,"11.80 – 12,028.90 (+ 823 ô Inf)",Khoảng cách mạng đường tới trường học gần nhất (m)
+19,T_education_min,float64,0.16 – 160.39 (+ 823 ô Inf),Thời gian đi bộ tới trường học (phút)
+20,d_euc_greenspace_m,float64,"1.30 – 21,856.50",Khoảng cách chim bay tới công viên >= 1.000 m² (m)
+21,d_net_greenspace_m,float64,"4.00 – 52,551.60 (+ 864 ô Inf)",Khoảng cách mạng đường tới công viên gần nhất (m)
+22,T_greenspace_min,float64,0.05 – 700.69 (+ 864 ô Inf),Thời gian đi bộ tới công viên/không gian mở (phút)
+23,d_euc_food_control_m,float64,"2.70 – 16,842.30",Khoảng cách chim bay tới chợ/siêu thị gần nhất (m)
+24,d_net_food_control_m,float64,"11.10 – 46,945.50 (+ 826 ô Inf)",Khoảng cách mạng đường tới chợ/siêu thị gần nhất (m)
+25,T_food_control_min,float64,0.15 – 625.94 (+ 826 ô Inf),Thời gian đi bộ tới chợ/siêu thị - nhóm đối chứng (phút)
+26,T_hospital_only_min,float64,0.35 – 646.44 (+ 885 ô Inf),"Thời gian đi bộ tới bệnh viện (phân tích độ nhạy, phút)"
+27,T_health_station_only_min,float64,0.11 – 167.28 (+ 830 ô Inf),Thời gian đi bộ tới trạm/điểm y tế QĐ 3416 (phút)
+28,is_service_desert,int64,0 – 1,Cờ vùng trũng dịch vụ (1 nếu T > 20 phút ở >= 2/3 dịch vụ lõi)
+29,n_poi_1km_healthcare,int64,0 – 60,Số cơ sở y tế trong bán kính 1 km
+30,n_poi_1km_education,int64,0 – 33,Số trường học trong bán kính 1 km
+31,n_poi_1km_greenspace,int64,0 – 35,Số điểm công viên/không gian mở trong bán kính 1 km
