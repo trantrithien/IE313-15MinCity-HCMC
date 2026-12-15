@@ -1,11 +1,11 @@
 ﻿Biến ứng viên,Loại biến,Y tế (r / F),Giáo dục (r / F),Không gian mở (r / F),Quyết định cho Q3,Ghi chú
-d_euc_{cat}_m,Số,r = +0.916,r = +0.947,r = +0.807,Chọn,"Đạt |r| >= 0,3 và p < 0,001 ở cả 3 dịch vụ"
-road_density_km_km2,Số,r = -0.556,r = -0.600,r = -0.447,Chọn,"Đạt |r| >= 0,3 và p < 0,001 ở cả 3 dịch vụ"
-intersection_density_km2,Số,r = -0.525,r = -0.540,r = -0.384,Chọn (có điều kiện),"Đa cộng tuyến cao với road_density (r=0,95) và pop_density (r=0,84): bỏ ở M1 hoặc dùng Ridge ở M2"
-pop_density_km2,Số,r = -0.461,r = -0.446,r = -0.294,"Chọn (Y tế, Giáo dục)","Đạt |r| >= 0,3 ở Y tế & Giáo dục (Không gian mở có |r| < 0,3 trên toàn mẫu hữu hạn)"
-n_poi_1km_{cat},Số,r = -0.391,r = -0.505,r = -0.316,Chọn,"Đạt |r| >= 0,3 và p < 0,001 ở cả 3 dịch vụ"
-dist_CBD_km,Số,r = +0.354,r = +0.542,r = +0.421,Chọn,"Đạt |r| >= 0,3 và p < 0,001 ở cả 3 dịch vụ"
-snap_dist_m,Số,r = +0.336,r = +0.343,r = +0.225,"Chọn (Y tế, Giáo dục)","Đạt |r| >= 0,3 ở Y tế & Giáo dục (Không gian mở có |r| < 0,3 trên toàn mẫu hữu hạn)"
-deadend_ratio,Số,r = +0.098,r = +0.128,r = +0.073,Loại,"|r| < 0,3 ở cả 3 dịch vụ"
-urban_ring,Phân loại,"F = 6,693 (η²=0.18)","F = 8,248 (η²=0.22)","F = 5,812 (η²=0.16)",Chọn,"ANOVA p < 0,001, η² >= 0,16; mã hóa one-hot (drop_first=True)"
-district_name,Phân loại,"F = 1,083 (η²=0.20)","F = 2,360 (η²=0.36)","F = 4,565 (η²=0.52)",Không làm feature,"ANOVA p < 0,05 nhưng dùng làm biến nhóm cho GroupKFold(5) ở Q3"
+d_euc_{cat}_m,Số,r = +0.914,r = +0.934,r = +0.934,Chọn,
+road_density_km_km2,Số,r = -0.559,r = -0.614,r = -0.575,Chọn – có điều kiện,Y tế: đa cộng tuyến với intersection_density_km2 (r = 0.95); Giáo dục: đa cộng tuyến với intersection_density_km2 (r = 0.95); Không gian mở: đa cộng tuyến với intersection_density_km2 (r = 0.95)
+intersection_density_km2,Số,r = -0.544,r = -0.566,r = -0.533,Chọn – có điều kiện,"Y tế: đa cộng tuyến với pop_density_km2 (r = 0.84), road_density_km_km2 (r = 0.95); Giáo dục: đa cộng tuyến với pop_density_km2 (r = 0.84), road_density_km_km2 (r = 0.95), n_poi_1km_education (r = 0.82); Không gian mở: đa cộng tuyến với pop_density_km2 (r = 0.82), road_density_km_km2 (r = 0.95)"
+pop_density_km2,Số,r = -0.498,r = -0.481,r = -0.467,Chọn – có điều kiện,"Y tế: đa cộng tuyến với intersection_density_km2 (r = 0.84); Giáo dục: đa cộng tuyến với intersection_density_km2 (r = 0.84), n_poi_1km_education (r = 0.82); Không gian mở: đa cộng tuyến với intersection_density_km2 (r = 0.82)"
+n_poi_1km_{cat},Số,r = -0.433,r = -0.551,r = -0.602,Chọn – có điều kiện,"Giáo dục: đa cộng tuyến với pop_density_km2 (r = 0.82), intersection_density_km2 (r = 0.82)"
+dist_CBD_km,Số,r = +0.350,r = +0.486,r = +0.514,Chọn,
+snap_dist_m,Số,r = +0.310,r = +0.335,r = +0.230,"Chọn (Y tế, Giáo dục)",
+deadend_ratio,Số,r = +0.121,r = +0.163,r = +0.388,Chọn (Không gian mở),
+urban_ring,Phân loại,"F = 6,880 (η² = 0.19)","F = 8,593 (η² = 0.23)","F = 10,015 (η² = 0.30)",Chọn,"one-hot, drop_first=True"
+district_name,Phân loại,"F = 1,254 (η² = 0.23)","F = 2,024 (η² = 0.33)","F = 1,968 (η² = 0.37)",Không làm feature,"ANOVA p < 0,05 nhưng dùng làm biến nhóm cho GroupKFold(5) ở Q3"

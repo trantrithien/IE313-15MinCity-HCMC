@@ -1,7 +1,7 @@
 ﻿Dịch vụ,Biến phân loại,F-statistic,p-value,Eta²,Đạt p < 0.05
-Y tế,urban_ring,6692.81,< 1e-300,0.1826,Có
-Y tế,district_name,1083.41,< 1e-300,0.2021,Có
-Giáo dục,urban_ring,8248.22,< 1e-300,0.2159,Có
-Giáo dục,district_name,2360.26,< 1e-300,0.3555,Có
-Không gian mở,urban_ring,5811.67,< 1e-300,0.1625,Có
-Không gian mở,district_name,4564.86,< 1e-300,0.5163,Có
+Y tế,urban_ring,6880.18,< 1e-300,0.1915,Có
+Y tế,district_name,1253.99,< 1e-300,0.2321,Có
+Giáo dục,urban_ring,8592.97,< 1e-300,0.2299,Có
+Giáo dục,district_name,2023.59,< 1e-300,0.3299,Có
+Không gian mở,urban_ring,10014.92,< 1e-300,0.2973,Có
+Không gian mở,district_name,1967.66,< 1e-300,0.3679,Có

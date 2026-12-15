@@ -1,25 +1,25 @@
 ﻿Dịch vụ,Biến số,N,Pearson r,|r|,p-value,Đạt |r|>=0.3
-Y tế,d_euc_healthcare_m,89866,0.9161,0.9161,< 1e-300,Chọn
-Y tế,snap_dist_m,89866,0.3356,0.3356,< 1e-300,Chọn
-Y tế,dist_CBD_km,89866,0.3541,0.3541,< 1e-300,Chọn
-Y tế,pop_density_km2,89866,-0.4612,0.4612,< 1e-300,Chọn
-Y tế,road_density_km_km2,89866,-0.5555,0.5555,< 1e-300,Chọn
-Y tế,intersection_density_km2,89866,-0.5246,0.5246,< 1e-300,Chọn
-Y tế,deadend_ratio,89794,0.0982,0.0982,3.03e-191,Loại
-Y tế,n_poi_1km_healthcare,89866,-0.3909,0.3909,< 1e-300,Chọn
-Giáo dục,d_euc_education_m,89872,0.9472,0.9472,< 1e-300,Chọn
-Giáo dục,snap_dist_m,89872,0.3433,0.3433,< 1e-300,Chọn
-Giáo dục,dist_CBD_km,89872,0.5422,0.5422,< 1e-300,Chọn
-Giáo dục,pop_density_km2,89872,-0.4465,0.4465,< 1e-300,Chọn
-Giáo dục,road_density_km_km2,89872,-0.6003,0.6003,< 1e-300,Chọn
-Giáo dục,intersection_density_km2,89872,-0.54,0.54,< 1e-300,Chọn
-Giáo dục,deadend_ratio,89800,0.1283,0.1283,< 1e-300,Loại
-Giáo dục,n_poi_1km_education,89872,-0.5049,0.5049,< 1e-300,Chọn
-Không gian mở,d_euc_greenspace_m,89831,0.8068,0.8068,< 1e-300,Chọn
-Không gian mở,snap_dist_m,89831,0.2248,0.2248,< 1e-300,Loại
-Không gian mở,dist_CBD_km,89831,0.421,0.421,< 1e-300,Chọn
-Không gian mở,pop_density_km2,89831,-0.2936,0.2936,< 1e-300,Loại
-Không gian mở,road_density_km_km2,89831,-0.4467,0.4467,< 1e-300,Chọn
-Không gian mở,intersection_density_km2,89831,-0.3842,0.3842,< 1e-300,Chọn
-Không gian mở,deadend_ratio,89759,0.0731,0.0731,1.15e-106,Loại
-Không gian mở,n_poi_1km_greenspace,89831,-0.3158,0.3158,< 1e-300,Chọn
+Y tế,d_euc_healthcare_m,87158,0.9143,0.9143,< 1e-300,Chọn
+Y tế,snap_dist_m,87158,0.3097,0.3097,< 1e-300,Chọn
+Y tế,dist_CBD_km,87158,0.3497,0.3497,< 1e-300,Chọn
+Y tế,pop_density_km2,87158,-0.4981,0.4981,< 1e-300,Chọn
+Y tế,road_density_km_km2,87158,-0.559,0.559,< 1e-300,Chọn
+Y tế,intersection_density_km2,87158,-0.5444,0.5444,< 1e-300,Chọn
+Y tế,deadend_ratio,87158,0.1213,0.1213,8.73e-283,Loại
+Y tế,n_poi_1km_healthcare,87158,-0.4329,0.4329,< 1e-300,Chọn
+Giáo dục,d_euc_education_m,86341,0.9335,0.9335,< 1e-300,Chọn
+Giáo dục,snap_dist_m,86341,0.3348,0.3348,< 1e-300,Chọn
+Giáo dục,dist_CBD_km,86341,0.4862,0.4862,< 1e-300,Chọn
+Giáo dục,pop_density_km2,86341,-0.4814,0.4814,< 1e-300,Chọn
+Giáo dục,road_density_km_km2,86341,-0.6145,0.6145,< 1e-300,Chọn
+Giáo dục,intersection_density_km2,86341,-0.5664,0.5664,< 1e-300,Chọn
+Giáo dục,deadend_ratio,86341,0.1632,0.1632,< 1e-300,Loại
+Giáo dục,n_poi_1km_education,86341,-0.5509,0.5509,< 1e-300,Chọn
+Không gian mở,d_euc_greenspace_m,71031,0.9336,0.9336,< 1e-300,Chọn
+Không gian mở,snap_dist_m,71031,0.2299,0.2299,< 1e-300,Loại
+Không gian mở,dist_CBD_km,71031,0.5139,0.5139,< 1e-300,Chọn
+Không gian mở,pop_density_km2,71031,-0.4671,0.4671,< 1e-300,Chọn
+Không gian mở,road_density_km_km2,71031,-0.575,0.575,< 1e-300,Chọn
+Không gian mở,intersection_density_km2,71031,-0.533,0.533,< 1e-300,Chọn
+Không gian mở,deadend_ratio,71031,0.3882,0.3882,< 1e-300,Chọn
+Không gian mở,n_poi_1km_greenspace,71031,-0.602,0.602,< 1e-300,Chọn
