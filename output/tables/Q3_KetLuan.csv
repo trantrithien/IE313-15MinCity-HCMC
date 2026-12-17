@@ -1,0 +1,4 @@
+﻿Dịch vụ,"ΔR² (M3 − M1), CV quận","ΔMAE (M1 − M3), CV quận (p)","ΔR² (M3 − M1), CV ngẫu nhiên",Mô hình chọn (R² CV quận),Ghi chú,Kết luận
+Y tế,-0.002,0.01,0.028,M1,,Hồi quy đa biến là đủ; ưu thế của học máy chỉ có khi dự đoán trong vùng đã thấy
+Giáo dục,0.002,0.01,0.027,M1,"M3 cao nhất nhưng chỉ hơn M1 +0.002 R² (< 0,02): coi như ngang",Hồi quy đa biến là đủ; ưu thế của học máy chỉ có khi dự đoán trong vùng đã thấy
+Không gian mở,-0.001,0.02,0.028,M1,,Hồi quy đa biến là đủ; ưu thế của học máy chỉ có khi dự đoán trong vùng đã thấy

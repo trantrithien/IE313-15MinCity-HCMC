@@ -1,0 +1,13 @@
+﻿Dịch vụ,Mã,Tham số tốt nhất
+Y tế,M0,–
+Y tế,M1,–
+Y tế,M2,"{'poly__degree': 2, 'ridge__alpha': 1000.0}"
+Y tế,M3,"{'max_depth': 20, 'min_samples_leaf': 50}"
+Giáo dục,M0,–
+Giáo dục,M1,–
+Giáo dục,M2,"{'poly__degree': 2, 'ridge__alpha': 100.0}"
+Giáo dục,M3,"{'max_depth': 12, 'min_samples_leaf': 20}"
+Không gian mở,M0,–
+Không gian mở,M1,–
+Không gian mở,M2,"{'poly__degree': 2, 'ridge__alpha': 100.0}"
+Không gian mở,M3,"{'max_depth': 12, 'min_samples_leaf': 50}"
